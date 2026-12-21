@@ -43,7 +43,10 @@ O que cada número quer dizer:
   fusão, zoom que atravessa, desliza). Peça de motion sem corte nenhum (estilo Shopify) vira "momentos" separados
   pelas passagens contínuas: é assim que se lê.
 - **Câmera:** em % do quadro por segundo: "aproxima 2,4%/s", "anda p/ direita 50%/s" (50%/s é rápido; 2–5%/s é a
-  deriva lenta do kit). Câmera na mão tremendo aparece como deriva.
+  deriva lenta do kit). Câmera na mão tremendo aparece como deriva. A câmera é lida nos pedaços da imagem que andam
+  juntos, então título parado e faixa preta não derrubam a medida (até 21/12 derrubavam: zoom de 15%/s com título fixo
+  saía como 4,5%/s; ficha medida antes dessa data: meça de novo antes de comparar). "Dentro do quadro algo se move a
+  X%/s" = gente, objeto vindo para a lente ou tela animando, sem ser a câmera: também é mecanismo para copiar.
 - **Curva:** "entra rápido e assenta" = `expo.out`/`power3.out`; "acelera para sair" = `power2.in`; "pico no meio" = `power3.inOut`.
 - **Texto:** só letra de vídeo (≥ 28 px de altura no quadro de 1080). Altura, y, tempo na tela e "cresce" (palavra a
   palavra ou digitado). Texto cinético que troca muito vira muitos blocos curtos: é real.
@@ -62,11 +65,31 @@ O que cada número quer dizer:
    borrão de movimento), e o que o José/Leo disse que gostou.
 4. Preencha **Receita Velloo**: uma linha por plano da referência, no MESMO tempo: o que acontece lá → que tela real
    ou objeto do Velloo faz o mesmo papel → como (helper do kit: `R.cam`, `K.morph`, `K.empurra`, `R.titulo`…, curva, som).
+   A receita é do vídeo INTEIRO que vai ser entregue: mudou a duração ou o plano, refaça a receita (receita velha não vale).
 5. Mande ao José/Leo, junto com o entendimento do pedido, uma linha com o mecanismo que vai ser copiado e os conflitos (abaixo).
+
+**Mais de uma referência = uma ficha por referência e um papel para cada uma.** O pedido costuma dizer o papel ("um
+vídeo assim" = ritmo e estrutura; "dividindo a tela assim" = composição; "com esses efeitos de câmera" = câmera).
+Escreva no alto da ficha principal a tabela **O que vem de cada uma**: referência → o que foi pedido dela → em que
+planos do nosso entra. O que o Leo ou o José NOMEOU de uma referência é obrigatório e, naquele aspecto, vale mais que a
+tabela da seção 4. Se duas brigam no mesmo trecho (uma pede um plano só e calmo, a outra pede a tela dividida ali),
+diga qual vence naquele trecho antes de montar.
+
+**A referência vive de filmagem de gente (corrida, jogo, câmera na mão)?** O Velloo só tem telas e três fotos
+autorizadas. Diga isso ANTES de montar, em uma linha, com o que vai fazer o papel da filmagem (macro da tela real,
+foto em P&B com a câmera empurrando, o objeto que fica enquanto o fundo troca) e quais clipes fariam diferença
+(3 ou 4 clipes de 1 a 2 s). Sem os clipes, siga com o que tem: não espere resposta.
 
 ## 4. Quando a referência e uma regra do Velloo brigam
 
-A regra vence, mas **no mesmo tempo** da referência, e o conflito é dito antes de montar:
+A regra vence **só no que ela proíbe**, **no mesmo tempo** da referência, e o conflito é dito antes de montar. O
+resto da referência entra inteiro: regra não é motivo para amansar o que ela não proíbe (21/12: vídeo entregue com a
+câmera cinco vezes mais fraca que a referência pedida: 1,1 contra 5,8%/s).
+
+- **Corte seco não é chicote.** Se a referência corta seco em planos de 0,4 a 1 s, o nosso corta seco nos mesmos
+  tempos. A legenda não troca a cada corte: uma frase atravessa vários planos curtos e cumpre o tempo de leitura.
+- **Câmera forte não é giro 3D nem glitch.** Zoom de 15 a 40%/s dentro do plano pode e, se a referência é de câmera,
+  é obrigatório. A deriva lenta do kit (2 a 5%/s) não faz esse papel.
 
 | A referência faz | O Velloo faz no lugar (mantendo o tempo do plano) |
 |---|---|
@@ -91,19 +114,56 @@ ordem à risca; onde ela se contradiz, entregue as duas versões (GUIA §15).
   referência usa (`molde-tempos.json` → `batidas`). Sem pulso: corte nos tempos medidos.
 - Curva e direção de cada passagem iguais às medidas. Texto na mesma altura relativa e com o mesmo jeito de entrar.
 - Efeitos nas mesmas pancadas da referência, só onde algo acontece na tela (`/video-som`, `sfx.mjs`).
+- **Desenho do ritmo antes dos cortes.** Conte as trocas da referência em cada quarto do vídeo (o `compara.py`
+  mostra). Onde ela é calma (um plano só, com algo trocando DENTRO dele), o nosso é um plano só; onde ela acelera, o
+  nosso corta nos mesmos tempos. A virada (calmo → rápido) é a assinatura: sem ela o vídeo não parece com a referência.
+- **Câmera da referência dentro do plano.** Cada plano = a câmera PULA para a vista de entrada, chega rápido
+  (`expo.out`, 0,3 a 0,5 s, 15 a 25% de zoom) e segue andando devagar na MESMA direção até o corte seguinte. O "soco"
+  (escala que assenta) tem de ir na mesma direção do movimento do plano: soco para fora num plano que aproxima anula a
+  chegada (soco 1,08 × entrada 0,90 = 0,97: a chegada de 11% vira 3%). Molde: `plano()` em
+  `~/velloo-pecas/dez07/videos/g1-relogio/mov/celular.js`.
+- **Corte seco na grade de 30 qps.** O tempo de cada corte é um múltiplo de 1/30 s da cena (`Q(quadro)` no molde). O
+  render final junta 8 subquadros por quadro: corte em 3,25 s (quadro 97,5) vira um quadro com as duas imagens
+  misturadas. A prévia não mostra isso; no FINAL, olhe um quadro antes e um depois de cada corte.
+- **Macro da tela real.** Acima de ~1,5× a captura de 3× fica mole: recapture a tela em 8× (`sessao(…, { dsf: 8 })`,
+  `cap/macro.mjs` da mesma peça), recorte o card e ponha por cima da captura normal, no mesmo lugar. Com o balanço 3D
+  do aparelho (`R.orbita`) o peso tem de ser 0 nesses planos. A vista de ENTRADA do macro também cabe inteira dentro
+  da tela: a borda do aparelho aparecendo só no 1º quadro parece defeito.
 - Monte o vídeo INTEIRO no tempo da referência (uma composição por cena) e compare o vídeo completo (passo 6). Trecho
   entregue como piloto levou "não" do Leo (21/12): só se ele pedir.
 
-## 6. Medir a fidelidade (obrigatório antes de entregar)
+## 6. A trava: medir na PRÉVIA, antes do render final
+
+Medir só depois do vídeo pronto não serve: em 21/12 a medição saiu no fim, deu 5 de 11 cortes (meta 70%) e o vídeo foi
+entregue assim mesmo. A medição roda no rascunho (`kit/previa5.sh`), e o render final só sai depois dela.
 
 ```bash
-$PY $S/decupar.py export/<slug>-previa.mp4 -o _revisao/<slug>-medida
-$PY $S/compara.py refs/<nome> _revisao/<slug>-medida -o _revisao/<slug>-compara
+# só a PARTE ÚTIL dos dois: o cartão final da referência e o nosso logo ficam de fora (senão o fator de tempo sai errado)
+$PY $S/decupar.py refs/ref.mp4 -o refs/<nome>-util --ate <fim útil da referência> --sem-ocr
+$PY $S/decupar.py export/<slug>-previa.mp4 -o _revisao/<slug>-medida --ate <fim útil do nosso> --sem-ocr
+$PY $S/compara.py refs/<nome>-util _revisao/<slug>-medida -o _revisao/<slug>-compara     # imprime a TRAVA
 ```
 
-Leia `COMPARA.md` ("O que ajustar") e olhe `pares.jpg` (meio de cada plano: referência à esquerda, nosso à direita).
-Ajuste e meça de novo. Alvo, com a mesma duração: plano médio a ±20% do da referência, mesmas famílias de passagem
-(fora as trocadas pela seção 4), ≥ 70% dos cortes casados a ±0,15 s, texto na mesma faixa de altura.
+O `compara.py` mede três coisas, e as três contam:
 
-Na entrega, uma linha: qual mecanismo da referência foi usado e onde, o que foi trocado por regra do Velloo, e o
-resumo da medição ("12 de 14 cortes no tempo da referência; plano médio 1,7 × 1,65 s").
+1. **Cortes no tempo da referência** (a trava): ≥ 70% dos cortes dela casados a ±0,15 s. Leia também "Sobram no nosso":
+   cada troca nossa que não existe lá tem de ser ação dentro do plano (toque, tela que responde), não corte a mais.
+2. **Desenho do ritmo:** trocas por quarto do vídeo, referência × nosso. Trecho calmo dela = trecho calmo nosso.
+3. **Força da câmera:** movimento mediano por plano e % de planos fortes (≥ 10%/s). Compare com a referência de
+   CÂMERA (rode o `compara.py` contra a ficha dela e leia só essas duas linhas). Meta: pelo menos metade do dela.
+   Leia também a lista de planos dela: os picos (chicote de 80 a 200%/s, giro) e o "dentro do quadro" (gente e objeto
+   em movimento) não aparecem na mediana. O que deles não entra por regra ou por falta de filmagem é dito na entrega.
+
+Depois dos números, o olho: `pares.jpg` (meio de cada plano: referência à esquerda, nosso à direita) e uma folha a
+10 qps de cada corte. E a **Receita linha a linha**: em cada linha escreva o tempo em que aquilo aparece no nosso ou
+"não entrou: motivo". Linha sem resposta = o vídeo não está pronto.
+
+Abaixo da meta: ajuste e meça de novo. Se uma regra ou a falta de material impedir de chegar lá, a PRIMEIRA linha da
+entrega diz o número e o motivo. Nunca entregue abaixo da meta sem dizer.
+
+Depois do render final: repita a medição (o borrão de movimento pode tirar um corte do lugar por 1 ou 2 quadros) e
+olhe, em tamanho real, um quadro antes e um depois de cada corte (imagem misturada = corte fora da grade de 30 qps).
+
+Na entrega vão junto: o lado a lado (referência × nosso nos mesmos instantes) e uma linha com o mecanismo que veio de
+cada referência, o que foi trocado por regra do Velloo e a medição ("10 de 11 cortes no tempo da referência; câmera
+da segunda metade 13,9%/s contra 5,8 da referência de câmera; 1º quarto: 10 trocas contra 0, por causa da tela dividida").

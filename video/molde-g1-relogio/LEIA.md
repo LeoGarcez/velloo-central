@@ -41,6 +41,28 @@ cópia ou atalho), copie estes arquivos para dentro e rode `python3 junta.py`, `
   dá erro se o texto ficar menos que 1 s a cada 3 palavras + 0,5 s.
 - **Nada some sem título por mais de 0,5 s**, fora o trecho das três faixas (os rótulos delas são o texto).
 
+## A cena `celular` em cortes secos (versão 2, 21/12/2026)
+
+O Leo perguntou se as referências tinham sido usadas de verdade. Medido, não: 5 de 11 cortes no tempo da referência de
+ritmo e a câmera com um quinto da força da referência de câmera. A cena `celular` foi refeita e é ela que está aqui
+(10 de 11 cortes no tempo; câmera 13,9%/s contra 5,8 da referência). O que copiar dela:
+
+- **Tabela `X` = os cortes**, em número de quadro: `Q(98)` = quadro 98 da cena, 1 ms antes da borda. Corte no meio de um
+  quadro (3,25 s = quadro 97,5) vira, no render final, um quadro com as duas imagens misturadas. A prévia não mostra.
+- **`plano(t0, t1, t2, entrada, chegada, fim)`** = um plano: a câmera PULA para a vista de entrada, chega rápido
+  (`expo.out`, 15 a 25% de zoom em ~0,4 s) e segue andando devagar na MESMA direção até o corte seguinte.
+- **Sem `soco()` no corte.** O soco assenta para fora e anula a chegada de um plano que aproxima (1,08 × 0,90 = 0,97:
+  a chegada de 11% vira 3%). Ele fica só nos toques.
+- **Macro da tela real:** `../shots/g1/hi-reset.png` e `hi-cards.png` são recortes de uma captura em 8×
+  (`jogo-topo-8x.png`, 3216×6992), postos por cima da captura normal no mesmo lugar (`.csc img.hi` no `peca.css`).
+  Acima de ~1,5× a captura de 3× fica mole. A vista de ENTRADA do macro cabe inteira dentro da tela.
+- **Plano de gente entre planos de tela:** `assets/gente-ruiva-pb.jpg` (foto autorizada, em P&B) com a câmera
+  empurrando (`#c-gente`). A legenda não troca nesse corte: uma frase atravessa vários planos curtos.
+- **`#c-topo3`:** faixa preta cheia atrás da legenda nos macros (senão o texto da tela aparece por trás dela).
+- **`mov/fecho.js`** começa na pose em que a cena 2 termina (`ZF = 1.03`) e segue abrindo.
+
+Como medir contra a referência antes do render final: skill `video-estilo`, seção 6.
+
 ## O que NÃO dá para fazer neste PC
 
 Captura nova do relógio (precisa do simulador) ou do app (precisa do código): peça ao Claude do Mac. Lá, o passo a passo

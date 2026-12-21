@@ -89,13 +89,72 @@ def fase(a, b, jan):
     return dx, dy, float(r.max())
 
 
+BASE = 4          # câmera robusta: compara o quadro i com o i−4 (deriva e empurrão lentos somem no erro de subpixel de 1 quadro)
+
+
+def ladrilhos(h, w):
+    lin, col = (4, 3) if h >= w else (3, 4)
+    th, tw = h // lin, w // col
+    jan = np.outer(np.hanning(th), np.hanning(tw))
+    return [(slice(r * th, (r + 1) * th), slice(c * tw, (c + 1) * tw), (c + 0.5) * tw - w / 2, (r + 0.5) * th - h / 2)
+            for r in range(lin) for c in range(col)], jan
+
+
+def camera_robusta(a, b, L, jan, lim=0.3):
+    """Câmera entre dois quadros (translação + zoom + giro), lida só nos ladrilhos que ANDAM JUNTOS: vence o movimento que a
+    maioria dos ladrilhos com textura segue. Título parado em cima da imagem, faixa preta e canto liso ficam de fora; na média
+    dos quatro quadrantes eles entravam como "parado" e a câmera de um vídeo com título fixo saía com um quinto da força real.
+    Devolve (dx, dy, zoom, giro, v_dentro, parte_dentro) ou None quando não dá para ler. Os dois últimos são o que se mexe
+    DENTRO do quadro sem ser a câmera (gente correndo, objeto vindo para a lente, tela que anima): deslocamento mediano em px
+    dos ladrilhos que andam de outro jeito, e que parte dos ladrilhos com textura eles são."""
+    ds = []
+    for sy, sx, cx, cy in L:
+        ta, tb = a[sy, sx], b[sy, sx]
+        if ta.std() < 4 and tb.std() < 4:                          # liso (preto, céu): correlação de fase ali é ruído
+            continue
+        dx, dy, c = fase(ta, tb, jan)
+        if c > 0.04:
+            ds.append((dx, dy, cx, cy))
+    if len(ds) < 4:
+        return None
+    D = np.array(ds, dtype=np.float64)
+
+    def residuo(p):
+        return np.hypot(D[:, 0] - (p[0] + p[2] * D[:, 2] - p[3] * D[:, 3]), D[:, 1] - (p[1] + p[2] * D[:, 3] + p[3] * D[:, 2]))
+
+    def ajusta(idx):
+        A = np.array([r for i in idx for r in ((1, 0, D[i, 2], -D[i, 3]), (0, 1, D[i, 3], D[i, 2]))])
+        y = np.array([v for i in idx for v in (D[i, 0], D[i, 1])])
+        return np.linalg.lstsq(A, y, rcond=None)[0]
+
+    melhor = None
+    for i in range(len(ds)):                                       # consenso: cada par de ladrilhos propõe uma câmera
+        for j in range(i + 1, len(ds)):
+            p = ajusta((i, j))
+            r = residuo(p)
+            dentro = r <= lim
+            nota = (int(dentro.sum()), -float(r[dentro].sum()))
+            if melhor is None or nota > melhor[0]:
+                melhor = (nota, dentro)
+    dentro = melhor[1]
+    if dentro.sum() < max(3, 0.4 * len(ds)):
+        return None
+    p = ajusta([i for i in range(len(ds)) if dentro[i]])
+    anda = np.hypot(D[:, 0], D[:, 1])
+    outro = (residuo(p) > 2 * lim) & (anda > 0.6)                  # anda, e não é com a câmera (título parado não entra: não anda)
+    v = float(np.median(anda[outro])) if outro.any() else 0.0
+    return float(p[0]), float(p[1]), float(p[2]), float(p[3]), v, float(outro.sum()) / len(ds)
+
+
 def metricas(F):
     n, h, w = F.shape
+    LAD, janl = ladrilhos(h, w)
     jan = np.outer(np.hanning(h // 2), np.hanning(w // 2))
     janc = np.outer(np.hanning(h), np.hanning(w))
     quad = [(slice(0, h // 2), slice(0, w // 2), -w / 4, -h / 4), (slice(0, h // 2), slice(w // 2, w // 2 * 2), w / 4, -h / 4),
             (slice(h // 2, h // 2 * 2), slice(0, w // 2), -w / 4, h / 4), (slice(h // 2, h // 2 * 2), slice(w // 2, w // 2 * 2), w / 4, h / 4)]
-    M = {k: np.zeros(n) for k in ('luma', 'dif', 'hist', 'nitidez', 'dx', 'dy', 'zoom', 'giro', 'conf')}
+    M = {k: np.zeros(n) for k in ('luma', 'dif', 'hist', 'nitidez', 'dx', 'dy', 'zoom', 'giro', 'conf', 'dxr', 'dyr', 'zoomr', 'giror', 'okr',
+                                  'dentro', 'dentrop')}
     hists = np.zeros((n, 32))
     prev = None
     for i in range(n):
@@ -117,6 +176,13 @@ def metricas(F):
                 M['dx'][i], M['dy'][i], M['conf'][i] = gx, gy, gc
                 M['zoom'][i] = np.mean([(dx * cx + dy * cy) / (cx * cx + cy * cy) for dx, dy, cx, cy, _ in ds])
                 M['giro'][i] = np.mean([(cx * dy - cy * dx) / (cx * cx + cy * cy) for dx, dy, cx, cy, _ in ds])
+                k = BASE if i >= BASE and float(M['hist'][i - BASE + 1:i].max(initial=0.0)) < 0.3 else 1   # sem corte no intervalo
+                cr = camera_robusta(F[i - k].astype(np.float32), f, LAD, janl)
+                if cr is None and k > 1:
+                    k, cr = 1, camera_robusta(prev, f, LAD, janl)
+                if cr is not None:
+                    M['dxr'][i], M['dyr'][i], M['zoomr'][i], M['giror'][i], M['okr'][i] = cr[0] / k, cr[1] / k, cr[2] / k, cr[3] / k, 1
+                    M['dentro'][i], M['dentrop'][i] = cr[4] / k, cr[5]
         prev = f
     return M, hists
 
@@ -222,14 +288,24 @@ def tipo_gradual(a, b, M):
 def descreve_camera(M, a, b, fps, w):
     fx = slice(a + 1, b)
     if b - a < 3:
-        return {'texto': 'curto demais', 'pan_x': 0, 'pan_y': 0, 'zoom': 0, 'giro': 0}
+        return {'texto': 'curto demais', 'pan_x': 0, 'pan_y': 0, 'zoom': 0, 'giro': 0, 'dentro': 0, 'dentro_area': 0}
     ok = M['conf'][fx] > 0.05
+    rob = M['okr'][fx] > 0
+    dv = dp = 0.0
+    if rob.sum() >= 2:                                                # o que se mexe DENTRO do quadro sem ser a câmera
+        dp = float(np.mean(M['dentrop'][fx][rob])) * 100              # % dos ladrilhos com textura, na média do plano
+        com = M['dentro'][fx][rob]
+        dv = float(np.median(com[com > 0])) / w * fps * 100 if (com > 0).sum() >= max(2, 0.3 * rob.sum()) else 0.0   # % da largura por s
+    if rob.sum() >= max(2, 0.5 * (b - a - 1)):                        # leitura robusta (ladrilhos em consenso) na maior parte do plano
+        ok, kx, ky, kz, kg = rob, 'dxr', 'dyr', 'zoomr', 'giror'
+    else:
+        kx, ky, kz, kg = 'dx', 'dy', 'zoom', 'giro'
     if ok.sum() < 2:
-        return {'texto': 'sem leitura (muda o quadro todo)', 'pan_x': 0, 'pan_y': 0, 'zoom': 0, 'giro': 0}
-    px = -float(np.median(M['dx'][fx][ok])) / w * fps * 100           # câmera = contrário do conteúdo; % da largura por s
-    py = -float(np.median(M['dy'][fx][ok])) / w * fps * 100
-    z = float(np.median(M['zoom'][fx][ok])) * fps * 100               # % de escala por s (+ aproxima)
-    g = float(np.degrees(np.median(M['giro'][fx][ok]))) * fps
+        return {'texto': 'sem leitura (muda o quadro todo)', 'pan_x': 0, 'pan_y': 0, 'zoom': 0, 'giro': 0, 'dentro': 0, 'dentro_area': 0}
+    px = -float(np.median(M[kx][fx][ok])) / w * fps * 100             # câmera = contrário do conteúdo; % da largura por s
+    py = -float(np.median(M[ky][fx][ok])) / w * fps * 100
+    z = float(np.median(M[kz][fx][ok])) * fps * 100                   # % de escala por s (+ aproxima)
+    g = float(np.degrees(np.median(M[kg][fx][ok]))) * fps
     partes = []
     if abs(z) >= 0.8:
         partes.append(f'{"aproxima" if z > 0 else "afasta"} {abs(z):.1f}%/s')
@@ -242,7 +318,10 @@ def descreve_camera(M, a, b, fps, w):
     if not partes:
         energia = float(np.median(M['dif'][fx]))
         partes.append('parada' if energia < 0.4 else 'deriva leve / algo anima dentro')
-    return {'texto': ', '.join(partes), 'pan_x': round(px, 1), 'pan_y': round(py, 1), 'zoom': round(z, 2), 'giro': round(g, 1)}
+    if dv >= 3 and dp >= 12:
+        partes.append(f'dentro do quadro algo se move a {dv:.0f}%/s ({dp:.0f}% da imagem)')
+    return {'texto': ', '.join(partes), 'pan_x': round(px, 1), 'pan_y': round(py, 1), 'zoom': round(z, 2), 'giro': round(g, 1),
+            'dentro': round(dv, 1), 'dentro_area': round(dp)}
 
 
 def curva(M, a, b):

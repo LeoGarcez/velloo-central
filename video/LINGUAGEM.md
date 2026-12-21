@@ -167,9 +167,12 @@ Do Reels do relógio de 30 s (21/12, código em [`molde-g1-relogio/`](molde-g1-r
 | `relogio30-02-tres-faixas-3s.jpg` | a tela dividida em três faixas (beach tennis, padel, tênis), em P&B, uma acendendo por vez |
 | `relogio30-03-em-jogo-acelera-7s.jpg` | "Em jogo" com cronômetro e batimento correndo, "no ponto, / acelera" |
 | `relogio30-04-jogo-salvo-11s.jpg` | "Jogo salvo" no relógio, "acabou, / salvou" |
-| `relogio30-05-relogio-acende-celular-13s.jpg` | o relógio e o celular juntos: o ponto azul sai do relógio e acende o celular |
-| `relogio30-06-reset-no-celular-16s.jpg` | o card real do Reset em destaque, "o velloo mede / seu reset" (azul só na palavra) |
-| `relogio30-07-sticker-salta-19s.jpg` | o sticker exportado pelo app ampliado sobre a prévia do story, com o toque no chip |
-| `relogio30-08-com-a-sua-foto-23s.jpg` | a foto da pessoa atrás do sticker (a cor entra aqui), pinça com dois dedos |
-| `relogio30-09-story-tela-cheia-25s.jpg` | o story em tela cheia, "direto pro / story" |
-| `relogio30-10-fecho-logo-29s.jpg` | fecho do App: o logo do sticker virou o logo no centro, `@vellooapp` |
+| `relogio30-05-relogio-acende-celular-13s.jpg` | corte seco para o celular já aceso com o jogo (o ponto azul saiu do relógio no plano anterior), "já está / no celular" |
+| `relogio30-06-macro-do-reset-15s.jpg` | macro da tela real (captura em 8×): só "Reset · 9 s reset médio" aceso, o resto escuro; "o velloo mede / seu reset" (azul só na palavra) |
+| `relogio30-07-jogadora-pb-16s.jpg` | plano de gente entre dois planos de tela: foto autorizada em P&B com a câmera empurrando, a mesma legenda atravessa o corte |
+| `relogio30-08-card-do-reset-17s.jpg` | o card real do Reset inteiro (a câmera chega pelas barras e abre) |
+| `relogio30-09-sticker-salta-19s.jpg` | o sticker exportado pelo app ampliado sobre a prévia do story, com o toque no chip |
+| `relogio30-10-com-a-sua-foto-22s.jpg` | a foto da pessoa atrás do sticker (a cor entra aqui), pinça com dois dedos |
+| `relogio30-11-sticker-de-perto-24s.jpg` | corte para o sticker de perto em cima da foto: os números grandes, "direto pro / story" |
+| `relogio30-12-story-tela-cheia-26s.jpg` | o story inteiro, a câmera abrindo devagar |
+| `relogio30-13-fecho-logo-29s.jpg` | fecho do App: o logo do sticker virou o logo no centro, `@vellooapp` |

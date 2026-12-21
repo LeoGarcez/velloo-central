@@ -5,14 +5,14 @@
 
   /* ---------- os MESMOS números de mov/celular.js (lá em pt da tela do app; aqui no quadro) ----------
      A prévia do story (295×524 pt, centro em 201, 383 pt) enche o quadro: 1 pt = 3,6641 px. O sticker é o PNG do app (999×2574 px = 12 px/pt)
-     a 0,731 (escala da prévia) × 1,7 (a pinça), com o centro em (125, 405) pt. A cena 2 termina com a câmera 4% para dentro. */
-  var K0 = 1920 / 524, ESC = 1.7, CX = 125, CY = 405, SW = 60.86 * ESC, SH = 156.8 * ESC, ZF = 1.04;
+     a 0,731 (escala da prévia) × 1,7 (a pinça), com o centro em (125, 405) pt. A cena 2 termina com a câmera 3% para dentro, abrindo devagar. */
+  var K0 = 1920 / 524, ESC = 1.7, CX = 125, CY = 405, SW = 60.86 * ESC, SH = 156.8 * ESC, ZF = 1.03;
   function q(px, py) { return { x: 540 + (px - 201) * K0, y: 960 + (py - 383) * K0 }; }
   var f0 = q(53.5, 121), s0 = q(CX - SW / 2, CY - SH / 2), sw = SW * K0, sh = SH * K0;
   gsap.set('#f-foto', { left: f0.x, top: f0.y, width: 295 * K0, height: 1920 });
   gsap.set('#f-stk', { left: s0.x, top: s0.y, width: sw, height: sh });
   gsap.set('#f-story', { scale: ZF, transformOrigin: '540px 960px' });
-  tl.to('#f-story', { scale: ZF * 1.02, duration: C.dur, ease: 'none' }, 0);                      // a câmera segue entrando devagar
+  tl.to('#f-story', { scale: ZF * 0.985, duration: C.dur, ease: 'none' }, 0);                     // a câmera segue abrindo devagar (como no fim da cena 2)
 
   // o logo do sticker no quadro: no PNG a tinta do logo começa em (178, 166) px e tem 652 px de largura
   var lx = s0.x + sw * 178 / 999, ly = s0.y + sh * 166 / 2574, lw = sw * 652 / 999;

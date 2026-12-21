@@ -41,6 +41,11 @@ o padrão delas (1920×1080, `npx hyperframes@latest`, música em todo filme, He
   quero tudo completo, o melhor possível"). A duração pedida inteira, do quadro 0 ao logo, com som. Modular é por dentro
   (uma composição por cena, tempos numa tabela no topo), para ajustar depois. Piloto só quando o Leo pedir, ou em LOTE
   (a primeira peça inteira é o piloto do lote).
+- **Referência usada pela metade** (Leo, 21/12: "você usou as inspirações? decupou certinho?"). O vídeo saiu com 5 de
+  11 cortes no tempo da referência, a câmera com um quinto da força (1,1 contra 5,8%/s) e a receita do piloto
+  reaproveitada; a medição só rodou no fim e não segurou a entrega. Agora ela é uma TRAVA na prévia, antes do render final (`/video-estilo` §6):
+  cortes no tempo, desenho do ritmo e força da câmera; cada referência tem o papel dela escrito; o lado a lado vai
+  junto na entrega e o que ficou de fora é dito na primeira linha.
 - **Antes de montar, a lista do que o vídeo TEM de mostrar**, tirada do pedido e conferida no fim: as telas de cada
   passo (relógio E celular quando o fluxo passa pelos dois), a métrica principal da função (relógio = **Reset**) e o
   desfecho que o pedido nomeia (ex.: "até o compartilhamento dos stickers" = o sticker no story). Faltou um item, não entrega.
@@ -85,8 +90,8 @@ PY=voz-venv/Scripts/python     # tem numpy, soundfile e o Kokoro; o python3 do s
 
 | Script | Faz | Skill que usa |
 |---|---|---|
-| `$PY $S/decupar.py <link-ou-arquivo> -o refs/x` | decupagem MEDIDA: planos, câmera, curva, transições, texto (OCR do Mac), batida, cor, imagens | video-estilo |
-| `$PY $S/compara.py refs/x _revisao/nosso -o _revisao/cmp` | fidelidade: referência × nosso, o que ajustar, quadros lado a lado | video-estilo |
+| `$PY $S/decupar.py <link-ou-arquivo> -o refs/x` | decupagem MEDIDA: planos, câmera (lida nos ladrilhos que andam juntos: título parado não derruba a medida), curva, transições, texto (OCR do Mac), batida, cor, imagens. `--ate` = só a parte útil | video-estilo |
+| `$PY $S/compara.py refs/x _revisao/nosso -o _revisao/cmp` | a TRAVA (na prévia): cortes no tempo da referência (meta 70%), desenho do ritmo por quarto, força da câmera, o que ajustar, quadros lado a lado | video-estilo |
 | `python3 $S/corte.py bruto.mp4 -o corte/` | corta pausa, frase recomeçada e gaguejo; legenda .srt e palavras com tempo | video-corte |
 | `$PY $S/batida.py faixa.mp3` | BPM e batidas de uma faixa licenciada; encaixa tempos na batida | video-som |
 | `node $S/sfx.mjs eventos.json --junta v.mp4 -o final.mp4` | efeitos sintetizados (paleta única) + mixagem com voz/música, −14 LUFS | video-som |
@@ -106,9 +111,11 @@ sem perguntar. Do `/media-use` valem só os caminhos locais (ffmpeg, whisper, LU
 4. **Referência** → `/video-estilo`. **Montar** → `/video-funcao` ou `/video-corte`. Monte o vídeo INTEIRO, na duração
    pedida, uma composição por cena (é o que deixa ajustar depois). Nada de piloto, salvo pedido do Leo.
 5. **Prévia** = o vídeo inteiro em rascunho + folha, mandada assim que existe (GUIA 14: todo render vai ao José na hora,
-   com uma linha do que falta). Peça do Club: o José aprova a prévia antes do final.
+   com uma linha do que falta). Peça do Club: o José aprova a prévia antes do final. **Houve referência: a trava da
+   `/video-estilo` §6 roda aqui**, na prévia; o render final só sai depois dela.
 6. **Som** → `/video-som`.
-7. **Final:** render, `conferir.sh`, `compara.py` se houve referência, checklist do GUIA 13. Logo medido no centro.
+7. **Final:** render, `conferir.sh`, checklist do GUIA 13 (a comparação com a referência já passou na prévia; repita
+   no final só para registrar o número). Logo medido no centro.
 8. **Entrega** (GUIA 14) e **fim de rodada:** anote o que mudou em `notas-do-pc/` e avise o Leo (o Claude do Mac grava a regra nova).
 
 ## 7. Máquina

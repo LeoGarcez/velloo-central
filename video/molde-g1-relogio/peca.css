@@ -113,3 +113,11 @@
 /* ---------- STORY em tela cheia (cena do fecho): a mesma foto e o mesmo sticker do último quadro da cena do celular ---------- */
 .story{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;z-index:31;background:#000}
 .story img{position:absolute;display:block;max-width:none}
+
+/* ---------- v2 (21/12): a 2ª metade no ritmo da referência A, com a câmera da B ---------- */
+.csc img.hi{left:20px;width:362px}                                   /* recortes da captura em 8× por cima da de 3× (macro nítida) */
+#c-j1{position:absolute;left:8px;top:10px;width:134px;height:72px;border-radius:14px;box-shadow:0 0 0 2000px rgba(3,7,11,.9);opacity:0}   /* janela de luz: só "Reset · 9 s reset médio" */
+.gente{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;z-index:30;background:#000;opacity:0;transform-origin:540px 960px}
+.gente img{position:absolute;left:0;top:250px;width:1080px;height:1920px;display:block;max-width:none;transform-origin:50% 30%}
+#c-topo3{position:absolute;left:0;top:0;width:1080px;height:660px;z-index:52;pointer-events:none;opacity:0;
+  background:linear-gradient(180deg,#000 0,#000 77%,rgba(0,0,0,.62) 88%,rgba(0,0,0,0) 100%)}   /* macro: preto cheio atrás da legenda */

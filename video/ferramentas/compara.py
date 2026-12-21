@@ -5,9 +5,14 @@
   $PY decupar.py export/nosso-previa.mp4 -o _revisao/nosso
   $PY compara.py refs/ref _revisao/nosso -o _revisao/compara
 
-Grava COMPARA.md (tabela ref × nosso, cortes casados, plano a plano, o que ajustar) e pares/ (meio de cada plano:
-referência à esquerda, nosso à direita) + pares.jpg (folha com todos). Quando a referência e uma regra do Velloo
-brigam (tempo de leitura, chicote seguido, zona segura), a regra vence e o relatório diz isso.
+Grava COMPARA.md (a TRAVA no alto, tabela ref × nosso, cortes casados, plano a plano, o que ajustar) e pares/ (meio de
+cada plano: referência à esquerda, nosso à direita) + pares.jpg (folha com todos). Quando a referência e uma regra do
+Velloo brigam (tempo de leitura, chicote seguido, zona segura), a regra vence e o relatório diz isso.
+
+Compare só a PARTE ÚTIL: decupe os dois com --ate (cartão final da referência e o nosso logo de fora), senão o fator de
+tempo sai errado e os cortes não casam. Rode na PRÉVIA, antes do render final: abaixo da meta, ajuste e meça de novo.
+A trava mede três coisas que a contagem de cortes sozinha esconde: os cortes no tempo (meta ≥ 70%), o desenho do ritmo
+(trocas por quarto do vídeo: onde a referência é calma e onde acelera) e a força da câmera (movimento por plano).
 """
 import argparse, json, subprocess
 from pathlib import Path
@@ -35,6 +40,35 @@ def fmt(v, suf=''):
     return f'{v}{suf}'
 
 
+def quartos(info):
+    """Trocas em cada quarto do vídeo (tempo normalizado): o desenho do ritmo, comparável entre durações diferentes."""
+    q = [0, 0, 0, 0]
+    for t in info['trocas']:
+        q[min(3, int(4 * t['t'] / info['dur']))] += 1
+    return q
+
+
+def forca(info):
+    """Movimento da câmera em cada plano, em % do quadro por segundo (zoom + deslocamento). Planos sem leitura ficam de fora."""
+    vs = []
+    for p in info['planos']:
+        m = p.get('mov') or {}
+        if str(m.get('texto', '')).startswith(('curto', 'sem leitura')):
+            continue
+        vs.append(abs(m.get('zoom', 0)) + (m.get('pan_x', 0) ** 2 + m.get('pan_y', 0) ** 2) ** 0.5)
+    return vs
+
+
+def dentro(info):
+    """% dos planos em que algo anda DENTRO do quadro sem ser a câmera (gente, objeto vindo para a lente, tela animando).
+    Ficha medida antes de 21/12/2026 não tem essa leitura: devolve None."""
+    pl = [p.get('mov') or {} for p in info['planos']]
+    pl = [m for m in pl if not str(m.get('texto', '')).startswith(('curto', 'sem leitura'))]
+    if not pl or not any('dentro' in m for m in pl):
+        return None
+    return round(100 * sum(1 for m in pl if m.get('dentro', 0) >= 3 and m.get('dentro_area', 0) >= 12) / len(pl))
+
+
 def familia(tipo):
     if tipo.startswith('seco'):
         return 'corte seco'
@@ -53,6 +87,7 @@ def main():
     ap.add_argument('nosso')
     ap.add_argument('-o', '--saida', required=True)
     ap.add_argument('--tol', type=float, default=0.15, help='tolerância para casar cortes (s)')
+    ap.add_argument('--meta', type=float, default=70, help='trava: %% mínimo dos cortes da referência casados (padrão 70)')
     a = ap.parse_args()
     R, N = carrega(a.ref), carrega(a.nosso)
     out = Path(a.saida)
@@ -71,6 +106,12 @@ def main():
                 casados.append((t, tr_n[j], d))
                 usados.add(j)
 
+    pct = round(100 * len(casados) / len(tr_r)) if tr_r else None
+    passou = pct is None or pct >= a.meta
+    qr_, qn_ = quartos(R), quartos(N)
+    fr_, fn_ = forca(R), forca(N)
+    forte = lambda vs: round(100 * sum(1 for v in vs if v >= 10) / len(vs)) if vs else None  # noqa: E731
+
     def fam(info):
         f = {}
         for t in info['trocas']:
@@ -84,6 +125,11 @@ def main():
               ('Plano médio (s)', R['plano_medio'], N['plano_medio']), ('Plano mediano (s)', R['plano_mediana'], N['plano_mediana']),
               ('Menor / maior plano (s)', f'{R["plano_min"]} / {R["plano_max"]}', f'{N["plano_min"]} / {N["plano_max"]}'),
               ('Trocas por 5 s', ' · '.join(map(str, R['por5s'])), ' · '.join(map(str, N['por5s']))),
+              ('Trocas por quarto do vídeo (desenho do ritmo)', ' · '.join(map(str, qr_)), ' · '.join(map(str, qn_))),
+              ('Câmera: movimento mediano por plano (%/s)', med(fr_), med(fn_)),
+              ('Câmera: planos com movimento forte, ≥ 10%/s (%)', forte(fr_), forte(fn_)),
+              ('Câmera: plano mais forte (%/s)', round(max(fr_), 1) if fr_ else None, round(max(fn_), 1) if fn_ else None),
+              ('Planos com algo andando DENTRO do quadro: gente, objeto, tela (%)', dentro(R), dentro(N)),
               ('Cortes secos na batida (%)', R.get('cortes_na_batida_pct'), N.get('cortes_na_batida_pct')),
               ('Tempo quase parado (%)', R['parado_pct'], N['parado_pct']),
               ('Blocos de texto', len(R['textos']), len(N['textos'])),
@@ -98,7 +144,10 @@ def main():
     for k in sorted(set(fr) | set(fn)):
         linhas.append((f'Trocas: {k}', fr.get(k, 0), fn.get(k, 0)))
 
-    L = [f'# Fidelidade: {Path(R["arquivo"]).name} × {Path(N["arquivo"]).name}', '',
+    trava = ('sem cortes na referência: a trava é o desenho do ritmo e a câmera' if pct is None else
+             f'{len(casados)} de {len(tr_r)} cortes da referência no tempo ({pct}%) · meta {a.meta:g}% → ' +
+             ('OK' if passou else 'ABAIXO DA META: ajuste antes do render final, ou diga isso na PRIMEIRA linha da entrega'))
+    L = [f'# Fidelidade: {Path(R["arquivo"]).name} × {Path(N["arquivo"]).name}', '', f'**Trava: {trava}**', '',
          f'Referência {R["dur"]} s · nosso {N["dur"]} s' + ('' if mesmo_tempo else
          f' · durações diferentes: os cortes do nosso foram esticados ×{escala:.2f} para casar com a referência'), '',
          '| medida | referência | nosso |', '|---|---|---|']
@@ -119,6 +168,24 @@ def main():
         L.append(f'| {i + 1} | {cel(r)} | {cel(n)} |')
 
     aj = []
+    if not passou:
+        aj.append(f'TRAVA: só {pct}% dos cortes da referência caem no mesmo tempo (meta {a.meta:g}%). Ponha os cortes nos tempos de '
+                  '"Faltam no nosso" (escala dita no alto) antes de qualquer outro ajuste.')
+    if tr_r and len(tr_n) > 1.6 * len(tr_r) + 2:
+        aj.append(f'O nosso tem {len(tr_n)} trocas e a referência {len(tr_r)}: {len(tr_n) - len(casados)} das nossas não existem lá '
+                  '(lista em "Sobram no nosso"). Corte casado não basta: veja se as que sobram são ação dentro do plano '
+                  '(toque, tela que responde) ou corte a mais.')
+    nomes = ['1º', '2º', '3º', '4º']
+    for i in range(4):
+        if qr_[i] <= 1 and qn_[i] >= 4 and max(qr_) >= 4:
+            aj.append(f'Desenho do ritmo: a referência é calma no {nomes[i]} quarto ({qr_[i]} troca(s)) e o nosso troca {qn_[i]} vezes ali. '
+                      'A virada dela (calmo → rápido) se perde: segure esse trecho num plano só, com a troca acontecendo dentro dele.')
+        elif qr_[i] >= 4 and qn_[i] <= qr_[i] / 2:
+            aj.append(f'Desenho do ritmo: a referência acelera no {nomes[i]} quarto ({qr_[i]} trocas) e o nosso só tem {qn_[i]} ali.')
+    mr, mn = med(fr_), med(fn_)
+    if mr and mn is not None and mr >= 6 and mn < mr / 2:
+        aj.append(f'Câmera fraca: movimento mediano por plano {mn:.1f}%/s contra {mr:.1f}%/s da referência. A deriva lenta do kit '
+                  '(2–5%/s) não entrega isso: chegue rápido no começo do plano e siga andando na mesma direção até o corte.')
     if R['plano_medio'] and N['plano_medio']:
         q = N['plano_medio'] / R['plano_medio']
         if q > 1.25:
@@ -167,7 +234,9 @@ def main():
     if min(len(qr), len(qn)):
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(pares / 'par-%02d.jpg'), '-vf', 'scale=-2:320,tile=4x4',
                         '-frames:v', '1', str(out / 'pares.jpg')], check=True)
-    print(f'{len(casados)}/{len(tr_r)} cortes casados · {len(aj)} ajustes · {out / "COMPARA.md"}')
+    print(f'TRAVA: {trava}')
+    print(f'ritmo por quarto: ref {qr_} × nosso {qn_} · câmera mediana: ref {fmt(med(fr_))} × nosso {fmt(med(fn_))} %/s · '
+          f'{len(aj)} ajustes · {out / "COMPARA.md"}')
 
 
 if __name__ == '__main__':
