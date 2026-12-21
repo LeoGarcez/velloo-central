@@ -1,0 +1,1096 @@
+{
+ "busca-0": {
+  "rota": {
+   "name": "Search",
+   "params": {
+    "segment": "arenas"
+   }
+  },
+  "rects": {
+   "campo": {
+    "x": 72,
+    "y": 77.5,
+    "w": 310,
+    "h": 25
+   }
+  }
+ },
+ "busca-1": {
+  "rota": {
+   "name": "Search",
+   "params": {
+    "segment": "arenas"
+   }
+  },
+  "rects": {}
+ },
+ "busca-2": {
+  "rota": {
+   "name": "Search",
+   "params": {
+    "segment": "arenas"
+   }
+  },
+  "rects": {}
+ },
+ "busca-3": {
+  "rota": {
+   "name": "Search",
+   "params": {
+    "segment": "arenas"
+   }
+  },
+  "rects": {
+   "linha": {
+    "x": 33,
+    "y": 395,
+    "w": 336,
+    "h": 50
+   },
+   "nome": {
+    "x": 33,
+    "y": 395,
+    "w": 336,
+    "h": 26
+   }
+  }
+ },
+ "perfil": {
+  "rota": {
+   "name": "ArenaListing",
+   "params": {
+    "listingId": "6650000000000000000000f1"
+   }
+  },
+  "rects": {
+   "nome": {
+    "x": 20,
+    "y": 344,
+    "w": 362,
+    "h": 32
+   },
+   "selo": {
+    "x": 20,
+    "y": 318,
+    "w": 123.6,
+    "h": 20
+   },
+   "reivindicar": {
+    "x": 37,
+    "y": 725,
+    "w": 328,
+    "h": 44
+   },
+   "aviso": {
+    "x": 20,
+    "y": 542,
+    "w": 362,
+    "h": 244
+   }
+  }
+ },
+ "perfil-rolado": {
+  "rota": {
+   "name": "ArenaListing",
+   "params": {
+    "listingId": "6650000000000000000000f1"
+   }
+  },
+  "rects": {
+   "reivindicar": {
+    "x": 37,
+    "y": 525,
+    "w": 328,
+    "h": 44
+   }
+  }
+ },
+ "etapa1": {
+  "rota": {
+   "name": "ArenaClaimAbout"
+  },
+  "rects": {
+   "etapa": {
+    "x": 20,
+    "y": 126,
+    "w": 362,
+    "h": 20
+   },
+   "titulo": {
+    "x": 20,
+    "y": 152,
+    "w": 362,
+    "h": 25
+   },
+   "cartao": {
+    "x": 20,
+    "y": 275,
+    "w": 362,
+    "h": 86
+   },
+   "continuar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   }
+  }
+ },
+ "etapa1-fim": {
+  "rota": {
+   "name": "ArenaClaimAbout"
+  },
+  "rects": {
+   "assistente": {
+    "x": 20,
+    "y": 529,
+    "w": 362,
+    "h": 84
+   },
+   "nome": {
+    "x": 37,
+    "y": 213,
+    "w": 328,
+    "h": 20
+   },
+   "papel": {
+    "x": 37,
+    "y": 297,
+    "w": 328,
+    "h": 20
+   },
+   "email": {
+    "x": 37,
+    "y": 381,
+    "w": 328,
+    "h": 20
+   },
+   "continuar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   }
+  }
+ },
+ "vel-0": {
+  "rota": {
+   "name": "ArenaClaimVel"
+  },
+  "rects": {
+   "campo": {
+    "x": 64,
+    "y": 126,
+    "w": 194.3,
+    "h": 26
+   }
+  }
+ },
+ "vel-1-link": {
+  "rota": {
+   "name": "ArenaClaimVel"
+  },
+  "rects": {
+   "enviar": {
+    "x": 338,
+    "y": 796,
+    "w": 44,
+    "h": 44
+   }
+  }
+ },
+ "vel-2-resumo": {
+  "rota": {
+   "name": "ArenaClaimVel"
+  },
+  "rects": {
+   "cartao": {
+    "x": 20,
+    "y": 310,
+    "w": 362,
+    "h": 321
+   },
+   "agoraNao": {
+    "x": 285.6,
+    "y": 711,
+    "w": 96.4,
+    "h": 38
+   }
+  }
+ },
+ "vel-3-pronto": {
+  "rota": {
+   "name": "ArenaClaimVel"
+  },
+  "rects": {
+   "pronto": {
+    "x": 33,
+    "y": 709,
+    "w": 281.7,
+    "h": 48
+   },
+   "continuar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   },
+   "cartao": {
+    "x": 20,
+    "y": 297,
+    "w": 362,
+    "h": 321
+   }
+  }
+ },
+ "etapa3": {
+  "rota": {
+   "name": "ArenaClaimProof"
+  },
+  "rects": {
+   "etapa": {
+    "x": 20,
+    "y": 126,
+    "w": 362,
+    "h": 20
+   },
+   "titulo": {
+    "x": 20,
+    "y": 152,
+    "w": 362,
+    "h": 25
+   },
+   "mandar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   }
+  }
+ },
+ "codigo-0": {
+  "rota": {
+   "name": "ArenaClaimProof"
+  },
+  "rects": {
+   "campo": {
+    "x": 20,
+    "y": 387,
+    "w": 362,
+    "h": 160
+   }
+  }
+ },
+ "codigo-1": {
+  "rota": {
+   "name": "ArenaClaimProof"
+  },
+  "rects": {
+   "campo": {
+    "x": 20,
+    "y": 387,
+    "w": 362,
+    "h": 160
+   }
+  }
+ },
+ "senha-0": {
+  "rota": {
+   "name": "ArenaClaimPassword"
+  },
+  "rects": {
+   "titulo": {
+    "x": 20,
+    "y": 176,
+    "w": 362,
+    "h": 25
+   },
+   "senha": {
+    "x": 20,
+    "y": 435,
+    "w": 362,
+    "h": 20
+   },
+   "criar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   }
+  }
+ },
+ "senha-1": {
+  "rota": {
+   "name": "ArenaClaimPassword"
+  },
+  "rects": {}
+ },
+ "senha-2": {
+  "rota": {
+   "name": "ArenaClaimPassword"
+  },
+  "rects": {
+   "titulo": {
+    "x": 20,
+    "y": 176,
+    "w": 362,
+    "h": 25
+   },
+   "senha": {
+    "x": 20,
+    "y": 435,
+    "w": 362,
+    "h": 20
+   },
+   "repetir": {
+    "x": 20,
+    "y": 521,
+    "w": 362,
+    "h": 20
+   },
+   "criar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   }
+  }
+ },
+ "pronto": {
+  "rota": {
+   "name": "ArenaClaimDone"
+  },
+  "rects": {
+   "titulo": {
+    "x": 20,
+    "y": 126,
+    "w": 362,
+    "h": 28
+   },
+   "abrir": {
+    "x": 37,
+    "y": 362,
+    "w": 328,
+    "h": 52
+   },
+   "voltar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   },
+   "celular": {
+    "x": 20,
+    "y": 246,
+    "w": 362,
+    "h": 185
+   }
+  }
+ },
+ "arena": {
+  "rota": {
+   "name": "ProfileArena",
+   "params": {
+    "gymId": "66a000000000000000000001"
+   }
+  },
+  "rects": {
+   "nome": {
+    "x": 37,
+    "y": 261,
+    "w": 177,
+    "h": 28
+   },
+   "selo": {
+    "x": 137.7,
+    "y": 212,
+    "w": 119.3,
+    "h": 24
+   },
+   "reservar": {
+    "x": 37,
+    "y": 577,
+    "w": 158,
+    "h": 48
+   },
+   "compartilhar": {
+    "x": 342,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   }
+  }
+ },
+ "torneios": {
+  "rota": {
+   "name": "Challenges",
+   "params": {
+    "segment": "tournaments"
+   }
+  },
+  "rects": {
+   "banner": {
+    "x": 262,
+    "y": 289,
+    "w": 236,
+    "h": 258
+   },
+   "linha": null,
+   "titulo": {
+    "x": 275,
+    "y": 420,
+    "w": 210,
+    "h": 20
+   },
+   "comecar": {
+    "x": 349.3,
+    "y": 506,
+    "w": 61.3,
+    "h": 20
+   }
+  }
+ },
+ "encontre-0": {
+  "rota": {
+   "name": "ClubStart",
+   "params": {
+    "goal": "tournament"
+   }
+  },
+  "rects": {}
+ },
+ "encontre": {
+  "rota": {
+   "name": "ClubStart",
+   "params": {
+    "goal": "tournament"
+   }
+  },
+  "rects": {
+   "titulo": {
+    "x": 16,
+    "y": 134,
+    "w": 370,
+    "h": 50
+   },
+   "linha": {
+    "x": 17,
+    "y": 375,
+    "w": 368,
+    "h": 68
+   }
+  }
+ },
+ "torneios-fim": {
+  "rota": {
+   "name": "Challenges",
+   "params": {
+    "segment": "tournaments"
+   }
+  },
+  "rects": {
+   "banner": {
+    "x": 150,
+    "y": 289,
+    "w": 236,
+    "h": 258
+   },
+   "comecar": {
+    "x": 163,
+    "y": 498,
+    "w": 210,
+    "h": 36
+   }
+  }
+ },
+ "pronto-torneio": {
+  "rota": {
+   "name": "ArenaClaimDone"
+  },
+  "rects": {
+   "titulo": {
+    "x": 20,
+    "y": 126,
+    "w": 362,
+    "h": 28
+   },
+   "abrir": {
+    "x": 37,
+    "y": 414,
+    "w": 328,
+    "h": 52
+   },
+   "voltar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   },
+   "celular": {
+    "x": 20,
+    "y": 246,
+    "w": 362,
+    "h": 237
+   }
+  }
+ },
+ "vel-1b-digitando": {
+  "rota": {
+   "name": "ArenaClaimVel"
+  },
+  "rects": {
+   "link": {
+    "x": 164.8,
+    "y": 350,
+    "w": 204.3,
+    "h": 24
+   },
+   "digitando": {
+    "x": 33,
+    "y": 400,
+    "w": 74,
+    "h": 24
+   }
+  }
+ },
+ "mapa-0": {
+  "rota": "Arenas",
+  "texto": "Velloo Club · 2 | Perto de você · 5 | Velloo Club | Arena Maré Alta | Embaré · 1,3 km · 4 quadras de areia | 2 horários livres hoje | Velloo Club | Arena Beira-Mar | Gonzaga · 2,3 km · 4 quadras de areia | 3 horários livres hoje | Minhas reservas | Aulas | Cobranças | Filtros | Todos | Beach tennis | Padel | Tênis | Pickleball | Velloo Club | Aberta agora | Horário hoje | Início | Quadras | Torneios | Perfil",
+  "rects": {
+   "arenas-map-mode": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "arenas-map": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "a11y:Arena Pé na Areia, sem reserva no app": {
+    "x": 183,
+    "y": 292.2,
+    "w": 36,
+    "h": 68
+   },
+   "a11y:Arena Maré Alta, reserva no app": {
+    "x": 293.3,
+    "y": 361.1,
+    "w": 44,
+    "h": 84
+   },
+   "a11y:Arena Beira-Mar, reserva no app": {
+    "x": 250.3,
+    "y": 201.4,
+    "w": 44,
+    "h": 84
+   },
+   "a11y:Quadras do Canal, sem reserva no app": {
+    "x": 42.1,
+    "y": 216.4,
+    "w": 36,
+    "h": 68
+   },
+   "a11y:Areia e Rede, sem reserva no app": {
+    "x": 56.8,
+    "y": 391,
+    "w": 36,
+    "h": 68
+   },
+   "a11y:Camadas do mapa": {
+    "x": 346,
+    "y": 194,
+    "w": 44,
+    "h": 44
+   },
+   "a11y:Ir para a minha localização": {
+    "x": 346,
+    "y": 248,
+    "w": 44,
+    "h": 44
+   },
+   "a11y:Quadras perto de você": {
+    "x": 0,
+    "y": 485,
+    "w": 402,
+    "h": 698
+   },
+   "a11y:Arena Maré Alta, Velloo Club": {
+    "x": 16,
+    "y": 560,
+    "w": 292,
+    "h": 150
+   },
+   "a11y:Arena Beira-Mar, Velloo Club": {
+    "x": 318,
+    "y": 560,
+    "w": 292,
+    "h": 150
+   },
+   "arenas-mine": {
+    "x": 0,
+    "y": 722,
+    "w": 402,
+    "h": 38
+   },
+   "a11y:Minhas reservas": {
+    "x": 16,
+    "y": 722,
+    "w": 144.3,
+    "h": 38
+   },
+   "a11y:Minhas aulas": {
+    "x": 168.3,
+    "y": 722,
+    "w": 77,
+    "h": 38
+   },
+   "a11y:Minhas cobranças": {
+    "x": 253.3,
+    "y": 722,
+    "w": 110.8,
+    "h": 38
+   },
+   "a11y:Buscar arena ou cidade": {
+    "x": 54,
+    "y": 74,
+    "w": 229.1,
+    "h": 50
+   },
+   "a11y:Filtros": {
+    "x": 291.1,
+    "y": 80,
+    "w": 92.9,
+    "h": 38
+   },
+   "a11y:Esporte: Todos": {
+    "x": 12,
+    "y": 134,
+    "w": 65.4,
+    "h": 36
+   },
+   "a11y:Esporte: Beach tennis": {
+    "x": 83.4,
+    "y": 134,
+    "w": 113.1,
+    "h": 36
+   },
+   "a11y:Esporte: Padel": {
+    "x": 202.5,
+    "y": 134,
+    "w": 62.7,
+    "h": 36
+   },
+   "a11y:Esporte: Tênis": {
+    "x": 271.2,
+    "y": 134,
+    "w": 60.2,
+    "h": 36
+   },
+   "a11y:Esporte: Pickleball": {
+    "x": 337.4,
+    "y": 134,
+    "w": 89.3,
+    "h": 36
+   },
+   "a11y:Velloo Club": {
+    "x": 432.7,
+    "y": 134,
+    "w": 119.2,
+    "h": 36
+   },
+   "a11y:Aberta agora": {
+    "x": 557.8,
+    "y": 134,
+    "w": 113.5,
+    "h": 36
+   },
+   "a11y:Horário hoje": {
+    "x": 677.3,
+    "y": 134,
+    "w": 106.3,
+    "h": 36
+   },
+   "menu-bar": {
+    "x": 16,
+    "y": 784,
+    "w": 370,
+    "h": 68
+   },
+   "menu-tab-home": {
+    "x": 23,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-map": {
+    "x": 96,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-explore": {
+    "x": 175,
+    "y": 792,
+    "w": 52,
+    "h": 52
+   },
+   "menu-tab-challenges": {
+    "x": 233,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-profile": {
+    "x": 306,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   }
+  }
+ },
+ "sp:mapa-pn0": {
+  "x": 177,
+  "y": 286,
+  "w": 48,
+  "h": 81,
+  "el": {
+   "x": 183,
+   "y": 292.22,
+   "w": 36,
+   "h": 68
+  }
+ },
+ "sp:mapa-pn1": {
+  "x": 287,
+  "y": 355,
+  "w": 57,
+  "h": 97,
+  "el": {
+   "x": 293.34,
+   "y": 361.06,
+   "w": 44,
+   "h": 84
+  }
+ },
+ "sp:mapa-pn2": {
+  "x": 244,
+  "y": 195,
+  "w": 57,
+  "h": 97,
+  "el": {
+   "x": 250.34,
+   "y": 201.41,
+   "w": 44,
+   "h": 84
+  }
+ },
+ "sp:mapa-pn3": {
+  "x": 36,
+  "y": 210,
+  "w": 49,
+  "h": 81,
+  "el": {
+   "x": 42.11,
+   "y": 216.39,
+   "w": 36,
+   "h": 68
+  }
+ },
+ "mapa-0-pinos": [
+  {
+   "i": 0,
+   "txt": "Arena Pé na Areia, sem reserva no app",
+   "x": 183,
+   "y": 292.2,
+   "w": 36,
+   "h": 68
+  },
+  {
+   "i": 1,
+   "txt": "Arena Maré Alta, reserva no app",
+   "x": 293.3,
+   "y": 361.1,
+   "w": 44,
+   "h": 84
+  },
+  {
+   "i": 2,
+   "txt": "Arena Beira-Mar, reserva no app",
+   "x": 250.3,
+   "y": 201.4,
+   "w": 44,
+   "h": 84
+  },
+  {
+   "i": 3,
+   "txt": "Quadras do Canal, sem reserva no app",
+   "x": 42.1,
+   "y": 216.4,
+   "w": 36,
+   "h": 68
+  },
+  {
+   "i": 4,
+   "txt": "Areia e Rede, sem reserva no app",
+   "x": 56.8,
+   "y": 391,
+   "w": 36,
+   "h": 68
+  }
+ ],
+ "mapa-1": {
+  "rota": "Arenas",
+  "texto": "Arena Pé na Areia | Velloo Club · 2 | Perto de você · 5 | Velloo Club | Arena Maré Alta | Embaré · 1,3 km · 4 quadras de areia | 2 horários livres hoje | Velloo Club | Arena Beira-Mar | Gonzaga · 2,3 km · 4 quadras de areia | 3 horários livres hoje | Minhas reservas | Aulas | Cobranças | Arena Pé na Areia | Sem reserva no app | 1,2 km de você · Ponta da Praia | Beach tennis | 41 atletas do Velloo jogaram aqui em dezembro | Ver perfil | Como chegar | Arena Pé na Areia | Início | Quadras | Torneios | Perfil",
+  "rects": {
+   "arenas-map-mode": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "arenas-map": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "a11y:Arena Maré Alta, reserva no app": {
+    "x": 293.3,
+    "y": 360.8,
+    "w": 44,
+    "h": 84
+   },
+   "a11y:Arena Beira-Mar, reserva no app": {
+    "x": 250.3,
+    "y": 201.2,
+    "w": 44,
+    "h": 84
+   },
+   "a11y:Quadras do Canal, sem reserva no app": {
+    "x": 42.1,
+    "y": 216.2,
+    "w": 36,
+    "h": 68
+   },
+   "a11y:Areia e Rede, sem reserva no app": {
+    "x": 56.8,
+    "y": 390.8,
+    "w": 36,
+    "h": 68
+   },
+   "a11y:Arena Pé na Areia, sem reserva no app": {
+    "x": 135,
+    "y": 260,
+    "w": 132,
+    "h": 132
+   },
+   "a11y:Ir para a minha localização": {
+    "x": 346,
+    "y": 194,
+    "w": 44,
+    "h": 44
+   },
+   "a11y:Ver perfil de Arena Pé na Areia": {
+    "x": 28,
+    "y": 574,
+    "w": 76,
+    "h": 76
+   },
+   "a11y:Lucas Almeida": {
+    "x": 28,
+    "y": 662,
+    "w": 30,
+    "h": 30
+   },
+   "a11y:Bia Ferreira": {
+    "x": 50,
+    "y": 662,
+    "w": 30,
+    "h": 30
+   },
+   "a11y:Bruno Lima": {
+    "x": 72,
+    "y": 662,
+    "w": 30,
+    "h": 30
+   },
+   "a11y:Ver perfil": {
+    "x": 28,
+    "y": 704,
+    "w": 188,
+    "h": 44
+   },
+   "a11y:Voltar": {
+    "x": 12,
+    "y": 74,
+    "w": 48,
+    "h": 48
+   },
+   "a11y:Limpar busca": {
+    "x": 346,
+    "y": 79,
+    "w": 38,
+    "h": 38
+   },
+   "menu-bar": {
+    "x": 16,
+    "y": 784,
+    "w": 370,
+    "h": 68
+   },
+   "menu-tab-home": {
+    "x": 23,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-map": {
+    "x": 96,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-explore": {
+    "x": 175,
+    "y": 792,
+    "w": 52,
+    "h": 52
+   },
+   "menu-tab-challenges": {
+    "x": 233,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-profile": {
+    "x": 306,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   }
+  },
+  "verPerfil": {
+   "x": 28,
+   "y": 704,
+   "w": 188,
+   "h": 44
+  }
+ },
+ "sp:mapa-pc0": {
+  "x": 287,
+  "y": 354,
+  "w": 57,
+  "h": 97,
+  "el": {
+   "x": 293.34,
+   "y": 360.83,
+   "w": 44,
+   "h": 84
+  }
+ },
+ "sp:mapa-pc1": {
+  "x": 244,
+  "y": 195,
+  "w": 57,
+  "h": 97,
+  "el": {
+   "x": 250.34,
+   "y": 201.17,
+   "w": 44,
+   "h": 84
+  }
+ },
+ "sp:mapa-pc2": {
+  "x": 36,
+  "y": 210,
+  "w": 49,
+  "h": 81,
+  "el": {
+   "x": 42.11,
+   "y": 216.16,
+   "w": 36,
+   "h": 68
+  }
+ },
+ "sp:mapa-pc3": {
+  "x": 50,
+  "y": 384,
+  "w": 49,
+  "h": 81,
+  "el": {
+   "x": 56.75,
+   "y": 390.78,
+   "w": 36,
+   "h": 68
+  }
+ },
+ "mapa-1-pinos": [
+  {
+   "i": 0,
+   "txt": "Arena Maré Alta, reserva no app",
+   "x": 293.3,
+   "y": 360.8,
+   "w": 44,
+   "h": 84
+  },
+  {
+   "i": 1,
+   "txt": "Arena Beira-Mar, reserva no app",
+   "x": 250.3,
+   "y": 201.2,
+   "w": 44,
+   "h": 84
+  },
+  {
+   "i": 2,
+   "txt": "Quadras do Canal, sem reserva no app",
+   "x": 42.1,
+   "y": 216.2,
+   "w": 36,
+   "h": 68
+  },
+  {
+   "i": 3,
+   "txt": "Areia e Rede, sem reserva no app",
+   "x": 56.8,
+   "y": 390.8,
+   "w": 36,
+   "h": 68
+  },
+  {
+   "i": 4,
+   "txt": "Arena Pé na Areia, sem reserva no app",
+   "x": 135,
+   "y": 260,
+   "w": 132,
+   "h": 132
+  }
+ ],
+ "sp:mapa-pn4": {
+  "x": 50,
+  "y": 385,
+  "w": 49,
+  "h": 81,
+  "el": {
+   "x": 56.75,
+   "y": 391.02,
+   "w": 36,
+   "h": 68
+  }
+ },
+ "sp:mapa-pc4": {
+  "x": 129,
+  "y": 254,
+  "w": 144,
+  "h": 144,
+  "el": {
+   "x": 135,
+   "y": 260,
+   "w": 132,
+   "h": 132
+  }
+ }
+}

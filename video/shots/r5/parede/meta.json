@@ -1,0 +1,134 @@
+{
+ "classic": {
+  "x": 40,
+  "y": 40,
+  "w": 612,
+  "h": 474.609375,
+  "layout": {
+   "base": 204,
+   "anchor": "center",
+   "scrim": "flat"
+  }
+ },
+ "resetLines": {
+  "x": 40,
+  "y": 40,
+  "w": 450,
+  "h": 387.375,
+  "layout": {
+   "base": 150,
+   "anchor": "bottomLeft",
+   "scrim": "mark"
+  }
+ },
+ "strokes": {
+  "x": 40,
+  "y": 40,
+  "w": 612,
+  "h": 405.609375,
+  "layout": {
+   "base": 204,
+   "anchor": "bottom",
+   "scrim": "bottom"
+  }
+ },
+ "heart": {
+  "x": 40,
+  "y": 40,
+  "w": 612,
+  "h": 381.609375,
+  "layout": {
+   "base": 204,
+   "anchor": "bottom",
+   "scrim": "bottom"
+  }
+ },
+ "grid": {
+  "x": 40,
+  "y": 40,
+  "w": 612,
+  "h": 273.609375,
+  "layout": {
+   "base": 204,
+   "anchor": "bottom",
+   "scrim": "bottom"
+  }
+ },
+ "signature.list": {
+  "x": 40,
+  "y": 40,
+  "w": 450,
+  "h": 255.4375,
+  "layout": {
+   "base": 150,
+   "anchor": "bottomLeft",
+   "scrim": "mark"
+  }
+ },
+ "signature.seal": {
+  "x": 40,
+  "y": 40,
+  "w": 570,
+  "h": 75.828125,
+  "layout": {
+   "base": 190,
+   "anchor": "bottomLeft",
+   "scrim": "mark"
+  }
+ },
+ "signature.center": {
+  "x": 40,
+  "y": 40,
+  "w": 510,
+  "h": 215.96875,
+  "layout": {
+   "base": 170,
+   "anchor": "bottomLeft",
+   "scrim": "mark"
+  }
+ },
+ "resetSplits": {
+  "x": 40,
+  "y": 40,
+  "w": 420,
+  "h": 452.828125,
+  "layout": {
+   "base": 140,
+   "anchor": "bottomLeft",
+   "scrim": "mark"
+  }
+ },
+ "vertical.session": {
+  "x": 40,
+  "y": 40,
+  "w": 360,
+  "h": 677.1875,
+  "layout": {
+   "base": 120,
+   "anchor": "bottomLeft",
+   "scrim": "mark"
+  }
+ },
+ "vertical.resetAvg": {
+  "x": 40,
+  "y": 40,
+  "w": 552,
+  "h": 424.71875,
+  "layout": {
+   "base": 184,
+   "anchor": "center",
+   "scrim": "mark"
+  }
+ },
+ "vertical.column": {
+  "x": 40,
+  "y": 40,
+  "w": 360,
+  "h": 423.875,
+  "layout": {
+   "base": 120,
+   "anchor": "bottomLeft",
+   "scrim": "mark"
+  }
+ }
+}

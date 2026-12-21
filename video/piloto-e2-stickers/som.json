@@ -1,0 +1,128 @@
+[
+{
+"t": 0.0,
+"tipo": "troca",
+"dur": 0.9
+},
+{
+"t": 1.5,
+"tipo": "troca",
+"dur": 0.5
+},
+{
+"t": 2.35,
+"tipo": "toque"
+},
+{
+"t": 3.35,
+"tipo": "ok"
+},
+{
+"t": 4.1,
+"tipo": "sobe",
+"dur": 0.8
+},
+{
+"t": 5.5,
+"tipo": "troca",
+"dur": 0.8
+},
+{
+"t": 7.0,
+"tipo": "sobe",
+"dur": 0.6
+},
+{
+"t": 8.75,
+"tipo": "toque"
+},
+{
+"t": 9.05,
+"tipo": "troca",
+"dur": 0.75
+},
+{
+"t": 12.15,
+"tipo": "toque"
+},
+{
+"t": 12.35,
+"tipo": "sobe",
+"dur": 0.9
+},
+{
+"t": 13.75,
+"tipo": "conta",
+"dur": 1.1
+},
+{
+"t": 16.0,
+"tipo": "troca",
+"dur": 0.9
+},
+{
+"t": 18.95,
+"tipo": "troca",
+"dur": 0.8
+},
+{
+"t": 19.85,
+"tipo": "conta",
+"dur": 1.2
+},
+{
+"t": 23.1,
+"tipo": "troca",
+"dur": 0.7
+},
+{
+"t": 25.9,
+"tipo": "sobe",
+"dur": 0.9
+},
+{
+"t": 27.5,
+"tipo": "toque"
+},
+{
+"t": 27.7,
+"tipo": "sobe",
+"dur": 0.5
+},
+{
+"t": 28.85,
+"tipo": "toque"
+},
+{
+"t": 29.1,
+"tipo": "troca",
+"dur": 0.8
+},
+{
+"t": 30.85,
+"tipo": "toque"
+},
+{
+"t": 31.05,
+"tipo": "sobe",
+"dur": 0.8
+},
+{
+"t": 32.55,
+"tipo": "troca",
+"dur": 0.8
+},
+{
+"t": 34.65,
+"tipo": "toque"
+},
+{
+"t": 34.9,
+"tipo": "sobe",
+"dur": 0.9
+},
+{
+"t": 38.2,
+"tipo": "marca"
+}
+]

@@ -1,0 +1,250 @@
+{
+ "card-aberto": {
+  "x": 51,
+  "y": 339,
+  "w": 300,
+  "h": 315,
+  "r": "22px",
+  "fundo": "rgba(0, 0, 0, 0)"
+ },
+ "biaFim": {
+  "#social-page-scroll": {
+   "x": 0,
+   "y": 110,
+   "w": 402,
+   "h": 764
+  },
+  "#social-page-card": {
+   "x": 16,
+   "y": 13,
+   "w": 370,
+   "h": 733
+  },
+  "Sortudo do dia, Lucas": {
+   "x": 43,
+   "y": 613,
+   "w": 166.2,
+   "h": 28
+  },
+  "Bia Ferreira": {
+   "x": 86,
+   "y": 257.5,
+   "w": 26,
+   "h": 26
+  },
+  "Lucas Almeida": {
+   "x": 107,
+   "y": 257.5,
+   "w": 26,
+   "h": 26
+  },
+  "Bruno Lima": {
+   "x": 269,
+   "y": 257.5,
+   "w": 26,
+   "h": 26
+  },
+  "Camila Reis": {
+   "x": 290,
+   "y": 257.5,
+   "w": 26,
+   "h": 26
+  },
+  "Abrir o card do jogo": {
+   "x": 181,
+   "y": 346,
+   "w": 40,
+   "h": 16
+  },
+  "Lucas no jogo · Bruno e Camila marcados. Ver quem foi marcado": {
+   "x": 33,
+   "y": 663,
+   "w": 243,
+   "h": 24
+  },
+  "Reagir, 25 reações": {
+   "x": 30,
+   "y": 700,
+   "w": 71,
+   "h": 32
+  },
+  "Ver quem reagiu, 25 reações": {
+   "x": 101,
+   "y": 700,
+   "w": 28.2,
+   "h": 32
+  },
+  "Comentar, 4 comentários": {
+   "x": 134.2,
+   "y": 699,
+   "w": 45.8,
+   "h": 34
+  },
+  "Encaminhar": {
+   "x": 184.1,
+   "y": 699,
+   "w": 34,
+   "h": 34
+  },
+  "Compartilhar": {
+   "x": 339,
+   "y": 699,
+   "w": 34,
+   "h": 34
+  }
+ },
+ "bandeja": {
+  "caixa": {
+   "x": 45,
+   "y": 322.5,
+   "w": 312,
+   "h": 114
+  },
+  "raio": "22px",
+  "Jogão": {
+   "x": 58,
+   "y": 337.5,
+   "w": 68.5,
+   "h": 80
+  },
+  "Curti": {
+   "x": 130.5,
+   "y": 337.5,
+   "w": 68.5,
+   "h": 80
+  },
+  "Risada": {
+   "x": 203,
+   "y": 337.5,
+   "w": 68.5,
+   "h": 80
+  },
+  "Gelado": {
+   "x": 275.5,
+   "y": 337.5,
+   "w": 68.5,
+   "h": 80
+  }
+ },
+ "biaReagiu": {
+  "#social-page-scroll": {
+   "x": 0,
+   "y": 110,
+   "w": 402,
+   "h": 764
+  },
+  "#social-page-card": {
+   "x": 16,
+   "y": 13,
+   "w": 370,
+   "h": 733
+  },
+  "Sortudo do dia, Lucas": {
+   "x": 43,
+   "y": 613,
+   "w": 166.2,
+   "h": 28
+  },
+  "Bia Ferreira": {
+   "x": 86,
+   "y": 257.5,
+   "w": 26,
+   "h": 26
+  },
+  "Lucas Almeida": {
+   "x": 107,
+   "y": 257.5,
+   "w": 26,
+   "h": 26
+  },
+  "Bruno Lima": {
+   "x": 269,
+   "y": 257.5,
+   "w": 26,
+   "h": 26
+  },
+  "Camila Reis": {
+   "x": 290,
+   "y": 257.5,
+   "w": 26,
+   "h": 26
+  },
+  "Abrir o card do jogo": {
+   "x": 181,
+   "y": 346,
+   "w": 40,
+   "h": 16
+  },
+  "Lucas no jogo · Bruno e Camila marcados. Ver quem foi marcado": {
+   "x": 33,
+   "y": 663,
+   "w": 243,
+   "h": 24
+  },
+  "Sua reação: Risada. 26 reações": {
+   "x": 30,
+   "y": 700,
+   "w": 71,
+   "h": 32
+  },
+  "Ver quem reagiu, 26 reações": {
+   "x": 101,
+   "y": 700,
+   "w": 28.4,
+   "h": 32
+  },
+  "Comentar, 4 comentários": {
+   "x": 134.4,
+   "y": 699,
+   "w": 45.8,
+   "h": 34
+  },
+  "Encaminhar": {
+   "x": 184.3,
+   "y": 699,
+   "w": 34,
+   "h": 34
+  },
+  "Compartilhar": {
+   "x": 339,
+   "y": 699,
+   "w": 34,
+   "h": 34
+  }
+ },
+ "recibo": {
+  "disco": {
+   "x": 145,
+   "y": 323.5,
+   "w": 112,
+   "h": 112
+  }
+ },
+ "card-compacto": {
+  "x": 43,
+  "y": 320,
+  "w": 316,
+  "h": 154,
+  "r": "22px",
+  "fundo": "rgba(0, 0, 0, 0)"
+ },
+ "foto": {
+  "foto": {
+   "x": 33,
+   "y": 458,
+   "w": 336,
+   "h": 300
+  },
+  "r": "22px",
+  "cap": {
+   "x": 43,
+   "y": 720,
+   "w": 150.9,
+   "h": 28
+  }
+ },
+ "dsf": {
+  "3": true,
+  "6": true
+ }
+}

@@ -1,0 +1,162 @@
+/* ============================================================================
+   KIT DE MOTION · Velloo · vídeos de dezembro/2026 (1080×1920, 30 fps, 136 BPM)
+   Um só sistema para as 9 peças. Como usar: kit/LEIA.md.
+   Caminhos de fonte são relativos a ESTE arquivo (kit/fonts/…).
+   ========================================================================== */
+
+/* ---------- fontes (locais) ---------- */
+@font-face{font-family:"Archivo";src:url("fonts/Archivo-VF.ttf") format("truetype");font-weight:100 900;font-stretch:62% 125%;font-display:block}
+@font-face{font-family:"DM Sans";src:url("fonts/DMSans.ttf") format("truetype");font-weight:100 1000;font-display:block}
+@font-face{font-family:"Creato";src:url("fonts/CreatoDisplay.otf") format("opentype");font-weight:100 900;font-display:block}
+@font-face{font-family:"Serotiva";src:url("fonts/Serotina.ttf") format("truetype");font-weight:300 900;font-display:block}
+@font-face{font-family:"Clash";src:url("fonts/ClashDisplay-Regular.otf") format("opentype");font-weight:400;font-display:block}
+@font-face{font-family:"Clash";src:url("fonts/ClashDisplay-Medium.otf") format("opentype");font-weight:500;font-display:block}
+@font-face{font-family:"Clash";src:url("fonts/ClashDisplay-Semibold.otf") format("opentype");font-weight:600;font-display:block}
+@font-face{font-family:"Clash";src:url("fonts/ClashDisplay-Bold.otf") format("opentype");font-weight:700;font-display:block}
+
+:root{
+  --preto:#000; --branco:#fff; --azul:#4FD4E3;            /* fora das telas do App: só estas três */
+  --club-a:#071C23; --club-b:#0B2A33; --club-fecho:#0D5C6D; --club-problema:#FF5A5F;
+  --card-w:760px; --card-h:1652px; --card-r:46px;         /* PNG 1206×2622 → 760×1652 */
+}
+
+/* ---------- palco e temas ---------- */
+/* .palco = a primeira <div> dentro da raiz de cada cena. Ocupa o quadro e recorta. */
+.palco{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;color:#fff}
+.theme-app{background:#000}
+/* Club: campo escuro com UM brilho da marca (alto, à direita). Nunca #16B0C4 de fundo. */
+.theme-club{background:
+  radial-gradient(1150px 950px at 84% 10%,rgba(79,212,227,.20) 0%,rgba(79,212,227,.06) 38%,rgba(79,212,227,0) 64%),
+  linear-gradient(180deg,#0B2A33 0%,#071C23 100%)}
+.theme-club.fecho{background:#0D5C6D}                     /* cena de fechamento do Club */
+
+/* tudo que entra depois do começo da cena nasce invisível NO CSS (nunca tl.set no tempo 0) */
+.oc{opacity:0}
+/* deriva (K.drift) e batida (K.bump): escala/translação independentes do transform que o GSAP anima */
+.k-drift{scale:calc(var(--k-ds,1) * var(--k-bs,1));translate:var(--k-dx,0px) var(--k-dy,0px)}
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
+
+/* ---------- texto de capítulo (Archivo extra-bold larga) ---------- */
+/* Uma <span class="ln"> por linha (quebra decidida por você, nunca <br>). K.words() fatia em palavras. */
+.cap{position:absolute;left:60px;width:960px;text-align:center;color:#fff;
+  font-family:"Archivo",sans-serif;font-weight:800;font-stretch:125%;
+  font-variation-settings:"wght" var(--wght,800),"wdth" var(--wdth,125);
+  font-size:132px;line-height:.95;letter-spacing:-.022em;font-kerning:normal;
+  font-feature-settings:"kern" 1,"liga" 1}
+.cap .ln{display:block;white-space:nowrap}
+.cap .w{display:inline-block;will-change:transform,filter,opacity}
+.cap.peso{--wght:900}                                       /* frase com mais peso (2ª do gancho) */
+.cap .az{color:var(--azul)}                                 /* só número */
+/* centro vertical do quadro: ponha a .cap dentro de .meio. Fica 25 px acima do meio geométrico de propósito
+   (centro óptico: a tinta de um texto de 2–3 linhas cai em y ≈ 945, dentro da zona segura 230–1520). */
+.meio{position:absolute;left:0;top:0;width:1080px;height:1920px;box-sizing:border-box;padding-bottom:50px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center}
+.meio > .cap{position:relative;left:auto}
+/* linha de apoio (assinatura, @): Archivo média, largura normal-larga */
+.apoio{font-family:"Archivo",sans-serif;font-weight:500;font-stretch:112%;
+  font-variation-settings:"wght" var(--wght,500),"wdth" var(--wdth,112);
+  font-size:46px;line-height:1.15;letter-spacing:-.005em;color:#fff;text-align:center;white-space:nowrap}
+.apoio .w{display:inline-block;will-change:transform,filter,opacity}
+
+/* ---------- card de tela (captura do app, sem moldura) ---------- */
+/* Centralizado no quadro por margem (não use transform para centrar: o GSAP é dono do transform). */
+.card{position:absolute;left:50%;top:50%;width:760px;height:1652px;margin:-826px 0 0 -380px;
+  border-radius:46px;overflow:hidden;background:#0A0C0F;
+  box-shadow:0 0 0 1.5px rgba(255,255,255,.085),0 50px 110px -30px rgba(0,0,0,.9);
+  will-change:transform,filter,opacity}
+.card img{display:block;width:760px;height:auto}
+/* camadas para rolar: .fundo parado, .rola anda (K.scrollIn), .topo/.pe parados por cima */
+.card .fundo,.card .rola,.card .topo,.card .pe{position:absolute;left:0;width:760px}
+.card .fundo{top:0}
+.card .rola{top:0;will-change:transform}
+.card .topo{top:0;z-index:2}
+.card .pe{bottom:0;z-index:2}
+/* recorte: pedaço de tela que salta do card (sticker, cartão, chip). Tamanho e posição no style do elemento. */
+.recorte{position:absolute;border-radius:30px;overflow:hidden;background:#0A0C0F;
+  box-shadow:0 0 0 1.5px rgba(255,255,255,.10),0 40px 80px -20px rgba(0,0,0,.85);will-change:transform,filter,opacity}
+.recorte img{display:block;width:100%;height:auto}
+
+/* espaço reservado (até a captura chegar): troque por <img> e tire a classe .vazio */
+.card.vazio,.recorte.vazio{background:linear-gradient(180deg,#15171A 0%,#0E1012 100%);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5em;padding:0 8%;box-sizing:border-box;text-align:center;font-size:34px}
+.card.vazio::before,.recorte.vazio::before{content:attr(data-nome);font:600 1em/1.2 "Archivo",sans-serif;font-stretch:112%;color:#596069}
+.card.vazio::after,.recorte.vazio::after{content:attr(data-arq);font:500 .65em/1.2 "DM Sans",sans-serif;color:#3D434B}
+.recorte.vazio{font-size:24px}
+
+/* ---------- push do iOS (escuro) ---------- */
+/* <div class="push"><img class="ic" src="kit/img/app-icon.png"><div class="tx">
+     <div class="l1"><b>Velloo</b><span>agora</span></div><div class="l2">texto do push (do código)</div></div></div> */
+.push{position:absolute;left:50%;top:250px;width:900px;margin-left:-450px;padding:28px 34px 30px 28px;
+  border-radius:54px;background:rgba(34,35,38,.96);
+  box-shadow:0 0 0 1.5px rgba(255,255,255,.10),0 44px 90px -10px rgba(0,0,0,.75);
+  display:flex;gap:26px;align-items:center;color:#fff;
+  font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;will-change:transform,filter,opacity}
+.push .ic{width:92px;height:92px;border-radius:21px;flex:none;display:block}
+.push .tx{flex:1;min-width:0}
+.push .l1{display:flex;justify-content:space-between;align-items:baseline;font-size:35px;line-height:1.2;font-weight:600;letter-spacing:-.012em}
+.push .l1 b{font-weight:600}
+.push .l1 span{font-size:30px;font-weight:400;color:rgba(235,235,245,.58)}
+.push .l2{margin-top:3px;font-size:35px;line-height:1.22;font-weight:400;letter-spacing:-.012em;color:#fff}
+.theme-club .push{background:rgba(20,38,45,.96)}
+
+/* ---------- Club: legenda de passo (DM Sans 500, minúscula, palavra-chave em pílula de vidro) ---------- */
+.leg{position:absolute;left:70px;width:940px;text-align:center;font:500 56px/1.18 "DM Sans",sans-serif;letter-spacing:-.012em;color:#fff}
+.leg .w{display:inline-block}
+.leg .pil{display:inline-block;padding:.02em .34em .09em;border-radius:.52em;color:#4FD4E3;
+  background:rgba(79,212,227,.14);box-shadow:inset 0 0 0 1.5px rgba(79,212,227,.5)}
+.leg .pil.ruim{color:#FF5A5F;background:rgba(255,90,95,.13);box-shadow:inset 0 0 0 1.5px rgba(255,90,95,.5)}
+
+/* ---------- Club: aparelho herói (moldura de kit/aparelhos.css = refs/club-eco/devices.css) ---------- */
+/* Celular inteiro, de frente, na proporção da captura 1206×2622. Tamanho por --h (altura total, ≥ 1152 px = 60% do quadro);
+   a largura sai sozinha. Centrado na horizontal; ponha o `top` no style. Marcação completa no LEIA. */
+.mphone.heroi{--h:1370px;--r:84px;--w:calc((var(--h) - 22px) * 0.45995 + 22px);
+  left:50%;width:var(--w);height:var(--h);margin-left:calc(var(--w) / -2);will-change:transform,filter,opacity}
+.mphone.heroi .btn.e1{left:-3px;top:17%;height:3.4%}.mphone.heroi .btn.e2{left:-3px;top:24%;height:6.4%}
+.mphone.heroi .btn.e3{left:-3px;top:32.5%;height:6.4%}.mphone.heroi .btn.d1{right:-3px;top:27%;height:10.5%}
+
+/* ---------- logo (K.logo monta as peças; ver LEIA) ---------- */
+.logo{position:absolute;color:#fff}
+.logo .pc{position:absolute;left:0;top:0;width:100%;height:100%;will-change:transform,filter,opacity}
+.logo .pc svg{display:block;width:100%;height:100%;overflow:visible}
+.logo .pc.arco{color:var(--azul)}
+
+/* ---------- guia da zona segura (só para conferir; tire antes do render) ---------- */
+/* <div class="guia"></div> dentro do .palco: faixas vermelhas = fora de y 230–1520; canto = botões do Reels */
+.guia{position:absolute;inset:0;z-index:999;pointer-events:none;
+  background:linear-gradient(180deg,rgba(255,0,60,.22) 0 230px,transparent 230px 1520px,rgba(255,0,60,.22) 1520px 1920px)}
+.guia::after{content:"";position:absolute;left:960px;top:1100px;width:120px;height:600px;background:rgba(255,200,0,.22)}
+
+/* ---------- App: short explicativo (rodada 2, 07/12) ---------- */
+/* Passo explicado: legenda no alto (número do passo em ciano + frase em até 2 linhas) e as telas 336 px mais
+   baixas, com o card sangrando pela base do quadro. Marcação e regras no LEIA, seção 8 ("Short explicativo"). */
+.desce{position:absolute;left:0;top:0;width:1080px;height:1920px;transform:translateY(336px)}
+.exp{position:absolute;left:90px;top:236px;width:900px;height:214px;display:flex;flex-direction:column;
+  align-items:center;justify-content:flex-end;gap:16px;text-align:center;color:#fff;z-index:6}
+.exp .n{flex:none;width:58px;height:58px;border-radius:50%;box-shadow:inset 0 0 0 3px var(--azul);color:var(--azul);
+  display:flex;align-items:center;justify-content:center;font-family:"Archivo",sans-serif;font-weight:800;
+  font-variation-settings:"wght" 800,"wdth" 112;font-size:32px;line-height:1;font-variant-numeric:tabular-nums;
+  will-change:transform,filter,opacity}
+.exp .t{font-family:"Archivo",sans-serif;font-weight:700;font-stretch:108%;font-variation-settings:"wght" 700,"wdth" 108;
+  font-size:56px;line-height:1.1;letter-spacing:-.016em}
+.exp .t .ln{display:block;white-space:nowrap}
+.exp .t .w{display:inline-block;will-change:transform,filter,opacity}
+.exp .t .az{color:var(--azul)}                               /* só número */
+/* "o que é": rótulo com o nome da função + a definição em texto de capítulo menor (dentro de .meio) */
+.rot{font-family:"Archivo",sans-serif;font-weight:600;font-stretch:112%;font-variation-settings:"wght" 600,"wdth" 112;
+  font-size:38px;line-height:1;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.6);
+  text-align:center;white-space:nowrap;margin-bottom:44px;will-change:transform,filter,opacity}
+.cap.def{font-size:64px;line-height:1.1;letter-spacing:-.02em}   /* linha mais larga ≤ 900 px: meça */
+
+/* ---------- App: modo tutorial (rodada 3, 07/12) ---------- */
+/* O dedo que mostra cada toque (K.toque): chega, pousa, aperta (o anel abre) e some. Vai DENTRO da .desce,
+   posicionado por x/y do GSAP (centro do alvo em px do quadro, na conta de antes da .desce). */
+.dedo{position:absolute;left:0;top:0;width:88px;height:88px;margin:-44px 0 0 -44px;border-radius:50%;
+  background:rgba(255,255,255,.30);box-shadow:inset 0 0 0 3px rgba(255,255,255,.92),0 12px 34px rgba(0,0,0,.5);
+  opacity:0;z-index:9;will-change:transform,opacity;pointer-events:none}
+.dedo i{position:absolute;left:0;top:0;width:100%;height:100%;border-radius:50%;box-shadow:inset 0 0 0 4px #fff;opacity:0;
+  will-change:transform,opacity}
+/* nome do botão dentro da legenda, igual ao que está escrito na tela: <span class="bt">Usar nos stickers</span> */
+.exp .t .bt{display:inline-block;padding:.03em .3em .09em;margin:0 .04em;border-radius:.42em;white-space:nowrap;
+  background:rgba(255,255,255,.10);box-shadow:inset 0 0 0 2.5px rgba(255,255,255,.6)}
+/* contador do passo em pílula: <div class="n de">2 de 5</div> */
+.exp .n.de{width:auto;height:54px;padding:0 22px;border-radius:27px;font-size:28px;letter-spacing:.01em;white-space:nowrap}

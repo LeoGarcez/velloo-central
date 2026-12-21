@@ -1,0 +1,56 @@
+{
+ "kind": "game",
+ "sport": "Beach Tennis",
+ "durationMinutes": 90,
+ "effort": 40,
+ "intensity": "moderate",
+ "playedAt": "2026-12-05T21:40:16.677Z",
+ "partnerIds": [
+  "665000000000000000000002",
+  "665000000000000000000003",
+  "665000000000000000000004"
+ ],
+ "format": "doubles",
+ "competitive": false,
+ "standings": [
+  {
+   "user": "665000000000000000000001",
+   "side": "team"
+  },
+  {
+   "user": "665000000000000000000002",
+   "side": "team"
+  },
+  {
+   "user": "665000000000000000000003",
+   "side": "opponent"
+  },
+  {
+   "user": "665000000000000000000004",
+   "side": "opponent"
+  }
+ ],
+ "sets": [
+  {
+   "teamGames": 6,
+   "opponentGames": 4
+  },
+  {
+   "teamGames": 6,
+   "opponentGames": 3
+  }
+ ],
+ "scoreRules": {
+  "bestOf": 3,
+  "advantage": false,
+  "goldenPoint": true,
+  "tiebreakAt": 6,
+  "superTiebreak": true
+ },
+ "place": {
+  "gym": "665000000000000000000020",
+  "name": "Arena Pé na Areia"
+ },
+ "location": "Arena Pé na Areia",
+ "source": "manual"
+}

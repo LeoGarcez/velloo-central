@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "git pull --ff-only --quiet && echo \"velloo-central atualizado (git pull feito ao abrir).\" || echo \"ATENCAO: o git pull do velloo-central FALHOU ao abrir. Avise o usuario antes de qualquer coisa: o material pode estar desatualizado.\"",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}

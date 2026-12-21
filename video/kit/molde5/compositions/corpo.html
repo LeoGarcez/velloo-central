@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="UTF-8" /></head><body><template>
+<!-- MOLDE da rodada 6 (linguagem de cinema). Edite o HTML aqui e o movimento em movimento.js (python3 junta.py embute). -->
+<style>#corpo { position: absolute; inset: 0; }</style>
+<div id="corpo" data-composition-id="corpo" data-width="1080" data-height="1920">
+  <div class="palco r5">
+    <!-- 1. ambiente: foto desfocada atrás do aparelho + véu -->
+    <img class="full" id="amb" src="shots/r5/fundo/bt-noite-blur.jpg" alt="" /><div id="escuro"></div>
+
+    <!-- 2. cenas de foto em tela cheia (placa + recorte = profundidade); ficam FORA do mundo -->
+    <div class="grupo" id="cA"><img class="full" id="pl" src="shots/r5/fundo/nay-placa-pb.jpg" alt="" /><img class="full" id="ct" src="shots/r5/fundo/nay-corte-pb.png" alt="" /></div>
+
+    <!-- 3. o mundo: aparelho(s), pedaços soltos, toques -->
+    <div id="mundo"><div id="orb">
+      <div id="ent">
+        <div class="fone" id="fone"><div class="vis">
+          <div class="tela" id="t1"><img src="shots/r4/d5/inicio.png" alt="" /></div>
+        </div><div class="refl" id="refl"><i></i></div><div class="ilha"></div></div>
+      </div>
+      <div id="chip"></div>
+      <div class="tq" id="d1"></div>
+    </div></div>
+
+    <!-- 4. por cima de tudo: vinheta, faixas do título, fecho, títulos -->
+    <div id="vin"></div><div id="topo"></div><div class="oc" id="topoF"></div>
+    <div class="tt" id="f1"><span class="m"><i>Título</i></span><span class="m"><i>um</i></span></div>
+    <div class="tt" id="f2"><span class="m"><i>Título</i></span><span class="m"><i>dois</i></span></div>
+  </div>
+</div>
+<script>
+</script></template></body></html>

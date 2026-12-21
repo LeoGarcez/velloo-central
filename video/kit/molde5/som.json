@@ -1,0 +1,5 @@
+[
+  { "t": 0.0, "tipo": "troca", "dur": 0.9 },
+  { "t": 3.4, "tipo": "toque" },
+  { "t": 9.0, "tipo": "marca" }
+]

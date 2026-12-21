@@ -1,0 +1,114 @@
+{
+ "rola": 0,
+ "radios": [
+  "Individual",
+  "Duplas fixas",
+  "Qualquer participante",
+  "Só eu (organizador)",
+  "Cada um lança, o adversário confirma",
+  "Vitórias",
+  "Games",
+  null,
+  null,
+  "Set até 6",
+  null,
+  null,
+  "Set curto até 4",
+  "Até 6 sem tie-break",
+  "Melhor de 7 games",
+  "Melhor de 9 games",
+  "Outro"
+ ],
+ "individual": {
+  "r": {
+   "x": 16,
+   "y": 604,
+   "w": 181,
+   "h": 59
+  },
+  "marcado": null,
+  "fundo": "rgba(79, 212, 227, 0.26)",
+  "raio": "22px",
+  "borda": "rgb(79, 212, 227) 1px",
+  "textos": [
+   {
+    "t": "Individual",
+    "r": {
+     "x": 63,
+     "y": 617,
+     "w": 63.38,
+     "h": 20
+    },
+    "f": {
+     "ff": "Serotiva",
+     "fs": "14px",
+     "fw": "700",
+     "lh": "20px",
+     "cor": "rgb(249, 250, 251)"
+    }
+   },
+   {
+    "t": "dupla nova a cada rodada",
+    "r": {
+     "x": 63,
+     "y": 636,
+     "w": 115.27,
+     "h": 14
+    },
+    "f": {
+     "ff": "Serotiva",
+     "fs": "10px",
+     "fw": "600",
+     "lh": "13px",
+     "cor": "rgb(188, 197, 211)"
+    }
+   }
+  ]
+ },
+ "duplas": {
+  "r": {
+   "x": 205,
+   "y": 604,
+   "w": 181,
+   "h": 59
+  },
+  "marcado": null,
+  "fundo": "rgba(14, 22, 42, 0.44)",
+  "raio": "22px",
+  "borda": "rgba(255, 255, 255, 0.2) 1px",
+  "textos": [
+   {
+    "t": "Duplas fixas",
+    "r": {
+     "x": 252,
+     "y": 617,
+     "w": 81.25,
+     "h": 20
+    },
+    "f": {
+     "ff": "Serotiva",
+     "fs": "14px",
+     "fw": "700",
+     "lh": "20px",
+     "cor": "rgb(249, 250, 251)"
+    }
+   },
+   {
+    "t": "a dupla joga junta",
+    "r": {
+     "x": 252,
+     "y": 636,
+     "w": 79.72,
+     "h": 14
+    },
+    "f": {
+     "ff": "Serotiva",
+     "fs": "10px",
+     "fw": "600",
+     "lh": "13px",
+     "cor": "rgb(188, 197, 211)"
+    }
+   }
+  ]
+ }
+}

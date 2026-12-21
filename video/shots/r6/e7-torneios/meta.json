@@ -1,0 +1,1307 @@
+{
+ "bt": {
+  "esporte": "Beach tennis",
+  "campo": {
+   "x": 16,
+   "y": 705,
+   "w": 370,
+   "h": 48
+  },
+  "menu": {
+   "x": 16,
+   "y": 201,
+   "w": 370,
+   "h": 498
+  },
+  "fundo": "rgba(16, 24, 42, 0.98)",
+  "raio": "16px",
+  "borda": "rgba(255, 255, 255, 0.2) 1px",
+  "dentroDoRoot": false,
+  "linhas": [
+   {
+    "r": {
+     "x": 23,
+     "y": 208,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(79, 212, 227, 0.26)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Super 8",
+      "r": {
+       "x": 33,
+       "y": 216,
+       "w": 50.3,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "8 jogadores · 7 jogos cada",
+      "r": {
+       "x": 33,
+       "y": 235,
+       "w": 131.03,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 262,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Super 10",
+      "r": {
+       "x": 33,
+       "y": 270,
+       "w": 55.61,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "10 jogadores · 8 jogos cada",
+      "r": {
+       "x": 33,
+       "y": 289,
+       "w": 135.47,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 316,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Super 12",
+      "r": {
+       "x": 33,
+       "y": 324,
+       "w": 54.8,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "12 jogadores · 11 jogos cada",
+      "r": {
+       "x": 33,
+       "y": 343,
+       "w": 135.14,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 370,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Super 16",
+      "r": {
+       "x": 33,
+       "y": 378,
+       "w": 55.11,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "16 jogadores · 15 jogos cada",
+      "r": {
+       "x": 33,
+       "y": 397,
+       "w": 137.8,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 424,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Super X",
+      "r": {
+       "x": 33,
+       "y": 432,
+       "w": 51.5,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "Quantos jogadores quiser (par, 4 ou mais)",
+      "r": {
+       "x": 33,
+       "y": 451,
+       "w": 209.86,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 478,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Pontos corridos",
+      "r": {
+       "x": 33,
+       "y": 486,
+       "w": 104.7,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "Todos contra todos, uma vez",
+      "r": {
+       "x": 33,
+       "y": 505,
+       "w": 145.42,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 532,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Fase de grupos",
+      "r": {
+       "x": 33,
+       "y": 540,
+       "w": 100.97,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "Grupos e depois mata-mata",
+      "r": {
+       "x": 33,
+       "y": 559,
+       "w": 144.19,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 586,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Rei da quadra / King of the Court",
+      "r": {
+       "x": 33,
+       "y": 594,
+       "w": 216.2,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "A dupla muda a cada quadra · quem vence sobe",
+      "r": {
+       "x": 33,
+       "y": 613,
+       "w": 243.59,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 640,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Mexicano",
+      "r": {
+       "x": 33,
+       "y": 648,
+       "w": 64.5,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "4 a 32 jogadores · a rodada sai pela pontuação",
+      "r": {
+       "x": 33,
+       "y": 667,
+       "w": 235.05,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "padel": {
+  "esporte": "Padel",
+  "campo": {
+   "x": 16,
+   "y": 705,
+   "w": 370,
+   "h": 48
+  },
+  "menu": {
+   "x": 16,
+   "y": 201,
+   "w": 370,
+   "h": 498
+  },
+  "fundo": "rgba(16, 24, 42, 0.98)",
+  "raio": "16px",
+  "borda": "rgba(255, 255, 255, 0.2) 1px",
+  "dentroDoRoot": false,
+  "linhas": [
+   {
+    "r": {
+     "x": 23,
+     "y": 208,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(79, 212, 227, 0.26)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Americano 8",
+      "r": {
+       "x": 33,
+       "y": 216,
+       "w": 82.72,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "8 jogadores · 7 jogos cada",
+      "r": {
+       "x": 33,
+       "y": 235,
+       "w": 131.03,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 262,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Americano 10",
+      "r": {
+       "x": 33,
+       "y": 270,
+       "w": 88.03,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "10 jogadores · 8 jogos cada",
+      "r": {
+       "x": 33,
+       "y": 289,
+       "w": 135.47,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 316,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Americano 12",
+      "r": {
+       "x": 33,
+       "y": 324,
+       "w": 87.22,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "12 jogadores · 11 jogos cada",
+      "r": {
+       "x": 33,
+       "y": 343,
+       "w": 135.14,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 370,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Americano 16",
+      "r": {
+       "x": 33,
+       "y": 378,
+       "w": 87.53,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "16 jogadores · 15 jogos cada",
+      "r": {
+       "x": 33,
+       "y": 397,
+       "w": 137.8,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 424,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Americano",
+      "r": {
+       "x": 33,
+       "y": 432,
+       "w": 71.66,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "Quantos jogadores quiser (par, 4 ou mais)",
+      "r": {
+       "x": 33,
+       "y": 451,
+       "w": 209.86,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 478,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Round Robin",
+      "r": {
+       "x": 33,
+       "y": 486,
+       "w": 82.3,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "Todos contra todos, uma vez",
+      "r": {
+       "x": 33,
+       "y": 505,
+       "w": 145.42,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 532,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Fase de grupos",
+      "r": {
+       "x": 33,
+       "y": 540,
+       "w": 100.97,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "Grupos e depois mata-mata",
+      "r": {
+       "x": 33,
+       "y": 559,
+       "w": 144.19,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 586,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Rei da quadra / King of the Court",
+      "r": {
+       "x": 33,
+       "y": 594,
+       "w": 216.2,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "A dupla muda a cada quadra · quem vence sobe",
+      "r": {
+       "x": 33,
+       "y": 613,
+       "w": 243.59,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 640,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Mexicano",
+      "r": {
+       "x": 33,
+       "y": 648,
+       "w": 64.5,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "4 a 32 jogadores · a rodada sai pela pontuação",
+      "r": {
+       "x": 33,
+       "y": 667,
+       "w": 235.05,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "tenis": {
+  "esporte": "Tênis",
+  "campo": {
+   "x": 16,
+   "y": 705,
+   "w": 370,
+   "h": 48
+  },
+  "menu": {
+   "x": 16,
+   "y": 201,
+   "w": 370,
+   "h": 498
+  },
+  "fundo": "rgba(16, 24, 42, 0.98)",
+  "raio": "16px",
+  "borda": "rgba(255, 255, 255, 0.2) 1px",
+  "dentroDoRoot": false,
+  "linhas": [
+   {
+    "r": {
+     "x": 23,
+     "y": 208,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(79, 212, 227, 0.26)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Duplas rotativas 8",
+      "r": {
+       "x": 33,
+       "y": 216,
+       "w": 120.75,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "8 jogadores · 7 jogos cada",
+      "r": {
+       "x": 33,
+       "y": 235,
+       "w": 131.03,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 262,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Duplas rotativas 10",
+      "r": {
+       "x": 33,
+       "y": 270,
+       "w": 126.06,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "10 jogadores · 8 jogos cada",
+      "r": {
+       "x": 33,
+       "y": 289,
+       "w": 135.47,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 316,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Duplas rotativas 12",
+      "r": {
+       "x": 33,
+       "y": 324,
+       "w": 125.25,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "12 jogadores · 11 jogos cada",
+      "r": {
+       "x": 33,
+       "y": 343,
+       "w": 135.14,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 370,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Duplas rotativas 16",
+      "r": {
+       "x": 33,
+       "y": 378,
+       "w": 125.56,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "16 jogadores · 15 jogos cada",
+      "r": {
+       "x": 33,
+       "y": 397,
+       "w": 137.8,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 424,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Duplas rotativas",
+      "r": {
+       "x": 33,
+       "y": 432,
+       "w": 109.69,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "Quantos jogadores quiser (par, 4 ou mais)",
+      "r": {
+       "x": 33,
+       "y": 451,
+       "w": 209.86,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 478,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Round Robin",
+      "r": {
+       "x": 33,
+       "y": 486,
+       "w": 82.3,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "Todos contra todos, uma vez",
+      "r": {
+       "x": 33,
+       "y": 505,
+       "w": 145.42,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 532,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Fase de grupos",
+      "r": {
+       "x": 33,
+       "y": 540,
+       "w": 100.97,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "Grupos e depois mata-mata",
+      "r": {
+       "x": 33,
+       "y": 559,
+       "w": 144.19,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 586,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Rei da quadra / King of the Court",
+      "r": {
+       "x": 33,
+       "y": 594,
+       "w": 216.2,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "A dupla muda a cada quadra · quem vence sobe",
+      "r": {
+       "x": 33,
+       "y": 613,
+       "w": 243.59,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   },
+   {
+    "r": {
+     "x": 23,
+     "y": 640,
+     "w": 356,
+     "h": 52
+    },
+    "fundo": "rgba(0, 0, 0, 0)",
+    "raio": "14px",
+    "textos": [
+     {
+      "t": "Mexicano",
+      "r": {
+       "x": 33,
+       "y": 648,
+       "w": 64.5,
+       "h": 20
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "14px",
+       "fw": "700",
+       "lh": "20px",
+       "ls": "0.1px",
+       "cor": "rgb(249, 250, 251)"
+      }
+     },
+     {
+      "t": "4 a 32 jogadores · a rodada sai pela pontuação",
+      "r": {
+       "x": 33,
+       "y": 667,
+       "w": 235.05,
+       "h": 17
+      },
+      "f": {
+       "ff": "Serotiva",
+       "fs": "12px",
+       "fw": "400",
+       "lh": "16px",
+       "ls": "normal",
+       "cor": "rgb(188, 197, 211)"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

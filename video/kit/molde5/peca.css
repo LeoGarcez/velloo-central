@@ -1,0 +1,3 @@
+/* só o que é DESTA peça. O comum (título, faixas, mundo, celular, fecho) está em kit/r5.css. */
+#fone{opacity:0}
+#chip{position:absolute;left:300px;top:900px;width:480px;height:120px;border-radius:28px;background:#15181C;box-shadow:0 30px 70px -18px rgba(0,0,0,.6);z-index:12;opacity:0}

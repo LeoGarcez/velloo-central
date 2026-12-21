@@ -1,0 +1,1706 @@
+{
+ "insc-3": {
+  "chip": null,
+  "linha1": [
+   45,
+   502.4,
+   1110,
+   68,
+   14
+  ],
+  "linha2": [
+   45,
+   570.4,
+   1110,
+   68,
+   14
+  ],
+  "dupla1": [
+   101,
+   516.9,
+   194.4,
+   19.5,
+   15
+  ],
+  "pago1": [
+   813.4,
+   524.4,
+   45.2,
+   24,
+   13
+  ],
+  "tabela": [
+   45,
+   470.4,
+   1110,
+   235.6,
+   14
+  ],
+  "resumo": [
+   177.5,
+   184.6,
+   271.1,
+   17.5,
+   13
+  ]
+ },
+ "insc-4": {
+  "chip": null,
+  "linha1": [
+   45,
+   502.4,
+   1110,
+   68,
+   14
+  ],
+  "linha2": [
+   45,
+   570.4,
+   1110,
+   68,
+   14
+  ],
+  "dupla1": [
+   101,
+   516.9,
+   208,
+   19.5,
+   15
+  ],
+  "pago1": [
+   822.4,
+   524.4,
+   45.2,
+   24,
+   13
+  ],
+  "tabela": [
+   45,
+   470.4,
+   1110,
+   303.7,
+   14
+  ],
+  "resumo": [
+   177.5,
+   184.6,
+   271.3,
+   17.5,
+   13
+  ]
+ },
+ "insc-5": {
+  "chip": null,
+  "linha1": [
+   45,
+   502.4,
+   1110,
+   68,
+   14
+  ],
+  "linha2": [
+   45,
+   570.4,
+   1110,
+   68,
+   14
+  ],
+  "dupla1": [
+   101,
+   516.9,
+   193.1,
+   19.5,
+   15
+  ],
+  "pago1": [
+   822.4,
+   524.4,
+   45.2,
+   24,
+   13
+  ],
+  "tabela": [
+   45,
+   470.4,
+   1110,
+   371.7,
+   14
+  ],
+  "resumo": [
+   177.5,
+   184.6,
+   271.3,
+   17.5,
+   13
+  ]
+ },
+ "insc-6": {
+  "chip": null,
+  "linha1": [
+   45,
+   502.4,
+   1110,
+   68,
+   14
+  ],
+  "linha2": [
+   45,
+   570.4,
+   1110,
+   68,
+   14
+  ],
+  "dupla1": [
+   101,
+   516.9,
+   194.9,
+   19.5,
+   15
+  ],
+  "pago1": [
+   822.4,
+   524.4,
+   45.2,
+   24,
+   13
+  ],
+  "tabela": [
+   45,
+   470.4,
+   1110,
+   439.8,
+   14
+  ],
+  "resumo": [
+   177.5,
+   184.6,
+   271.5,
+   17.5,
+   13
+  ]
+ },
+ "insc-7": {
+  "chip": null,
+  "linha1": [
+   45,
+   502.4,
+   1110,
+   68,
+   14
+  ],
+  "linha2": [
+   45,
+   570.4,
+   1110,
+   68,
+   14
+  ],
+  "dupla1": [
+   101,
+   516.9,
+   218.9,
+   19.5,
+   15
+  ],
+  "pago1": [
+   829.2,
+   524.4,
+   45.2,
+   24,
+   13
+  ],
+  "tabela": [
+   45,
+   470.4,
+   1110,
+   507.8,
+   14
+  ],
+  "resumo": [
+   177.5,
+   184.6,
+   270.3,
+   17.5,
+   13
+  ]
+ },
+ "insc-8": {
+  "chip": null,
+  "linha1": [
+   45,
+   502.4,
+   1110,
+   68,
+   14
+  ],
+  "linha2": [
+   45,
+   570.4,
+   1110,
+   68,
+   14
+  ],
+  "dupla1": [
+   101,
+   516.9,
+   200.7,
+   19.5,
+   15
+  ],
+  "pago1": [
+   829.2,
+   524.4,
+   45.2,
+   24,
+   13
+  ],
+  "tabela": [
+   45,
+   470.4,
+   1110,
+   575.9,
+   14
+  ],
+  "resumo": [
+   177.5,
+   184.6,
+   271.3,
+   17.5,
+   13
+  ]
+ },
+ "cria-0": {
+  "painel": [
+   32,
+   87.9,
+   680,
+   274,
+   14
+  ],
+  "aberto": [
+   57,
+   177.9,
+   630,
+   77,
+   14
+  ],
+  "nome": [
+   57,
+   291.9,
+   117.1,
+   45,
+   14
+  ],
+  "add": [
+   498.1,
+   294.4,
+   188.9,
+   40,
+   14
+  ],
+  "pe": [
+   57,
+   274.9,
+   630,
+   62,
+   14
+  ],
+  "op": [
+   [
+    "Masculino",
+    57,
+    207,
+    152,
+    48
+   ],
+   [
+    "Feminino",
+    217,
+    207,
+    152,
+    48
+   ],
+   [
+    "Misto",
+    376,
+    207,
+    152,
+    48
+   ],
+   [
+    "Livre",
+    536,
+    207,
+    152,
+    48
+   ]
+  ]
+ },
+ "cria-1": {
+  "painel": [
+   32,
+   87.9,
+   680,
+   341.5,
+   14
+  ],
+  "aberto": [
+   57,
+   228.4,
+   630,
+   94,
+   14
+  ],
+  "nome": [
+   57,
+   359.4,
+   117.1,
+   45,
+   14
+  ],
+  "add": [
+   498.1,
+   361.9,
+   188.9,
+   40,
+   14
+  ],
+  "pe": [
+   57,
+   342.4,
+   630,
+   62,
+   14
+  ],
+  "op": [
+   [
+    "Simples",
+    57,
+    274,
+    152,
+    48
+   ],
+   [
+    "Duplas",
+    217,
+    274,
+    152,
+    48
+   ],
+   [
+    "Equipes",
+    376,
+    274,
+    152,
+    48
+   ]
+  ]
+ },
+ "cria-2": {
+  "painel": [
+   32,
+   87.9,
+   680,
+   466,
+   14
+  ],
+  "aberto": [
+   57,
+   296.9,
+   630,
+   150,
+   14
+  ],
+  "nome": [
+   57,
+   483.9,
+   117.1,
+   45,
+   14
+  ],
+  "add": [
+   498.1,
+   486.4,
+   188.9,
+   40,
+   14
+  ],
+  "pe": [
+   57,
+   466.9,
+   630,
+   62,
+   14
+  ],
+  "op": [
+   [
+    "Nenhuma",
+    57,
+    343,
+    152,
+    48
+   ],
+   [
+    "Nível",
+    217,
+    343,
+    152,
+    48
+   ],
+   [
+    "Open",
+    376,
+    343,
+    152,
+    48
+   ],
+   [
+    "Idade",
+    536,
+    343,
+    152,
+    48
+   ],
+   [
+    "Sub",
+    57,
+    399,
+    152,
+    48
+   ]
+  ]
+ },
+ "cria-3": {
+  "painel": [
+   32,
+   87.9,
+   680,
+   590.5,
+   14
+  ],
+  "aberto": [
+   57,
+   339.4,
+   630,
+   232,
+   14
+  ],
+  "nome": [
+   57,
+   608.4,
+   117.1,
+   45,
+   14
+  ],
+  "add": [
+   498.1,
+   610.9,
+   188.9,
+   40,
+   14
+  ],
+  "pe": [
+   57,
+   591.4,
+   630,
+   62,
+   14
+  ],
+  "op": [
+   [
+    "Iniciante",
+    57,
+    385,
+    152,
+    48
+   ],
+   [
+    "E",
+    217,
+    385,
+    152,
+    48
+   ],
+   [
+    "D",
+    376,
+    385,
+    152,
+    48
+   ],
+   [
+    "C",
+    536,
+    385,
+    152,
+    48
+   ],
+   [
+    "B",
+    57,
+    441,
+    152,
+    48
+   ],
+   [
+    "A",
+    217,
+    441,
+    152,
+    48
+   ],
+   [
+    "Somado E/D",
+    376,
+    441,
+    152,
+    48
+   ],
+   [
+    "Somado D/C",
+    536,
+    441,
+    152,
+    48
+   ],
+   [
+    "Somado C/B",
+    57,
+    497,
+    152,
+    48
+   ],
+   [
+    "Somado B/A",
+    217,
+    497,
+    152,
+    48
+   ]
+  ]
+ },
+ "cria-4": {
+  "painel": [
+   32,
+   87.9,
+   680,
+   381,
+   14
+  ],
+  "aberto": null,
+  "nome": [
+   57,
+   398.9,
+   78.2,
+   45,
+   14
+  ],
+  "add": [
+   498.1,
+   401.4,
+   188.9,
+   40,
+   14
+  ],
+  "pe": [
+   57,
+   381.9,
+   630,
+   62,
+   14
+  ],
+  "op": []
+ },
+ "gera-2b": {
+  "itens": [
+   177,
+   273,
+   846,
+   185.1,
+   14
+  ],
+  "s1": [
+   177,
+   273,
+   276.7,
+   56.4,
+   14
+  ],
+  "s2": [
+   461.7,
+   401.7,
+   276.7,
+   56.4,
+   14
+  ],
+  "sortear": [
+   814.4,
+   553,
+   208.6,
+   44,
+   15
+  ]
+ },
+ "gera-3": {
+  "modal": [
+   1200,
+   0,
+   480,
+   750,
+   14
+  ],
+  "titulo": [
+   235,
+   62.5,
+   670,
+   28.8,
+   24
+  ],
+  "mata": [
+   752,
+   183,
+   160,
+   20.8,
+   16
+  ],
+  "seeds": [
+   235,
+   332.4,
+   730,
+   98,
+   14
+  ],
+  "hint": [
+   235,
+   438.4,
+   730,
+   18.2,
+   13
+  ],
+  "botao": [
+   790.8,
+   643.5,
+   174.2,
+   44,
+   15
+  ],
+  "b": [
+   235,
+   346.1,
+   204,
+   22.5,
+   15
+  ]
+ },
+ "mesa-0": {
+  "q1": [
+   57,
+   361.9,
+   574,
+   97.5,
+   14
+  ],
+  "q2": [
+   57,
+   459.4,
+   574,
+   97.5,
+   14
+  ],
+  "fila": [
+   705,
+   361.9,
+   438,
+   111.7,
+   14
+  ],
+  "bt": [
+   481,
+   490.7,
+   150,
+   36,
+   14
+  ]
+ },
+ "vivo-0": {
+  "linhas": [
+   [
+    360,
+    17,
+    480,
+    68,
+    "Bia Ferreira / Lucas Almeida | Júlia Castro / Thiago Costa | 6×2 · 6×3"
+   ],
+   [
+    360,
+    93,
+    480,
+    68,
+    "Ana Souza / Rafael Nunes | Carla Mendes / Pedro Santos | 6×4 · 6×4"
+   ],
+   [
+    360,
+    169,
+    480,
+    68,
+    "Bruno Lima / Camila Reis | Renata Moraes / Felipe Gomes | 6×3 · 6×2"
+   ],
+   [
+    360,
+    245,
+    480,
+    68,
+    "Marina Alves / Diego Rocha | Letícia Prado / Gabriel Dias | 7×5 · 6×4"
+   ],
+   [
+    360,
+    347,
+    480,
+    68,
+    "Bia Ferreira / Lucas Almeida | Ana Souza / Rafael Nunes | 6×3 · 6×4"
+   ],
+   [
+    360,
+    423,
+    480,
+    68,
+    "Bruno Lima / Camila Reis | Marina Alves / Diego Rocha | Em quadra"
+   ],
+   [
+    360,
+    525,
+    480,
+    68,
+    "Bia Ferreira / Lucas Almeida | A definir"
+   ]
+  ],
+  "barra": {
+   "b": [
+    360,
+    672,
+    480,
+    66,
+    14
+   ],
+   "d": [
+    360,
+    -187,
+    480,
+    59.5,
+    14
+   ]
+  }
+ },
+ "vivo-1": {
+  "linhas": [
+   [
+    360,
+    17,
+    480,
+    68,
+    "Bia Ferreira / Lucas Almeida | Júlia Castro / Thiago Costa | 6×2 · 6×3"
+   ],
+   [
+    360,
+    93,
+    480,
+    68,
+    "Ana Souza / Rafael Nunes | Carla Mendes / Pedro Santos | 6×4 · 6×4"
+   ],
+   [
+    360,
+    169,
+    480,
+    68,
+    "Bruno Lima / Camila Reis | Renata Moraes / Felipe Gomes | 6×3 · 6×2"
+   ],
+   [
+    360,
+    245,
+    480,
+    68,
+    "Marina Alves / Diego Rocha | Letícia Prado / Gabriel Dias | 7×5 · 6×4"
+   ],
+   [
+    360,
+    347,
+    480,
+    68,
+    "Bia Ferreira / Lucas Almeida | Ana Souza / Rafael Nunes | 6×3 · 6×4"
+   ],
+   [
+    360,
+    423,
+    480,
+    68,
+    "Bruno Lima / Camila Reis | Marina Alves / Diego Rocha | 6×4 · 6×3"
+   ],
+   [
+    360,
+    525,
+    480,
+    68,
+    "Bia Ferreira / Lucas Almeida | Bruno Lima / Camila Reis | Em quadra"
+   ]
+  ]
+ },
+ "chave": {
+  "jogos": [
+   [
+    "bv-match is-canvas",
+    32,
+    325.9,
+    368,
+    73,
+    "Bia Ferreira / Lucas Almeida | Júlia Castro / Thiago Costa"
+   ],
+   [
+    "bv-match is-canvas",
+    32,
+    410.9,
+    368,
+    73,
+    "Ana Souza / Rafael Nunes | Carla Mendes / Pedro Santos"
+   ],
+   [
+    "bv-match is-canvas",
+    32,
+    495.9,
+    368,
+    73,
+    "Bruno Lima / Camila Reis | Renata Moraes / Felipe Gomes"
+   ],
+   [
+    "bv-match is-canvas",
+    32,
+    580.9,
+    368,
+    73,
+    "Marina Alves / Diego Rocha | Letícia Prado / Gabriel Dias"
+   ],
+   [
+    "bv-match is-canvas is-open",
+    416,
+    368.4,
+    368,
+    73,
+    "Vencedor das quartas 1 | Vencedor das quartas 2"
+   ],
+   [
+    "bv-match is-canvas is-open",
+    416,
+    538.4,
+    368,
+    73,
+    "Vencedor das quartas 3 | Vencedor das quartas 4"
+   ],
+   [
+    "bv-match is-canvas is-open",
+    800,
+    325.9,
+    368,
+    73,
+    "Vencedor da semi 1 | Vencedor da semi 2"
+   ]
+  ],
+  "scroll": 220
+ },
+ "placar-4": {
+  "titulo": [
+   345,
+   153.8,
+   450,
+   28.8,
+   24
+  ],
+  "t1": [
+   165,
+   476.4,
+   214,
+   19.5,
+   15
+  ],
+  "t2": [
+   165,
+   499.9,
+   214,
+   19.5,
+   15
+  ],
+  "aviso": [
+   345,
+   445.1,
+   510,
+   70,
+   14
+  ],
+  "botao": {
+   "x": 688.359375,
+   "y": 552.140625,
+   "width": 166.640625,
+   "height": 44
+  },
+  "caixas": [
+   [
+    713,
+    231.140625,
+    64,
+    64
+   ],
+   [
+    791,
+    231.140625,
+    64,
+    64
+   ],
+   [
+    713,
+    309.140625,
+    64,
+    64
+   ],
+   [
+    791,
+    309.140625,
+    64,
+    64
+   ]
+  ],
+  "modal": [
+   320,
+   128.84375,
+   560,
+   492.296875
+  ]
+ },
+ "mesa-1": {
+  "q1": [
+   57,
+   361.9,
+   574,
+   97.5,
+   14
+  ],
+  "q2": [
+   57,
+   467.4,
+   574,
+   88.6,
+   14
+  ],
+  "fila": [
+   705,
+   361.9,
+   438,
+   111.7,
+   14
+  ],
+  "bt": [
+   465,
+   493.7,
+   150,
+   36,
+   14
+  ]
+ },
+ "mesa-2": {
+  "q1": [
+   57,
+   361.9,
+   574,
+   97.5,
+   14
+  ],
+  "q2": [
+   57,
+   459.4,
+   574,
+   97.5,
+   14
+  ],
+  "fila": null,
+  "bt": [
+   481,
+   490.7,
+   150,
+   36,
+   14
+  ]
+ },
+ "insc-cel-0": {
+  "pagar": {
+   "x": 143.171875,
+   "y": 781,
+   "width": 229.828125,
+   "height": 52
+  },
+  "texto": "Inscrições até 10/12 Open de Verão 12 de dezembro · Arena Pé na Areia, Santos 1 Categoria e jogadores Categoria Misto C 1 vaga · R$ 140 a dupla Misto C · 1 vaga Jogador 1 encontrado no Velloo Celular +55 Não é você? Usar outro número Nome completo Gênero Feminino Masculino Jogador 2 Celular +55 Nome completo Com conta no Velloo, a dupla entra direto pelo número. Sem conta, ela recebe o convite no WhatsApp no fim da inscrição. Já tem conta no Velloo? Buscar pelo nome 2 Quem paga Jogador 1 Cada um a sua parte BF Bia Ferreira Jogador 1 · paga a inscrição da dupla 3 Total Inscrição da dupla R$ 140,00 Total R$ 140,00 Pagamento Pix Total R$ 140,00 Pagar com Pix A inscrição confirma sozinha quando o Pix cair. Organização: Arena Pé na Areia · Pagamento processado pelo Velloo"
+ },
+ "insc-cel-1": {
+  "copiar": {
+   "x": 20,
+   "y": 183.734375,
+   "width": 362,
+   "height": 52
+  },
+  "valor": [
+   20,
+   127.7,
+   362,
+   40,
+   40
+  ],
+  "texto": "Inscrição guardada. Falta o pagamento. Valor R$ 140,00 Copiar código Pix Abra o app do banco e escolha Pix copia e cola. Cole o código e confirme. Volte aqui: a inscrição confirma sozinha. O código vale por 14:52. Se vencer, é só gerar outro. Sem pagamento, a inscrição sai depois de 24 horas. Pagar depois, na arena Organização: Arena Pé na Areia · Pagamento processado pelo Velloo"
+ },
+ "fim-0": {
+  "jogos": [
+   [
+    52,
+    269.4,
+    354.7,
+    82.2,
+    "Jogo 1 | Bia Ferreira / Lucas Almeida | Júlia Castro / Thiago Costa | 6/2 6/3"
+   ],
+   [
+    52,
+    363.6,
+    354.7,
+    82.2,
+    "Jogo 2 | Ana Souza / Rafael Nunes | Carla Mendes / Pedro Santos | 6/4 6/4"
+   ],
+   [
+    52,
+    457.8,
+    354.7,
+    82.2,
+    "Jogo 3 | Bruno Lima / Camila Reis | Renata Moraes / Felipe Gomes | 6/3 6/2"
+   ],
+   [
+    52,
+    552,
+    354.7,
+    82.2,
+    "Jogo 4 | Marina Alves / Diego Rocha | Letícia Prado / Gabriel Dias | 7/5 6/4"
+   ],
+   [
+    422.7,
+    316.5,
+    354.7,
+    82.2,
+    "Jogo 5 | Bia Ferreira / Lucas Almeida | Ana Souza / Rafael Nunes | 6/3 6/4"
+   ],
+   [
+    422.7,
+    504.9,
+    354.7,
+    82.2,
+    "Jogo 6 | Bruno Lima / Camila Reis | Marina Alves / Diego Rocha | 6/4 6/3"
+   ],
+   [
+    793.3,
+    410.7,
+    354.7,
+    82.2,
+    "Jogo 7 | Bia Ferreira / Lucas Almeida | Bruno Lima / Camila Reis | —"
+   ]
+  ]
+ },
+ "fim-1": {
+  "jogos": [
+   [
+    52,
+    269.4,
+    354.7,
+    82.2,
+    "Jogo 1 | Bia Ferreira / Lucas Almeida | Júlia Castro / Thiago Costa | 6/2 6/3"
+   ],
+   [
+    52,
+    363.6,
+    354.7,
+    82.2,
+    "Jogo 2 | Ana Souza / Rafael Nunes | Carla Mendes / Pedro Santos | 6/4 6/4"
+   ],
+   [
+    52,
+    457.8,
+    354.7,
+    82.2,
+    "Jogo 3 | Bruno Lima / Camila Reis | Renata Moraes / Felipe Gomes | 6/3 6/2"
+   ],
+   [
+    52,
+    552,
+    354.7,
+    82.2,
+    "Jogo 4 | Marina Alves / Diego Rocha | Letícia Prado / Gabriel Dias | 7/5 6/4"
+   ],
+   [
+    422.7,
+    316.5,
+    354.7,
+    82.2,
+    "Jogo 5 | Bia Ferreira / Lucas Almeida | Ana Souza / Rafael Nunes | 6/3 6/4"
+   ],
+   [
+    422.7,
+    504.9,
+    354.7,
+    82.2,
+    "Jogo 6 | Bruno Lima / Camila Reis | Marina Alves / Diego Rocha | 6/4 6/3"
+   ],
+   [
+    793.3,
+    410.7,
+    354.7,
+    82.2,
+    "Jogo 7 | Bia Ferreira / Lucas Almeida | Bruno Lima / Camila Reis | 6/4 7/5"
+   ]
+  ]
+ },
+ "club-final-0": {
+  "jogo": {
+   "x": 20,
+   "y": 384,
+   "w": 362,
+   "h": 224
+  },
+  "lancar": {
+   "x": 44,
+   "y": 559,
+   "w": 147,
+   "h": 36
+  },
+  "quadra": {
+   "x": 20,
+   "y": 384,
+   "w": 362,
+   "h": 224
+  }
+ },
+ "club-placar": {
+  "passos": [
+   {
+    "x": 55,
+    "y": 364.8125
+   },
+   {
+    "x": 155,
+    "y": 364.8125
+   },
+   {
+    "x": 247,
+    "y": 364.8125
+   },
+   {
+    "x": 347,
+    "y": 364.8125
+   },
+   {
+    "x": 55,
+    "y": 450.8125
+   },
+   {
+    "x": 155,
+    "y": 450.8125
+   },
+   {
+    "x": 246.984375,
+    "y": 450.8125
+   },
+   {
+    "x": 346.984375,
+    "y": 450.8125
+   }
+  ],
+  "salvar": {
+   "x": 20,
+   "y": 566,
+   "w": 362,
+   "h": 52
+  },
+  "titulo": {
+   "x": 20,
+   "y": 205,
+   "w": 318,
+   "h": 25
+  }
+ },
+ "club-final-1": {
+  "jogo": {
+   "x": 20,
+   "y": 382,
+   "w": 362,
+   "h": 178
+  }
+ },
+ "insc-cel-3": {
+  "titulo": [
+   20,
+   128,
+   362,
+   28.6,
+   26
+  ],
+  "cartao": [
+   20,
+   256.1,
+   362,
+   240,
+   14
+  ],
+  "texto": "Inscrição confirmada Pagamento recebido. A confirmação aparece em instantes. Os jogos saem depois de 10/12 e chegam no app do Velloo. Tô inscrita Open de Verão Bia Ferreira e Lucas Almeida · Misto C 12 dez · Santos Compartilhar no Story Inscrever outra dupla Acompanhe o torneio pelo Velloo Aviso quando seu jogo for chamado Chega na hora, com a quadra. Chave e horários ao vivo Sem ficar perguntando na mesa. Resultado e pódio no seu perfil Com a foto da galera para compartilhar. Baixar · iPhone Baixar · Android Entre com o mesmo WhatsApp: sua inscrição já vai estar lá. Ver o torneio no navegador Organização: Arena Pé na Areia · Pagamento processado pelo Velloo"
+ },
+ "club-podio": {
+  "card": {
+   "x": 20,
+   "y": 170,
+   "w": 362,
+   "h": 453
+  }
+ },
+ "cat-3": {
+  "titulo": [
+   57,
+   430.4,
+   145.8,
+   24
+  ],
+  "html": "<h2 id=\"tdcv-title\">Duplas inscritas</h2>",
+  "num": [
+   212.8,
+   431.1,
+   8.9,
+   22.5
+  ],
+  "linhas": [
+   [
+    49,
+    506.4,
+    778,
+    50
+   ],
+   [
+    49,
+    556.4,
+    778,
+    50
+   ],
+   [
+    49,
+    606.4,
+    778,
+    49.5
+   ]
+  ],
+  "cols": [
+   [
+    49,
+    506.4,
+    64,
+    50
+   ],
+   [
+    113,
+    506.4,
+    527.4,
+    50
+   ],
+   [
+    640.4,
+    506.4,
+    186.6,
+    50
+   ]
+  ],
+  "cabeca": [
+   49,
+   474.4,
+   778,
+   32
+  ],
+  "n": 3,
+  "painel": [
+   32,
+   399.4,
+   812,
+   281.5
+  ],
+  "alturaDoc": 1201
+ },
+ "cat-4": {
+  "titulo": [
+   57,
+   430.4,
+   145.8,
+   24
+  ],
+  "html": "<h2 id=\"tdcv-title\">Duplas inscritas</h2>",
+  "num": [
+   212.8,
+   431.1,
+   9.3,
+   22.5
+  ],
+  "linhas": [
+   [
+    49,
+    506.4,
+    778,
+    50
+   ],
+   [
+    49,
+    556.4,
+    778,
+    50
+   ],
+   [
+    49,
+    606.4,
+    778,
+    50
+   ],
+   [
+    49,
+    656.4,
+    778,
+    49.5
+   ]
+  ],
+  "cols": [
+   [
+    49,
+    506.4,
+    64,
+    50
+   ],
+   [
+    113,
+    506.4,
+    535.5,
+    50
+   ],
+   [
+    648.5,
+    506.4,
+    178.5,
+    50
+   ]
+  ],
+  "cabeca": [
+   49,
+   474.4,
+   778,
+   32
+  ],
+  "n": 4,
+  "painel": [
+   32,
+   399.4,
+   812,
+   331.5
+  ],
+  "alturaDoc": 1251
+ },
+ "cat-5": {
+  "titulo": [
+   57,
+   430.4,
+   145.8,
+   24
+  ],
+  "html": "<h2 id=\"tdcv-title\">Duplas inscritas</h2>",
+  "num": [
+   212.8,
+   431.1,
+   9.2,
+   22.5
+  ],
+  "linhas": [
+   [
+    49,
+    506.4,
+    778,
+    50
+   ],
+   [
+    49,
+    556.4,
+    778,
+    50
+   ],
+   [
+    49,
+    606.4,
+    778,
+    50
+   ],
+   [
+    49,
+    656.4,
+    778,
+    50
+   ]
+  ],
+  "cols": [
+   [
+    49,
+    506.4,
+    64,
+    50
+   ],
+   [
+    113,
+    506.4,
+    535.5,
+    50
+   ],
+   [
+    648.5,
+    506.4,
+    178.5,
+    50
+   ]
+  ],
+  "cabeca": [
+   49,
+   474.4,
+   778,
+   32
+  ],
+  "n": 5,
+  "painel": [
+   32,
+   399.4,
+   812,
+   381.5
+  ],
+  "alturaDoc": 1301
+ },
+ "cat-6": {
+  "titulo": [
+   57,
+   430.4,
+   145.8,
+   24
+  ],
+  "html": "<h2 id=\"tdcv-title\">Duplas inscritas</h2>",
+  "num": [
+   212.8,
+   431.1,
+   9.5,
+   22.5
+  ],
+  "linhas": [
+   [
+    49,
+    506.4,
+    778,
+    50
+   ],
+   [
+    49,
+    556.4,
+    778,
+    50
+   ],
+   [
+    49,
+    606.4,
+    778,
+    50
+   ],
+   [
+    49,
+    656.4,
+    778,
+    50
+   ]
+  ],
+  "cols": [
+   [
+    49,
+    506.4,
+    64,
+    50
+   ],
+   [
+    113,
+    506.4,
+    535.5,
+    50
+   ],
+   [
+    648.5,
+    506.4,
+    178.5,
+    50
+   ]
+  ],
+  "cabeca": [
+   49,
+   474.4,
+   778,
+   32
+  ],
+  "n": 6,
+  "painel": [
+   32,
+   399.4,
+   812,
+   431.5
+  ],
+  "alturaDoc": 1351
+ },
+ "cat-7": {
+  "titulo": [
+   57,
+   430.4,
+   145.8,
+   24
+  ],
+  "html": "<h2 id=\"tdcv-title\">Duplas inscritas</h2>",
+  "num": [
+   212.8,
+   431.1,
+   8,
+   22.5
+  ],
+  "linhas": [
+   [
+    49,
+    506.4,
+    778,
+    50
+   ],
+   [
+    49,
+    556.4,
+    778,
+    50
+   ],
+   [
+    49,
+    606.4,
+    778,
+    50
+   ],
+   [
+    49,
+    656.4,
+    778,
+    50
+   ]
+  ],
+  "cols": [
+   [
+    49,
+    506.4,
+    64,
+    50
+   ],
+   [
+    113,
+    506.4,
+    541.4,
+    50
+   ],
+   [
+    654.4,
+    506.4,
+    172.6,
+    50
+   ]
+  ],
+  "cabeca": [
+   49,
+   474.4,
+   778,
+   32
+  ],
+  "n": 7,
+  "painel": [
+   32,
+   399.4,
+   812,
+   481.5
+  ],
+  "alturaDoc": 1401
+ },
+ "cat-8": {
+  "titulo": [
+   57,
+   430.4,
+   145.8,
+   24
+  ],
+  "html": "<h2 id=\"tdcv-title\">Duplas inscritas</h2>",
+  "num": [
+   212.8,
+   431.1,
+   9.3,
+   22.5
+  ],
+  "linhas": [
+   [
+    49,
+    506.4,
+    778,
+    50
+   ],
+   [
+    49,
+    556.4,
+    778,
+    50
+   ],
+   [
+    49,
+    606.4,
+    778,
+    50
+   ],
+   [
+    49,
+    656.4,
+    778,
+    50
+   ]
+  ],
+  "cols": [
+   [
+    49,
+    506.4,
+    64,
+    50
+   ],
+   [
+    113,
+    506.4,
+    541.4,
+    50
+   ],
+   [
+    654.4,
+    506.4,
+    172.6,
+    50
+   ]
+  ],
+  "cabeca": [
+   49,
+   474.4,
+   778,
+   32
+  ],
+  "n": 8,
+  "painel": [
+   32,
+   399.4,
+   812,
+   531.5
+  ],
+  "alturaDoc": 1451
+ }
+}

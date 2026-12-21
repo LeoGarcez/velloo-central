@@ -1,0 +1,63 @@
+/* ============================================================================
+   RODADA 4 (08/12/2026) · roteiro do Sr. Velloo · carregar DEPOIS do kit.css
+   Regras: BRIEF.md, seção "RODADA 4". Uso: kit/LEIA.md, seção "Rodada 4".
+   Sem pill em lugar nenhum (nem no contador, nem no nome do botão).
+   ========================================================================== */
+.theme-app4{background:#0A0B0C;color:#fff}
+.theme-claro{background:#F3F3EF;color:#0B0D0F}
+.theme-club4{background:radial-gradient(1300px 1000px at 72% 18%,rgba(79,212,227,.16) 0%,rgba(79,212,227,0) 62%),#0D5C6D;color:#fff}
+.theme-club4.fecho{background:#0D5C6D}
+
+/* frase: UMA linha, sempre no mesmo lugar (y 300–372), até ~6 palavras, largura ≤ 900 px. Entra por K.frase(). */
+.fr{position:absolute;left:60px;top:296px;width:960px;height:80px;display:flex;align-items:center;justify-content:center;
+  text-align:center;white-space:nowrap;opacity:0;z-index:20;
+  font-family:"Archivo",sans-serif;font-weight:700;font-stretch:108%;font-variation-settings:"wght" 700,"wdth" 108;
+  font-size:58px;line-height:1.1;letter-spacing:-.016em}
+.fr .az,.ct .az{color:#4FD4E3}                               /* só número */
+.theme-club4 .fr{font-family:"DM Sans",sans-serif;font-weight:600;font-variation-settings:normal;letter-spacing:-.02em}
+/* contador discreto (só o "Como funciona"): <div class="ct" id="ct"></div>, montado por K.contador() */
+.ct{position:absolute;left:92px;top:254px;height:34px;z-index:20;font-family:"Archivo",sans-serif;font-weight:600;
+  font-variation-settings:"wght" 600,"wdth" 108;font-size:28px;line-height:34px;color:rgba(255,255,255,.56);font-variant-numeric:tabular-nums}
+.ct span{position:absolute;left:0;top:0;opacity:0;white-space:nowrap}
+/* rótulo da etapa do Club ("1. Cria"): sempre no mesmo canto, só troca o texto */
+.et{position:absolute;left:92px;top:272px;width:900px;height:92px;z-index:20;opacity:0;white-space:nowrap;
+  font:600 76px/92px "DM Sans",sans-serif;letter-spacing:-.035em;color:#fff}
+
+/* o MUNDO: tudo que a câmera enxerga (aparelho, recortes, dedo). Frase, contador e etapa ficam FORA dele.
+   Sem will-change: com zoom ele borra o texto no MP4. */
+.mundo{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+/* a JANELA embrulha o .mundo: com zoom, o aparelho some macio antes da faixa do texto (y < 400). Obrigatória. */
+.janela{position:absolute;left:0;top:0;width:1080px;height:1920px;-webkit-mask-image:linear-gradient(180deg,transparent 0 386px,#000 420px);mask-image:linear-gradient(180deg,transparent 0 386px,#000 420px)}
+
+/* celular limpo: só a tela com cantos de aparelho, fio fino e sombra suave. Tela 402×874 pt → 640×1391 px (K.pt). */
+.fone{position:absolute;left:220px;top:436px;width:640px;height:1391px;border-radius:84px;background:#000;
+  box-shadow:0 0 0 9px #0E1013,0 0 0 10.5px rgba(255,255,255,.20),0 60px 130px -20px rgba(0,0,0,.62)}
+.theme-claro .fone{box-shadow:0 0 0 9px #0E1013,0 50px 110px -24px rgba(20,28,34,.42)}
+.fone .vis{position:absolute;inset:0;border-radius:84px;overflow:hidden;background:#000}
+.fone .tela{position:absolute;left:0;top:0;width:640px;height:1391px;overflow:hidden}
+.fone .tela>img{position:absolute;left:0;top:0;width:640px;height:auto;display:block}
+.fone .ilha{position:absolute;left:50%;top:21px;width:182px;height:52px;margin-left:-91px;border-radius:26px;background:#000;z-index:8}
+
+/* elemento que vira outro: <div class="mf oc" id="m1"><img class="a" …><img class="b" …></div> + K.morph() */
+.mf{position:absolute;left:0;top:0;overflow:hidden;z-index:10;background:#1B1F24;box-shadow:0 30px 70px -18px rgba(0,0,0,.55)}
+.mf>.a,.mf>.b{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.mf>img.a,.mf>img.b{object-fit:cover}
+.mf>.b{opacity:0}
+
+/* toque: um círculo suave (nada de mãozinha nem anel duro). Vai DENTRO do .mundo. K.toque4() */
+.tq{position:absolute;left:0;top:0;width:92px;height:92px;margin:-46px 0 0 -46px;border-radius:50%;opacity:0;z-index:15;pointer-events:none;
+  background:radial-gradient(circle,rgba(150,160,168,.62) 0%,rgba(150,160,168,.46) 55%,rgba(150,160,168,0) 72%);
+  filter:drop-shadow(0 6px 14px rgba(0,0,0,.28))}
+.tq::after{content:"";position:absolute;inset:17px;border-radius:50%;background:rgba(255,255,255,.55)}
+
+/* foco: escurece ~40% tudo que está fora do retângulo. Vai dentro da tela do notebook (que recorta). K.foco() */
+.fx{position:absolute;left:0;top:0;border-radius:14px;opacity:0;z-index:6;box-shadow:0 0 0 4000px rgba(3,14,18,.40);pointer-events:none}
+/* linha que acabou de mudar: realce de 1 s. K.realce() */
+.rl{position:absolute;left:0;top:0;border-radius:12px;opacity:0;z-index:7;background:rgba(79,212,227,.20);box-shadow:inset 0 0 0 2.5px #4FD4E3;pointer-events:none}
+
+/* marca Velloo Club (K.marcaClub) */
+.lk{position:absolute}.lk .logo{left:0;top:0}
+.lk-club{position:absolute;white-space:nowrap;font-family:"Creato",sans-serif;font-weight:800;line-height:1;letter-spacing:.2em;text-transform:uppercase;color:#fff}
+
+/* guia para conferir (tirar antes do render): texto fora de y < 250 e y > 1570 */
+.guia4{position:absolute;inset:0;z-index:999;pointer-events:none;background:linear-gradient(180deg,rgba(255,0,60,.25) 0 250px,transparent 250px 1570px,rgba(255,0,60,.25) 1570px 1920px)}

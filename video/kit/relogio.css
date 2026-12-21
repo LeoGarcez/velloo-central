@@ -1,0 +1,73 @@
+/* ============================================================================
+   RELÓGIO (componente do kit). Caixa = a do billboard do Reset aprovada pelo Leo
+   (refs/billboard/src.html, #watch: 39×46 com canto de Apple Watch, aro fino, vidro,
+   coroa com ranhuras, botão lateral, pulseira esportiva saindo do quadro).
+   Telas = ~/velloo/ios/VellooWatch/ContentView.swift (StartView, CountdownView,
+   MainPage, SavedView). Medidas: pontos × k (208/150 = 1,387) × 0,99 → u = 1,373 px
+   na base de 206×248 px. O tamanho final vem de --zoom (texto nítido, sem transform).
+   Marcação pronta: videos/app-tudo/compositions/b03-relogio.html.
+   ========================================================================== */
+.relogio-box{position:absolute;left:50%;top:50%;--zoom:3;
+  width:calc(232px * var(--zoom));height:calc(274px * var(--zoom));
+  margin:calc(-137px * var(--zoom)) 0 0 calc(-116px * var(--zoom));will-change:transform,filter,opacity}
+.relogio{position:absolute;left:0;top:0;width:232px;height:274px;zoom:var(--zoom)}
+.relogio,.relogio *{box-sizing:border-box}
+.relogio .band{position:absolute;left:0;top:-300px;width:232px;height:874px;overflow:visible}
+.relogio .crown{position:absolute;right:-11px;top:62px;width:14px;height:46px;border-radius:4px;
+  background:repeating-linear-gradient(180deg,rgba(0,0,0,.30) 0 1px,rgba(255,255,255,0) 1px 3px),linear-gradient(180deg,#F1F2F4 0%,#B5BAC0 22%,#8A9098 50%,#6B7179 78%,#A9AEB5 100%);
+  box-shadow:inset -2px 0 2px rgba(0,0,0,.28),inset 1px 0 1px rgba(255,255,255,.5)}
+.relogio .collar{position:absolute;right:-2px;top:66px;width:4px;height:38px;background:#565B62;border-radius:1px}
+.relogio .side{position:absolute;right:-4px;top:150px;width:6px;height:60px;border-radius:3px;
+  background:linear-gradient(180deg,#E7E9EB 0%,#9EA4AB 30%,#7A8088 70%,#B4B9BF 100%);box-shadow:inset -1px 0 1px rgba(0,0,0,.3)}
+.relogio .case{position:absolute;inset:0;border-radius:78px;padding:4px;
+  background:linear-gradient(135deg,#F2F3F5 0%,#C2C6CB 14%,#8E949B 34%,#6F757D 50%,#9BA0A7 66%,#D3D6DA 86%,#F4F5F6 100%);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.relogio .glass{position:relative;width:100%;height:100%;border-radius:74px;background:#000;padding:9px;
+  box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.07),inset 0 3px 4px rgba(255,255,255,.10)}
+.relogio .ws{position:relative;width:206px;height:248px;border-radius:64px;overflow:hidden;background:#000;color:#F9FAFB}
+.relogio .shine{position:absolute;inset:4px;border-radius:74px;pointer-events:none;
+  background:linear-gradient(118deg,rgba(255,255,255,.13) 0%,rgba(255,255,255,.03) 24%,rgba(255,255,255,0) 40%)}
+
+/* hora do sistema (watchOS, canto de cima) */
+.relogio .wsys{position:absolute;right:31px;top:13px;font:600 14.9px/1 -apple-system,"Helvetica Neue",Arial,sans-serif;
+  color:#F9FAFB;font-variant-numeric:tabular-nums;z-index:3}
+
+/* uma tela = .wt (todas empilhadas; a visível tem opacidade 1) */
+.relogio .wt{position:absolute;left:0;top:0;width:206px;height:248px}
+.relogio .eyeb{font:700 13.7px/1.2 "Creato",sans-serif;letter-spacing:.96px;color:#4FD4E3;text-transform:uppercase;white-space:nowrap}
+.relogio .wbig{font:700 52.2px/1.05 "Clash",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;color:#fff;transform-origin:0 50%}
+.relogio .wsub{font:400 15.1px/1.2 "Serotiva",serif;color:#C9CED6}
+
+/* Tela 1 · StartView: logo, botão redondo "Iniciar" (70 pt), esporte · braço, chave Competição, Ajustes e Últimos jogos */
+.relogio .wt-ini{padding:12px 9.5px 5px;display:flex;flex-direction:column;align-items:center}
+.relogio .wt-ini .lg{align-self:flex-start;height:16.5px;width:auto;display:block;margin-left:18px}
+.relogio .wt-ini .sp{flex:1 1 0;min-height:2.7px}
+.relogio .wt-ini .bt{flex:none;width:96.1px;height:96.1px;border-radius:50%;background:#4FD4E3;display:flex;align-items:center;justify-content:center;
+  font:700 20.6px/1 "Serotiva",serif;color:#101828}
+.relogio .wt-ini .wsub{text-align:center;white-space:nowrap}
+.relogio .wt-ini .comp{flex:none;align-self:stretch;margin-bottom:4.1px;padding:6.9px 11px;border-radius:13.7px;background:#1F2937;
+  display:flex;align-items:center;gap:5.5px;font:700 15.8px/1.2 "Serotiva",serif;color:#F9FAFB;white-space:nowrap}
+.relogio .wt-ini .comp svg{width:12.5px;height:13.7px;flex:none}
+.relogio .wt-ini .comp .tg{margin-left:auto;width:35.7px;height:22px;border-radius:11px;background:#374151;position:relative;flex:none}
+.relogio .wt-ini .comp .tg::after{content:"";position:absolute;left:2.75px;top:2.75px;width:16.5px;height:16.5px;border-radius:50%;background:#fff}
+.relogio .wt-ini .pe{flex:none;align-self:stretch;height:35.7px;padding:0 17px 5px;display:flex;align-items:center;justify-content:space-between;color:#C9CED6}
+.relogio .wt-ini .pe svg{width:19px;height:19px;display:block}
+
+/* Tela 5 · CountdownView: "PRONTO?", número no anel ciano, "toque para pular" */
+.relogio .wt-cont{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5.5px}
+.relogio .wt-cont .anel{width:126.3px;height:126.3px;margin-top:5.5px;border-radius:50%;box-shadow:inset 0 0 0 8.2px #4FD4E3;position:relative}
+.relogio .wt-cont .anel b{position:absolute;left:0;top:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;
+  font:700 60.4px/1 "Clash",sans-serif;color:#fff}
+.relogio .wt-cont .wsub{text-align:center}
+
+/* Tela 6 · MainPage (página do meio da TabView) e Tela 12 · SavedView */
+.relogio .wt-jogo,.relogio .wt-salvo{padding:33.7px 11.9px 8px;display:flex;flex-direction:column;align-items:flex-start;gap:5.5px}
+.relogio .wt-jogo .linha{font:700 19.2px/1.2 "Serotiva",serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.relogio .wt-jogo .linha .bpm{color:#FF8A7A}
+.relogio .wt-jogo .linha .kcal{color:#C8EF5C;margin-left:11px}
+.relogio .wdots{position:absolute;left:0;right:0;bottom:7.9px;display:flex;justify-content:center;gap:5px}
+.relogio .wdots i{width:6px;height:6px;border-radius:50%;background:#4B5563}
+.relogio .wdots i.on{background:#fff}
+.relogio .wt-salvo .nums{font:400 16.5px/1.2 "Serotiva",serif;font-variant-numeric:tabular-nums;color:#F9FAFB;white-space:nowrap}
+.relogio .wt-salvo .sp{flex:1 1 0;min-height:2.7px}
+.relogio .wt-salvo .wsub{margin-bottom:20px}

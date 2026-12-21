@@ -1,0 +1,1216 @@
+{
+ "card-a": {
+  "rota": "Profile",
+  "texto": "Lucas Almeida | @lucas.almeida · Santos, SP · destro | 47 | posts | 238 | seguidores | 161 | seguindo | Editar | Beach tennis · B | Padel · 5ª | Pickleball · 3.0 | Spinner | nível 4 de 6 | 742 / 1.000 XP | No beach tennis · Faltam 258 XP para Kicker | Sequência | 6 | semanas | Conquistas | 12 | de 40 | Metas | 1/3 | batidas | Cadastrar raquete | Relógio | Desempenho | Jogos | Posts | Conquistas | Beach tennis | Sem. | Mês | Ano | Vrating | BETA | 3,81 | Categoria B · Provisório | 30 dias | +0,05 | Confiabilidade 38% | Pedir recalibragem | Jogos que mexeram no Vrating | Copa de Primavera · Arena Pé na Areia | 3 jogos · 29/11 | +0,08 | Jogo competitivo · Clube Beira-Mar | 4-6 5-7 · 24/11 | −0,03 | HÁBITO | Quanto e com que frequência você joga | Esta semana na areia · 30 nov a 6 dez | REGISTRO | 4 dias | 4h45 | em quadra | 60 | S | – | T | 75 | Q | – | Q | 90 | S | 60 | S | – | D | Minutos",
+  "rects": {
+   "profile-card": {
+    "x": 16,
+    "y": -362,
+    "w": 370,
+    "h": 412
+   },
+   "a11y:Cadastrar raquete": {
+    "x": 32,
+    "y": -2,
+    "w": 159.2,
+    "h": 36
+   },
+   "a11y:Relógio: Relógio": {
+    "x": 199.2,
+    "y": -2,
+    "w": 91.8,
+    "h": 36
+   },
+   "a11y:Seções do perfil": {
+    "x": 16,
+    "y": 62,
+    "w": 370,
+    "h": 48
+   },
+   "a11y:Esporte: Beach tennis": {
+    "x": 16,
+    "y": 124,
+    "w": 145.3,
+    "h": 36
+   },
+   "a11y:Vrating 3,81": {
+    "x": 33,
+    "y": 219,
+    "w": 336,
+    "h": 64
+   },
+   "rating-recalibrate": {
+    "x": 33,
+    "y": 403,
+    "w": 103,
+    "h": 16
+   },
+   "a11y:Origem: Registro": {
+    "x": 305.9,
+    "y": 687,
+    "w": 63.1,
+    "h": 12
+   },
+   "a11y:S 60 minutos, T 0 minutos, Q 75 minutos, Q 0 minutos, S 90 minutos, S 60 minutos, D 0 minutos": {
+    "x": 33,
+    "y": 767,
+    "w": 336,
+    "h": 139
+   },
+   "a11y:Compartilhar perfil": {
+    "x": 246.3,
+    "y": 70,
+    "w": 91.7,
+    "h": 40
+   },
+   "a11y:Configurações": {
+    "x": 346,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "menu-bar": {
+    "x": 16,
+    "y": 784,
+    "w": 370,
+    "h": 68
+   },
+   "menu-tab-home": {
+    "x": 23,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-map": {
+    "x": 96,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-explore": {
+    "x": 175,
+    "y": 792,
+    "w": 52,
+    "h": 52
+   },
+   "menu-tab-challenges": {
+    "x": 233,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-profile": {
+    "x": 306,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   }
+  },
+  "sc": 576,
+  "est": {
+   "ff": "\"Clash Display\"",
+   "fs": "56px",
+   "fw": "700",
+   "lh": "64px",
+   "ls": "normal",
+   "cor": "rgb(79, 212, 227)",
+   "fv": "tabular-nums",
+   "x": 33,
+   "y": 219,
+   "w": 117.21875,
+   "h": 64
+  },
+  "lin": [
+   {
+    "txt": "Copa de Primavera · Arena Pé na Areia3 jogos · 29/11+0,08",
+    "x": 16,
+    "y": 472,
+    "w": 370,
+    "h": 62
+   },
+   {
+    "txt": "Jogo competitivo · Clube Beira-Mar4-6 5-7 · 24/11−0,03",
+    "x": 16,
+    "y": 536,
+    "w": 370,
+    "h": 63
+   }
+  ],
+  "card": {
+   "x": 16,
+   "y": 172,
+   "w": 370,
+   "h": 264,
+   "raio": "22px",
+   "bg": "rgba(14, 22, 42, 0.44)"
+  },
+  "beta": {
+   "x": 328.6,
+   "y": 189,
+   "w": 40.4,
+   "h": 18
+  },
+  "delta": {
+   "x": 33,
+   "y": 365,
+   "w": 160,
+   "h": 26
+  }
+ },
+ "sp:card-a-lin0": {
+  "x": 16,
+  "y": 472,
+  "w": 370,
+  "h": 62,
+  "el": {
+   "x": 16,
+   "y": 472,
+   "w": 370,
+   "h": 62
+  }
+ },
+ "sp:card-a-lin1": {
+  "x": 16,
+  "y": 536,
+  "w": 370,
+  "h": 63,
+  "el": {
+   "x": 16,
+   "y": 536,
+   "w": 370,
+   "h": 63
+  }
+ },
+ "card-b": {
+  "rota": "Profile",
+  "texto": "Lucas Almeida | @lucas.almeida · Santos, SP · destro | 47 | posts | 238 | seguidores | 161 | seguindo | Editar | Beach tennis · B | Padel · 5ª | Pickleball · 3.0 | Spinner | nível 4 de 6 | 742 / 1.000 XP | No beach tennis · Faltam 258 XP para Kicker | Sequência | 6 | semanas | Conquistas | 12 | de 40 | Metas | 1/3 | batidas | Cadastrar raquete | Relógio | Desempenho | Jogos | Posts | Conquistas | Beach tennis | Sem. | Mês | Ano | Vrating | BETA | 3,86 | Categoria B · Provisório | 30 dias | +0,10 | Confiabilidade 41% | Pedir recalibragem | Jogos que mexeram no Vrating | Jogo competitivo · Arena Pé na Areia | 6-4 7-5 · 05/12 | +0,05 | Copa de Primavera · Arena Pé na Areia | 3 jogos · 29/11 | +0,08 | Jogo competitivo · Clube Beira-Mar | 4-6 5-7 · 24/11 | −0,03 | HÁBITO | Quanto e com que frequência você joga | Esta semana na areia · 30 nov a 6 dez | REGISTRO | 4 dias | 4h45 | em quadra | 60",
+  "rects": {
+   "profile-card": {
+    "x": 16,
+    "y": -362,
+    "w": 370,
+    "h": 412
+   },
+   "a11y:Cadastrar raquete": {
+    "x": 32,
+    "y": -2,
+    "w": 159.2,
+    "h": 36
+   },
+   "a11y:Relógio: Relógio": {
+    "x": 199.2,
+    "y": -2,
+    "w": 91.8,
+    "h": 36
+   },
+   "a11y:Seções do perfil": {
+    "x": 16,
+    "y": 62,
+    "w": 370,
+    "h": 48
+   },
+   "a11y:Esporte: Beach tennis": {
+    "x": 16,
+    "y": 124,
+    "w": 145.3,
+    "h": 36
+   },
+   "a11y:Vrating 3,86": {
+    "x": 33,
+    "y": 219,
+    "w": 336,
+    "h": 64
+   },
+   "rating-recalibrate": {
+    "x": 33,
+    "y": 403,
+    "w": 103,
+    "h": 16
+   },
+   "a11y:Origem: Registro": {
+    "x": 305.9,
+    "y": 752,
+    "w": 63.1,
+    "h": 12
+   },
+   "a11y:S 60 minutos, T 0 minutos, Q 75 minutos, Q 0 minutos, S 90 minutos, S 60 minutos, D 0 minutos": {
+    "x": 33,
+    "y": 832,
+    "w": 336,
+    "h": 139
+   },
+   "a11y:Compartilhar perfil": {
+    "x": 246.3,
+    "y": 70,
+    "w": 91.7,
+    "h": 40
+   },
+   "a11y:Configurações": {
+    "x": 346,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "menu-bar": {
+    "x": 16,
+    "y": 784,
+    "w": 370,
+    "h": 68
+   },
+   "menu-tab-home": {
+    "x": 23,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-map": {
+    "x": 96,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-explore": {
+    "x": 175,
+    "y": 792,
+    "w": 52,
+    "h": 52
+   },
+   "menu-tab-challenges": {
+    "x": 233,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-profile": {
+    "x": 306,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   }
+  },
+  "sc": 576,
+  "est": {
+   "ff": "\"Clash Display\"",
+   "fs": "56px",
+   "fw": "700",
+   "lh": "64px",
+   "ls": "normal",
+   "cor": "rgb(79, 212, 227)",
+   "fv": "tabular-nums",
+   "x": 33,
+   "y": 219,
+   "w": 134.625,
+   "h": 64
+  },
+  "lin": [
+   {
+    "txt": "Jogo competitivo · Arena Pé na Areia6-4 7-5 · 05/12+0,05",
+    "x": 16,
+    "y": 472,
+    "w": 370,
+    "h": 62
+   },
+   {
+    "txt": "Copa de Primavera · Arena Pé na Areia3 jogos · 29/11+0,08",
+    "x": 16,
+    "y": 536,
+    "w": 370,
+    "h": 63
+   },
+   {
+    "txt": "Jogo competitivo · Clube Beira-Mar4-6 5-7 · 24/11−0,03",
+    "x": 16,
+    "y": 601,
+    "w": 370,
+    "h": 63
+   }
+  ],
+  "card": {
+   "x": 16,
+   "y": 172,
+   "w": 370,
+   "h": 264,
+   "raio": "22px",
+   "bg": "rgba(14, 22, 42, 0.44)"
+  },
+  "beta": {
+   "x": 328.6,
+   "y": 189,
+   "w": 40.4,
+   "h": 18
+  },
+  "delta": {
+   "x": 351.5,
+   "y": 493,
+   "w": 34.5,
+   "h": 20
+  }
+ },
+ "sp:card-b-lin0": {
+  "x": 16,
+  "y": 472,
+  "w": 370,
+  "h": 62,
+  "el": {
+   "x": 16,
+   "y": 472,
+   "w": 370,
+   "h": 62
+  }
+ },
+ "sp:card-b-lin1": {
+  "x": 16,
+  "y": 536,
+  "w": 370,
+  "h": 63,
+  "el": {
+   "x": 16,
+   "y": 536,
+   "w": 370,
+   "h": 63
+  }
+ },
+ "sp:card-b-lin2": {
+  "x": 16,
+  "y": 601,
+  "w": 370,
+  "h": 63,
+  "el": {
+   "x": 16,
+   "y": 601,
+   "w": 370,
+   "h": 63
+  }
+ },
+ "categoria": {
+  "rota": "RatingSetup",
+  "texto": "Seu nível | Em que categoria você joga? | Se você não joga torneio, escolha onde acha que se encaixa. | Beach Tennis | Iniciante | D | C | B | A | Pro | Continuar",
+  "rects": {
+   "a11y:Voltar": {
+    "x": 16,
+    "y": 70,
+    "w": 44,
+    "h": 44
+   },
+   "a11y:Categoria Iniciante": {
+    "x": 16,
+    "y": 294,
+    "w": 180,
+    "h": 56
+   },
+   "a11y:Categoria D": {
+    "x": 206,
+    "y": 294,
+    "w": 180,
+    "h": 56
+   },
+   "a11y:Categoria C": {
+    "x": 16,
+    "y": 360,
+    "w": 180,
+    "h": 56
+   },
+   "a11y:Categoria B": {
+    "x": 206,
+    "y": 360,
+    "w": 180,
+    "h": 56
+   },
+   "a11y:Categoria A": {
+    "x": 16,
+    "y": 426,
+    "w": 180,
+    "h": 56
+   },
+   "a11y:Categoria Pro": {
+    "x": 206,
+    "y": 426,
+    "w": 180,
+    "h": 56
+   },
+   "a11y:Continuar": {
+    "x": 16,
+    "y": 786,
+    "w": 370,
+    "h": 54
+   }
+  },
+  "b": {
+   "x": 206,
+   "y": 360,
+   "w": 180,
+   "h": 56
+  }
+ },
+ "situacao1": {
+  "rota": "RatingSetup",
+  "texto": "Situação de jogo · 1 de 2 | Seu parceiro ficou deslocado depois de uma bola cruzada. Onde você se posiciona? | Fico na minha metade da quadra | Vou pro lado dele pra ajudar a defender | Fecho o meio, cobrindo o espaço entre a gente | Não tem resposta errada: ela só ajusta seu ponto de partida. | Escolha uma resposta",
+  "rects": {
+   "a11y:Voltar": {
+    "x": 16,
+    "y": 70,
+    "w": 44,
+    "h": 44
+   },
+   "a11y:Fico na minha metade da quadra": {
+    "x": 16,
+    "y": 256,
+    "w": 370,
+    "h": 56
+   },
+   "a11y:Vou pro lado dele pra ajudar a defender": {
+    "x": 16,
+    "y": 322,
+    "w": 370,
+    "h": 56
+   },
+   "a11y:Fecho o meio, cobrindo o espaço entre a gente": {
+    "x": 16,
+    "y": 388,
+    "w": 370,
+    "h": 74
+   },
+   "a11y:Escolha uma resposta": {
+    "x": 16,
+    "y": 786,
+    "w": 370,
+    "h": 54
+   }
+  },
+  "resp": {
+   "x": 16,
+   "y": 388,
+   "w": 370,
+   "h": 74
+  }
+ },
+ "situacao1m": {
+  "rota": "RatingSetup",
+  "texto": "Situação de jogo · 1 de 2 | Seu parceiro ficou deslocado depois de uma bola cruzada. Onde você se posiciona? | Fico na minha metade da quadra | Vou pro lado dele pra ajudar a defender | Fecho o meio, cobrindo o espaço entre a gente | Não tem resposta errada: ela só ajusta seu ponto de partida. | Próxima",
+  "rects": {
+   "a11y:Voltar": {
+    "x": 16,
+    "y": 70,
+    "w": 44,
+    "h": 44
+   },
+   "a11y:Fico na minha metade da quadra": {
+    "x": 16,
+    "y": 256,
+    "w": 370,
+    "h": 56
+   },
+   "a11y:Vou pro lado dele pra ajudar a defender": {
+    "x": 16,
+    "y": 322,
+    "w": 370,
+    "h": 56
+   },
+   "a11y:Fecho o meio, cobrindo o espaço entre a gente": {
+    "x": 16,
+    "y": 388,
+    "w": 370,
+    "h": 74
+   },
+   "a11y:Próxima": {
+    "x": 16,
+    "y": 786,
+    "w": 370,
+    "h": 54
+   }
+  },
+  "resp": {
+   "x": 16,
+   "y": 388,
+   "w": 370,
+   "h": 74
+  }
+ },
+ "situacao2": {
+  "rota": "RatingSetup",
+  "texto": "Situação de jogo · 2 de 2 | Bola no meio, entre você e seu parceiro. De quem é? | De quem gritar \"minha\" primeiro | De quem chegar primeiro | De quem está com a direita no meio, combinado antes | Não tem resposta errada: ela só ajusta seu ponto de partida. | Escolha uma resposta",
+  "rects": {
+   "a11y:Voltar": {
+    "x": 16,
+    "y": 70,
+    "w": 44,
+    "h": 44
+   },
+   "a11y:De quem gritar \"minha\" primeiro": {
+    "x": 16,
+    "y": 224,
+    "w": 370,
+    "h": 56
+   },
+   "a11y:De quem chegar primeiro": {
+    "x": 16,
+    "y": 290,
+    "w": 370,
+    "h": 56
+   },
+   "a11y:De quem está com a direita no meio, combinado antes": {
+    "x": 16,
+    "y": 356,
+    "w": 370,
+    "h": 74
+   },
+   "a11y:Escolha uma resposta": {
+    "x": 16,
+    "y": 786,
+    "w": 370,
+    "h": 54
+   }
+  },
+  "resp": {
+   "x": 16,
+   "y": 356,
+   "w": 370,
+   "h": 74
+  }
+ },
+ "situacao2m": {
+  "rota": "RatingSetup",
+  "texto": "Situação de jogo · 2 de 2 | Bola no meio, entre você e seu parceiro. De quem é? | De quem gritar \"minha\" primeiro | De quem chegar primeiro | De quem está com a direita no meio, combinado antes | Não tem resposta errada: ela só ajusta seu ponto de partida. | Continuar",
+  "rects": {
+   "a11y:Voltar": {
+    "x": 16,
+    "y": 70,
+    "w": 44,
+    "h": 44
+   },
+   "a11y:De quem gritar \"minha\" primeiro": {
+    "x": 16,
+    "y": 224,
+    "w": 370,
+    "h": 56
+   },
+   "a11y:De quem chegar primeiro": {
+    "x": 16,
+    "y": 290,
+    "w": 370,
+    "h": 56
+   },
+   "a11y:De quem está com a direita no meio, combinado antes": {
+    "x": 16,
+    "y": 356,
+    "w": 370,
+    "h": 74
+   },
+   "a11y:Continuar": {
+    "x": 16,
+    "y": 786,
+    "w": 370,
+    "h": 54
+   }
+  },
+  "resp": {
+   "x": 16,
+   "y": 356,
+   "w": 370,
+   "h": 74
+  }
+ },
+ "federado": {
+  "rota": "RatingSetup",
+  "texto": "Seu nível | É você? | Achamos este atleta nos resultados de torneios federados de beach tennis. | LA | Lucas Almeida | Federação estadual · Santos · SP | B | categoria | 8 | torneios | out | último | Ao confirmar, você autoriza o Velloo a importar seus resultados dessa federação para calcular o seu Vrating. | Buscar com outro nome | Sou eu | Não sou eu",
+  "rects": {
+   "a11y:Voltar": {
+    "x": 16,
+    "y": 70,
+    "w": 44,
+    "h": 44
+   },
+   "a11y:Lucas Almeida, Federação estadual": {
+    "x": 16,
+    "y": 240,
+    "w": 370,
+    "h": 166
+   },
+   "a11y:Buscar com outro nome": {
+    "x": 16,
+    "y": 474,
+    "w": 139.3,
+    "h": 16
+   },
+   "a11y:Sou eu": {
+    "x": 16,
+    "y": 728,
+    "w": 370,
+    "h": 54
+   },
+   "a11y:Não sou eu": {
+    "x": 16,
+    "y": 790,
+    "w": 370,
+    "h": 50
+   }
+  },
+  "cf": {
+   "x": 16,
+   "y": 240,
+   "w": 370,
+   "h": 166,
+   "raio": "22px"
+  },
+  "souEu": {
+   "x": 16,
+   "y": 728,
+   "w": 370,
+   "h": 54
+  }
+ },
+ "mapa": {
+  "rota": "MatchMap",
+  "texto": "Arena Pé na Areia | Clube Beira-Mar | Você · hoje à noite | Bia · hoje à noite | “Falta 1 pra 19h” | Marina · C | +6 | hoje 19h · C+B · falta 1 | Diego · amanhã | “Topo jogar cedo” | Carla · B | hoje 20h30 · B+A · faltam 2 · +1 | Santos | Beach tennis | Beach tennis · 3 jogos abertos · 2 procurando jogo | Seu sinal | Bia | Diego | Ver lista | Abrir jogo",
+  "rects": {
+   "match-map": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "arenas-map": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "match-face-665000000000000000000001": {
+    "x": 25.8,
+    "y": 200.7,
+    "w": 128,
+    "h": 104
+   },
+   "a11y:Você, com o sinal ligado. Editar o sinal": {
+    "x": 25.8,
+    "y": 200.7,
+    "w": 128,
+    "h": 104
+   },
+   "match-face-dot": {
+    "x": 36,
+    "y": 290.2,
+    "w": 7,
+    "h": 7
+   },
+   "match-face-665000000000000000000102": {
+    "x": 165.8,
+    "y": 200.7,
+    "w": 128,
+    "h": 120
+   },
+   "a11y:Bia Ferreira, procurando jogo hoje à noite: Falta 1 pra 19h": {
+    "x": 165.8,
+    "y": 200.7,
+    "w": 128,
+    "h": 120
+   },
+   "match-face-665000000000000000000107": {
+    "x": 95.8,
+    "y": 116.7,
+    "w": 128,
+    "h": 88
+   },
+   "a11y:Marina Alves, categoria C": {
+    "x": 95.8,
+    "y": 116.7,
+    "w": 128,
+    "h": 88
+   },
+   "match-more-club:665000000000000000000020": {
+    "x": 137.8,
+    "y": 231.7,
+    "w": 44,
+    "h": 44
+   },
+   "match-game-6650000000000000000000d2": {
+    "x": 70,
+    "y": 364.7,
+    "w": 179.7,
+    "h": 38
+   },
+   "match-face-665000000000000000000105": {
+    "x": 90.8,
+    "y": 431.2,
+    "w": 128,
+    "h": 120
+   },
+   "a11y:Diego Rocha, procurando jogo amanhã: Topo jogar cedo": {
+    "x": 90.8,
+    "y": 431.2,
+    "w": 128,
+    "h": 120
+   },
+   "match-face-665000000000000000000109": {
+    "x": 230.8,
+    "y": 447.2,
+    "w": 128,
+    "h": 88
+   },
+   "a11y:Carla Mendes, categoria B": {
+    "x": 230.8,
+    "y": 447.2,
+    "w": 128,
+    "h": 88
+   },
+   "match-game-6650000000000000000000d3": {
+    "x": 112.6,
+    "y": 595.2,
+    "w": 224.3,
+    "h": 38
+   },
+   "a11y:Ir para a minha localização": {
+    "x": 346,
+    "y": 597,
+    "w": 44,
+    "h": 44
+   },
+   "a11y:Voltar": {
+    "x": 12,
+    "y": 70,
+    "w": 44,
+    "h": 44
+   },
+   "match-map-me": {
+    "x": 64,
+    "y": 70,
+    "w": 44,
+    "h": 44
+   },
+   "match-map-me-on": {
+    "x": 92,
+    "y": 98,
+    "w": 18,
+    "h": 18
+   },
+   "a11y:Quem te vê no mapa": {
+    "x": 346,
+    "y": 70,
+    "w": 44,
+    "h": 44
+   },
+   "match-map-place": {
+    "x": 158.4,
+    "y": 70,
+    "w": 85.1,
+    "h": 44
+   },
+   "match-map-sport": {
+    "x": 240.9,
+    "y": 122,
+    "w": 149.1,
+    "h": 36
+   },
+   "match-dock": {
+    "x": 12,
+    "y": 653,
+    "w": 378,
+    "h": 183
+   },
+   "match-dock-summary": {
+    "x": 30,
+    "y": 665,
+    "w": 342,
+    "h": 20
+   },
+   "match-dock-search": {
+    "x": 24,
+    "y": 702.5,
+    "w": 52,
+    "h": 52
+   },
+   "match-dock-rail": {
+    "x": 84,
+    "y": 695,
+    "w": 294,
+    "h": 67
+   },
+   "match-dock-me": {
+    "x": 86,
+    "y": 695,
+    "w": 60,
+    "h": 67
+   },
+   "match-dock-face-665000000000000000000102": {
+    "x": 150,
+    "y": 695,
+    "w": 60,
+    "h": 67
+   },
+   "match-dock-face-665000000000000000000105": {
+    "x": 214,
+    "y": 695,
+    "w": 60,
+    "h": 67
+   },
+   "match-dock-list": {
+    "x": 24,
+    "y": 772,
+    "w": 154.9,
+    "h": 52
+   },
+   "match-dock-open-game": {
+    "x": 188.9,
+    "y": 772,
+    "w": 189.1,
+    "h": 52
+   }
+  }
+ },
+ "marcadores": [
+  {
+   "i": 0,
+   "id": null,
+   "txt": "",
+   "x": 100.4,
+   "y": 425.8,
+   "w": 248.7,
+   "h": 248.7
+  },
+  {
+   "i": 1,
+   "id": null,
+   "txt": "",
+   "x": 117.8,
+   "y": 443.2,
+   "w": 214,
+   "h": 214
+  },
+  {
+   "i": 2,
+   "id": null,
+   "txt": "",
+   "x": 134,
+   "y": 459.4,
+   "w": 181.6,
+   "h": 181.6
+  },
+  {
+   "i": 3,
+   "id": null,
+   "txt": "",
+   "x": 148.9,
+   "y": 474.3,
+   "w": 151.8,
+   "h": 151.8
+  },
+  {
+   "i": 4,
+   "id": null,
+   "txt": "",
+   "x": 162.6,
+   "y": 488,
+   "w": 124.4,
+   "h": 124.4
+  },
+  {
+   "i": 5,
+   "id": null,
+   "txt": "",
+   "x": 176.3,
+   "y": 501.7,
+   "w": 96.9,
+   "h": 96.9
+  },
+  {
+   "i": 6,
+   "id": null,
+   "txt": "",
+   "x": 188.7,
+   "y": 514.1,
+   "w": 72.1,
+   "h": 72.1
+  },
+  {
+   "i": 7,
+   "id": null,
+   "txt": "",
+   "x": 199.9,
+   "y": 525.3,
+   "w": 49.8,
+   "h": 49.8
+  },
+  {
+   "i": 8,
+   "id": null,
+   "txt": "",
+   "x": 35.5,
+   "y": 195.3,
+   "w": 248.7,
+   "h": 248.7
+  },
+  {
+   "i": 9,
+   "id": null,
+   "txt": "",
+   "x": 52.8,
+   "y": 212.7,
+   "w": 214,
+   "h": 214
+  },
+  {
+   "i": 10,
+   "id": null,
+   "txt": "",
+   "x": 69,
+   "y": 228.9,
+   "w": 181.6,
+   "h": 181.6
+  },
+  {
+   "i": 11,
+   "id": null,
+   "txt": "",
+   "x": 84,
+   "y": 243.8,
+   "w": 151.8,
+   "h": 151.8
+  },
+  {
+   "i": 12,
+   "id": null,
+   "txt": "",
+   "x": 97.6,
+   "y": 257.5,
+   "w": 124.4,
+   "h": 124.4
+  },
+  {
+   "i": 13,
+   "id": null,
+   "txt": "",
+   "x": 111.4,
+   "y": 271.2,
+   "w": 96.9,
+   "h": 96.9
+  },
+  {
+   "i": 14,
+   "id": null,
+   "txt": "",
+   "x": 123.8,
+   "y": 283.6,
+   "w": 72.1,
+   "h": 72.1
+  },
+  {
+   "i": 15,
+   "id": null,
+   "txt": "",
+   "x": 134.9,
+   "y": 294.8,
+   "w": 49.8,
+   "h": 49.8
+  },
+  {
+   "i": 16,
+   "id": null,
+   "txt": "Arena Pé na Areia",
+   "x": 84.8,
+   "y": 288.7,
+   "w": 150,
+   "h": 62
+  },
+  {
+   "i": 17,
+   "id": null,
+   "txt": "Clube Beira-Mar",
+   "x": 149.8,
+   "y": 519.2,
+   "w": 150,
+   "h": 62
+  },
+  {
+   "i": 18,
+   "id": "match-face-665000000000000000000001",
+   "txt": "Você · hoje à noite",
+   "x": 25.8,
+   "y": 200.7,
+   "w": 128,
+   "h": 104
+  },
+  {
+   "i": 19,
+   "id": "match-face-665000000000000000000102",
+   "txt": "Bia · hoje à noite“Falta 1 pra 19h”",
+   "x": 165.8,
+   "y": 200.7,
+   "w": 128,
+   "h": 120
+  },
+  {
+   "i": 20,
+   "id": "match-face-665000000000000000000107",
+   "txt": "Marina · C",
+   "x": 95.8,
+   "y": 116.7,
+   "w": 128,
+   "h": 88
+  },
+  {
+   "i": 21,
+   "id": "match-more-club:665000000000000000000020",
+   "txt": "+6",
+   "x": 137.8,
+   "y": 231.7,
+   "w": 44,
+   "h": 44
+  },
+  {
+   "i": 22,
+   "id": "match-game-6650000000000000000000d2",
+   "txt": "hoje 19h · C+B · falta 1",
+   "x": 70,
+   "y": 364.7,
+   "w": 179.7,
+   "h": 38
+  },
+  {
+   "i": 23,
+   "id": "match-face-665000000000000000000105",
+   "txt": "Diego · amanhã“Topo jogar cedo”",
+   "x": 90.8,
+   "y": 431.2,
+   "w": 128,
+   "h": 120
+  },
+  {
+   "i": 24,
+   "id": "match-face-665000000000000000000109",
+   "txt": "Carla · B",
+   "x": 230.8,
+   "y": 447.2,
+   "w": 128,
+   "h": 88
+  },
+  {
+   "i": 25,
+   "id": "match-game-6650000000000000000000d3",
+   "txt": "hoje 20h30 · B+A · faltam 2 · +1",
+   "x": 112.6,
+   "y": 595.2,
+   "w": 224.3,
+   "h": 38
+  }
+ ],
+ "sp:mk-16": {
+  "x": 70,
+  "y": 274,
+  "w": 179,
+  "h": 91,
+  "el": {
+   "x": 84.83,
+   "y": 288.66,
+   "w": 150,
+   "h": 62
+  }
+ },
+ "sp:mk-17": {
+  "x": 135,
+  "y": 505,
+  "w": 179,
+  "h": 91,
+  "el": {
+   "x": 149.78,
+   "y": 519.17,
+   "w": 150,
+   "h": 62
+  }
+ },
+ "sp:mk-18": {
+  "x": 11,
+  "y": 186,
+  "w": 157,
+  "h": 133,
+  "el": {
+   "x": 25.83,
+   "y": 200.66,
+   "w": 128,
+   "h": 104
+  }
+ },
+ "sp:mk-19": {
+  "x": 151,
+  "y": 186,
+  "w": 157,
+  "h": 149,
+  "el": {
+   "x": 165.83,
+   "y": 200.66,
+   "w": 128,
+   "h": 120
+  }
+ },
+ "sp:mk-20": {
+  "x": 81,
+  "y": 102,
+  "w": 157,
+  "h": 117,
+  "el": {
+   "x": 95.83,
+   "y": 116.66,
+   "w": 128,
+   "h": 88
+  }
+ },
+ "sp:mk-21": {
+  "x": 123,
+  "y": 217,
+  "w": 73,
+  "h": 73,
+  "el": {
+   "x": 137.83,
+   "y": 231.66,
+   "w": 44,
+   "h": 44
+  }
+ },
+ "sp:mk-22": {
+  "x": 55,
+  "y": 350,
+  "w": 209,
+  "h": 67,
+  "el": {
+   "x": 69.99,
+   "y": 364.66,
+   "w": 179.67,
+   "h": 38
+  }
+ },
+ "sp:mk-23": {
+  "x": 76,
+  "y": 417,
+  "w": 157,
+  "h": 149,
+  "el": {
+   "x": 90.78,
+   "y": 431.17,
+   "w": 128,
+   "h": 120
+  }
+ },
+ "sp:mk-24": {
+  "x": 216,
+  "y": 433,
+  "w": 157,
+  "h": 117,
+  "el": {
+   "x": 230.78,
+   "y": 447.17,
+   "w": 128,
+   "h": 88
+  }
+ },
+ "sp:mk-25": {
+  "x": 98,
+  "y": 581,
+  "w": 253,
+  "h": 67,
+  "el": {
+   "x": 112.62,
+   "y": 595.17,
+   "w": 224.33,
+   "h": 38
+  }
+ }
+}

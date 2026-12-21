@@ -1,0 +1,407 @@
+{
+ "0-opcoes": {
+  "rot": {
+   "Refazer a foto": {
+    "x": 16,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "Outras frases": {
+    "x": 346,
+    "y": 556,
+    "w": 32,
+    "h": 32
+   },
+   "Frase": {
+    "x": 24,
+    "y": 600,
+    "w": 354,
+    "h": 150
+   },
+   "ElogioMVP": {
+    "x": 24,
+    "y": 600,
+    "w": 354,
+    "h": 46
+   },
+   "ZoeiraSortuda do dia": {
+    "x": 24,
+    "y": 652,
+    "w": 354,
+    "h": 46
+   },
+   "GrupoA galera": {
+    "x": 24,
+    "y": 704,
+    "w": 354,
+    "h": 46
+   },
+   "Mais uma": {
+    "x": 24,
+    "y": 760,
+    "w": 138.1,
+    "h": 44
+   },
+   "Conferir": {
+    "x": 170.1,
+    "y": 760,
+    "w": 207.9,
+    "h": 44
+   }
+  },
+  "texto": " | Foto 1 | Vitória em dupla | BT · RELÓGIO | 1h18 | em quadra | 512 kcal | 142 bpm | Tranquilo | Frase na foto | opcional · aparece no canto |  | ELOGIO | MVP | ZOEIRA | Sortuda do dia | GRUPO | A galera | Mais uma | Conferir"
+ },
+ "vidro": {
+  "x": 14,
+  "y": 126,
+  "w": 374,
+  "h": 112,
+  "r": "22px"
+ },
+ "painel": {
+  "x": 10,
+  "y": 540,
+  "w": 382,
+  "h": 278,
+  "r": "24px"
+ },
+ "1-quem": {
+  "rot": {
+   "Refazer a foto": {
+    "x": 16,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "Outras frases": {
+    "x": 346,
+    "y": 502,
+    "w": 32,
+    "h": 32
+   },
+   "Frase": {
+    "x": 24,
+    "y": 546,
+    "w": 354,
+    "h": 150
+   },
+   "ElogioMVP": {
+    "x": 24,
+    "y": 546,
+    "w": 354,
+    "h": 46
+   },
+   "ZoeiraSortuda do dia": {
+    "x": 24,
+    "y": 598,
+    "w": 354,
+    "h": 46
+   },
+   "GrupoA galera": {
+    "x": 24,
+    "y": 650,
+    "w": 354,
+    "h": 46
+   },
+   "Bia Ferreira": {
+    "x": 93.9,
+    "y": 706,
+    "w": 44,
+    "h": 44
+   },
+   "Bruno Lima": {
+    "x": 145.9,
+    "y": 706,
+    "w": 44,
+    "h": 44
+   },
+   "Camila Reis": {
+    "x": 197.9,
+    "y": 706,
+    "w": 44,
+    "h": 44
+   },
+   "Buscar perfil com @": {
+    "x": 249.9,
+    "y": 710,
+    "w": 36,
+    "h": 36
+   },
+   "Mais uma": {
+    "x": 24,
+    "y": 760,
+    "w": 138.1,
+    "h": 44
+   },
+   "Conferir": {
+    "x": 170.1,
+    "y": 760,
+    "w": 207.9,
+    "h": 44
+   }
+  },
+  "texto": " | Foto 1 | Vitória em dupla | BT · RELÓGIO | 1h18 | em quadra | 512 kcal | 142 bpm | Tranquilo | Frase na foto | opcional · aparece no canto |  | ELOGIO | MVP |  | ZOEIRA | Sortuda do dia | GRUPO | A galera | Quem? |  | Mais uma | Conferir"
+ },
+ "2-mvp": {
+  "rot": {
+   "Refazer a foto": {
+    "x": 16,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "MVP, Bia": {
+    "x": 14,
+    "y": 446,
+    "w": 93.6,
+    "h": 28
+   },
+   "Outras frases": {
+    "x": 346,
+    "y": 502,
+    "w": 32,
+    "h": 32
+   },
+   "Frase": {
+    "x": 24,
+    "y": 546,
+    "w": 354,
+    "h": 150
+   },
+   "ElogioMVP": {
+    "x": 24,
+    "y": 546,
+    "w": 354,
+    "h": 46
+   },
+   "ZoeiraSortuda do dia": {
+    "x": 24,
+    "y": 598,
+    "w": 354,
+    "h": 46
+   },
+   "GrupoA galera": {
+    "x": 24,
+    "y": 650,
+    "w": 354,
+    "h": 46
+   },
+   "Bia Ferreira": {
+    "x": 93.9,
+    "y": 706,
+    "w": 44,
+    "h": 44
+   },
+   "Bruno Lima": {
+    "x": 145.9,
+    "y": 706,
+    "w": 44,
+    "h": 44
+   },
+   "Camila Reis": {
+    "x": 197.9,
+    "y": 706,
+    "w": 44,
+    "h": 44
+   },
+   "Buscar perfil com @": {
+    "x": 249.9,
+    "y": 710,
+    "w": 36,
+    "h": 36
+   },
+   "Mais uma": {
+    "x": 24,
+    "y": 760,
+    "w": 138.1,
+    "h": 44
+   },
+   "Conferir": {
+    "x": 170.1,
+    "y": 760,
+    "w": 207.9,
+    "h": 44
+   }
+  },
+  "texto": " | Foto 1 | Vitória em dupla | BT · RELÓGIO | 1h18 | em quadra | 512 kcal | 142 bpm | Tranquilo | MVP · Bia | Frase na foto | opcional · aparece no canto |  | ELOGIO | MVP |  | ZOEIRA | Sortuda do dia | GRUPO | A galera | Quem? |  | Mais uma | Conferir",
+  "cap": {
+   "x": 14,
+   "y": 446,
+   "w": 93.6,
+   "h": 28
+  }
+ },
+ "3-sortuda": {
+  "rot": {
+   "Refazer a foto": {
+    "x": 16,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "Sortuda do dia, Bia": {
+    "x": 14,
+    "y": 446,
+    "w": 150.9,
+    "h": 28
+   },
+   "Outras frases": {
+    "x": 346,
+    "y": 502,
+    "w": 32,
+    "h": 32
+   },
+   "Frase": {
+    "x": 24,
+    "y": 546,
+    "w": 354,
+    "h": 150
+   },
+   "ElogioMVP": {
+    "x": 24,
+    "y": 546,
+    "w": 354,
+    "h": 46
+   },
+   "ZoeiraSortuda do dia": {
+    "x": 24,
+    "y": 598,
+    "w": 354,
+    "h": 46
+   },
+   "GrupoA galera": {
+    "x": 24,
+    "y": 650,
+    "w": 354,
+    "h": 46
+   },
+   "Bia Ferreira": {
+    "x": 93.9,
+    "y": 706,
+    "w": 44,
+    "h": 44
+   },
+   "Bruno Lima": {
+    "x": 145.9,
+    "y": 706,
+    "w": 44,
+    "h": 44
+   },
+   "Camila Reis": {
+    "x": 197.9,
+    "y": 706,
+    "w": 44,
+    "h": 44
+   },
+   "Buscar perfil com @": {
+    "x": 249.9,
+    "y": 710,
+    "w": 36,
+    "h": 36
+   },
+   "Mais uma": {
+    "x": 24,
+    "y": 760,
+    "w": 138.1,
+    "h": 44
+   },
+   "Conferir": {
+    "x": 170.1,
+    "y": 760,
+    "w": 207.9,
+    "h": 44
+   }
+  },
+  "texto": " | Foto 1 | Vitória em dupla | BT · RELÓGIO | 1h18 | em quadra | 512 kcal | 142 bpm | Tranquilo | Sortuda do dia · Bia | Frase na foto | opcional · aparece no canto |  | ELOGIO | MVP | ZOEIRA | Sortuda do dia |  | GRUPO | A galera | Quem? |  | Mais uma | Conferir",
+  "cap": {
+   "x": 14,
+   "y": 446,
+   "w": 150.9,
+   "h": 28
+  }
+ },
+ "4-conferir": {
+  "rot": {
+   "Voltar": {
+    "x": 20,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "Título do post": {
+    "x": 33,
+    "y": 165,
+    "w": 312,
+    "h": 20
+   },
+   "Sortuda do dia, Bia": {
+    "x": 30,
+    "y": 554,
+    "w": 150.9,
+    "h": 28
+   },
+   "Foto 1": {
+    "x": 20,
+    "y": 606,
+    "w": 56,
+    "h": 56
+   },
+   "Mais uma foto": {
+    "x": 84,
+    "y": 606,
+    "w": 56,
+    "h": 56
+   },
+   "Bia Ferreira": {
+    "x": 20,
+    "y": 702,
+    "w": 183.7,
+    "h": 38
+   },
+   "Bruno Lima": {
+    "x": 209.7,
+    "y": 702,
+    "w": 128.2,
+    "h": 38
+   },
+   "Camila Reis": {
+    "x": 20,
+    "y": 746,
+    "w": 136.5,
+    "h": 38
+   },
+   "Marcar mais alguém": {
+    "x": 162.5,
+    "y": 746,
+    "w": 106.8,
+    "h": 38
+   },
+   "Todos": {
+    "x": 24,
+    "y": 828,
+    "w": 118,
+    "h": 36
+   },
+   "Seguidores": {
+    "x": 142,
+    "y": 828,
+    "w": 118,
+    "h": 36
+   },
+   "Somente você": {
+    "x": 260,
+    "y": 828,
+    "w": 118,
+    "h": 36
+   },
+   "Publicar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   }
+  },
+  "texto": "CONFERIR PUBLICAÇÃO | 1 foto · beach tennis | Sortuda do dia · Bia | Vitória em dupla | BT · RELÓGIO | 1h18 | em quadra | 512 kcal | 142 bpm | Tranquilo | Marcados | Bia · na frase |  | Bruno |  | Camila |  |  | Buscar | Quem vê | Todos | Seguidores | Somente você | Publicar"
+ }
+}

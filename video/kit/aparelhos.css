@@ -1,0 +1,25 @@
+/* aparelhos modernos (sem marca): moldura de titânio fina, bezel preto fino, ilha, botões laterais, reflexo */
+.mphone{position:absolute;padding:4px;border-radius:var(--r);
+  background:linear-gradient(135deg,#B9BEC4 0%,#5E646B 9%,#2A2E33 30%,#1A1D21 55%,#4A5057 80%,#C8CDD2 100%);
+  box-shadow:0 60px 120px rgba(0,0,0,.55),0 20px 40px rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.7)}
+.mphone .bz{position:relative;width:100%;height:100%;padding:7px;border-radius:calc(var(--r) - 4px);background:#050607;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.07)}
+.mphone .scr{position:relative;width:100%;height:100%;border-radius:calc(var(--r) - 11px);overflow:hidden;background:#000}
+.mphone .scr img{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.mphone .isl{position:absolute;top:2.4%;left:50%;width:29%;height:3.6%;margin-left:-14.5%;border-radius:99px;background:#000;z-index:5;box-shadow:inset 0 0 0 1px rgba(255,255,255,.04)}
+.mphone .isl i{position:absolute;right:16%;top:28%;width:22%;height:44%;border-radius:50%;background:radial-gradient(circle at 40% 40%,#2B3A55 0%,#0B0F18 60%)}
+.mphone .gl{position:absolute;inset:0;border-radius:calc(var(--r) - 11px);z-index:6;pointer-events:none;
+  background:linear-gradient(115deg,rgba(255,255,255,.13) 0%,rgba(255,255,255,.04) 22%,rgba(255,255,255,0) 38%)}
+.mphone .btn{position:absolute;width:4px;border-radius:2px;background:linear-gradient(90deg,#3A3F45,#9AA0A6,#3A3F45)}
+.mphone .rim{position:absolute;inset:-1px;border-radius:var(--r);pointer-events:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -1px 0 rgba(255,255,255,.12)}
+.mlap{position:absolute}
+.mlap .lid{position:relative;padding:2px;border-radius:24px 24px 10px 10px;background:linear-gradient(180deg,#C5CAD0,#7D838A 60%,#5A6067)}
+.mlap .lbz{position:relative;padding:14px 14px 22px;border-radius:22px 22px 8px 8px;background:#060708}
+.mlap .notch{position:absolute;left:50%;top:0;width:110px;height:16px;margin-left:-55px;border-radius:0 0 10px 10px;background:#060708;z-index:4}
+.mlap .notch i{position:absolute;left:50%;top:5px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#1D2635}
+.mlap .lscr{position:relative;width:100%;border-radius:8px;overflow:hidden;background:#07141C}
+.mlap .lgl{position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(120deg,rgba(255,255,255,.08) 0%,rgba(255,255,255,0) 35%)}
+.mlap .deck{position:relative;margin:0 -9%;height:20px;border-radius:2px 2px 18px 18px;
+  background:linear-gradient(180deg,#E3E6EA 0%,#B9BEC4 30%,#8C9299 70%,#5D636A 100%);box-shadow:0 40px 80px rgba(0,0,0,.55),0 12px 24px rgba(0,0,0,.35)}
+.mlap .deck::before{content:'';position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#4A5057,#2B2F34 20%,#2B2F34 80%,#4A5057)}
+.mlap .deck i{position:absolute;left:50%;top:5px;width:14%;height:7px;margin-left:-7%;border-radius:0 0 8px 8px;background:linear-gradient(180deg,#A7ADB3,#D5D9DD)}

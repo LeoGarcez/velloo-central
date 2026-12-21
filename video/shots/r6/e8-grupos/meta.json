@@ -1,0 +1,74 @@
+{
+ "texto": "Eu e a Bia!",
+ "campoAntes": {
+  "x": 14,
+  "y": 796,
+  "w": 320,
+  "h": 44
+ },
+ "campo": {
+  "x": 14,
+  "y": 796,
+  "w": 320,
+  "h": 44,
+  "padL": 16,
+  "padT": 11,
+  "fonte": "15px",
+  "linha": "20px",
+  "letras": [
+   8.1,
+   15.9,
+   18.9,
+   27.2,
+   30.2,
+   38,
+   41,
+   50.1,
+   53.1,
+   61,
+   64.1
+  ]
+ },
+ "enviar": [
+  {
+   "tag": "path",
+   "role": null,
+   "rotulo": null,
+   "x": 359.2,
+   "y": 811.7,
+   "w": 13.1,
+   "h": 12.7,
+   "fundo": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "tag": "svg",
+   "role": null,
+   "rotulo": null,
+   "x": 357,
+   "y": 809,
+   "w": 18,
+   "h": 18,
+   "fundo": "rgba(0, 0, 0, 0)"
+  },
+  {
+   "tag": "BUTTON",
+   "role": "button",
+   "rotulo": "Enviar mensagem",
+   "x": 344,
+   "y": 796,
+   "w": 44,
+   "h": 44,
+   "fundo": "rgb(79, 212, 227)"
+  },
+  {
+   "tag": "DIV",
+   "role": null,
+   "rotulo": null,
+   "x": 0,
+   "y": 785,
+   "w": 402,
+   "h": 89,
+   "fundo": "rgba(7, 12, 24, 0.72)"
+  }
+ ]
+}

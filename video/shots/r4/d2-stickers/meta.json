@@ -1,0 +1,1769 @@
+{
+ "00-inicio": {
+  "rota": "Main",
+  "rotulos": {
+   "#home-page-inicio": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#home-inicio": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#home-palco": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#home-palco-luz": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#home-palco-vivo": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#palco-respiro": {
+    "x": -19,
+    "y": 220,
+    "w": 440,
+    "h": 440
+   },
+   "#palco-meta": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#palco-bola": {
+    "x": 255.6,
+    "y": 404.3,
+    "w": 40,
+    "h": 40
+   },
+   "#home-palco-blur": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#home-top-shade": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 134
+   },
+   "#home-top": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 234
+   },
+   "#home-greeting": {
+    "x": 90.5,
+    "y": 136,
+    "w": 220.9,
+    "h": 38
+   },
+   "#home-social-glass": {
+    "x": 131.9,
+    "y": 192,
+    "w": 138.1,
+    "h": 42
+   },
+   "Social": {
+    "x": 131.9,
+    "y": 192,
+    "w": 138.1,
+    "h": 42
+   },
+   "#home-register-slot": {
+    "x": 0,
+    "y": 492,
+    "w": 402,
+    "h": 80
+   },
+   "#home-register-halo": {
+    "x": 91,
+    "y": 492,
+    "w": 220,
+    "h": 80
+   },
+   "Registrar jogo": {
+    "x": 101,
+    "y": 502,
+    "w": 200,
+    "h": 60
+   },
+   "#home-register-glass": {
+    "x": 101,
+    "y": 502,
+    "w": 200,
+    "h": 60
+   },
+   "#home-register-content": {
+    "x": 101,
+    "y": 502,
+    "w": 200,
+    "h": 60
+   },
+   "#home-register-icon": {
+    "x": 144.6,
+    "y": 519,
+    "w": 26,
+    "h": 26
+   },
+   "#home-register-label": {
+    "x": 180.6,
+    "y": 521,
+    "w": 76.8,
+    "h": 22
+   },
+   "#home-drawer": {
+    "x": 0,
+    "y": 629,
+    "w": 402,
+    "h": 874
+   },
+   "#home-sheet": {
+    "x": 0,
+    "y": 629,
+    "w": 402,
+    "h": 874
+   },
+   "Seu dia": {
+    "x": 0,
+    "y": 630,
+    "w": 402,
+    "h": 28
+   },
+   "#home-peek": {
+    "x": 16,
+    "y": 658,
+    "w": 370,
+    "h": 107
+   },
+   "#home-peek-week-box": {
+    "x": 20,
+    "y": 658,
+    "w": 362,
+    "h": 54
+   },
+   "Sua semana · até domingo: 4h33 de 4h em quadra; 4 de 4 jogos, 1.960 de 2.000 kcal": {
+    "x": 20,
+    "y": 658,
+    "w": 362,
+    "h": 54
+   },
+   "#home-week-rings": {
+    "x": 20,
+    "y": 661,
+    "w": 48,
+    "h": 48
+   },
+   "#home-week-line": {
+    "x": 82,
+    "y": 677,
+    "w": 270,
+    "h": 22
+   },
+   "#home-week-segments": {
+    "x": 82,
+    "y": 707,
+    "w": 270,
+    "h": 5
+   },
+   "#home-week-segment-on": {
+    "x": 82,
+    "y": 707,
+    "w": 28.5,
+    "h": 5
+   },
+   "#home-level-row": {
+    "x": 20,
+    "y": 733,
+    "w": 362,
+    "h": 32
+   },
+   "Seu nível: Spinner · nível 4. Faltam 25 XP para Kicker": {
+    "x": 20,
+    "y": 734.5,
+    "w": 103,
+    "h": 29
+   },
+   "12 semanas seguidas. Semana garantida: esta semana já contou.": {
+    "x": 210.2,
+    "y": 733,
+    "w": 171.8,
+    "h": 32
+   },
+   "#streak-glyph-counted": {
+    "x": 223.2,
+    "y": 742.5,
+    "w": 13,
+    "h": 13
+   },
+   "Onde você mais joga: Arena Pé na Areia · Gonzaga": {
+    "x": 20,
+    "y": 779,
+    "w": 362,
+    "h": 56
+   },
+   "#home-day": {
+    "x": 16,
+    "y": 847,
+    "w": 370,
+    "h": 60
+   },
+   "Nada marcado por enquanto. Reserve uma quadra ou entre num torneio": {
+    "x": 16,
+    "y": 847,
+    "w": 370,
+    "h": 60
+   },
+   "#home-topbar": {
+    "x": 0,
+    "y": 66,
+    "w": 402,
+    "h": 44
+   },
+   "Seu perfil, nível 4": {
+    "x": 16,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "#home-everything-glass": {
+    "x": 66,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "Tudo: todas as funções do Velloo": {
+    "x": 66,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "#home-search-glass": {
+    "x": 292,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "Buscar": {
+    "x": 292,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "#home-bell-glass": {
+    "x": 342,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "Notificações": {
+    "x": 342,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "#home-page-social": {
+    "x": 402,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#social-pane": {
+    "x": 402,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#social-empty": {
+    "x": 402,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "Registrar um jogo": {
+    "x": 516.2,
+    "y": 373,
+    "w": 173.7,
+    "h": 44
+   },
+   "Encontrar jogadores": {
+    "x": 535.1,
+    "y": 437,
+    "w": 135.8,
+    "h": 20
+   },
+   "Seguindo": {
+    "x": 518.3,
+    "y": 71.5,
+    "w": 70.4,
+    "h": 29
+   },
+   "Descobrir": {
+    "x": 614.7,
+    "y": 71.5,
+    "w": 73,
+    "h": 29
+   },
+   "Voltar para o Início": {
+    "x": 408,
+    "y": 60.5,
+    "w": 44,
+    "h": 44
+   },
+   "#home-chat-slot": {
+    "x": 328,
+    "y": 563,
+    "w": 58,
+    "h": 58
+   },
+   "Conversas": {
+    "x": 328,
+    "y": 563,
+    "w": 58,
+    "h": 58
+   },
+   "#menu-bar": {
+    "x": 16,
+    "y": 784,
+    "w": 370,
+    "h": 68
+   },
+   "Início": {
+    "x": 23,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "Quadras": {
+    "x": 96,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "Explorar": {
+    "x": 175,
+    "y": 792,
+    "w": 52,
+    "h": 52
+   },
+   "Torneios": {
+    "x": 233,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "Perfil": {
+    "x": 306,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   }
+  }
+ },
+ "01-folha": {
+  "rota": "GameSummary",
+  "rotulos": {
+   "#home-page-inicio": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#home-inicio": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#home-palco": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#home-palco-luz": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#home-palco-vivo": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#palco-respiro": {
+    "x": -19,
+    "y": 220,
+    "w": 440,
+    "h": 440
+   },
+   "#palco-meta": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#palco-bola": {
+    "x": 255.6,
+    "y": 404.3,
+    "w": 40,
+    "h": 40
+   },
+   "#home-palco-blur": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#home-top-shade": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 134
+   },
+   "#home-top": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 234
+   },
+   "#home-greeting": {
+    "x": 90.5,
+    "y": 136,
+    "w": 220.9,
+    "h": 38
+   },
+   "#home-social-glass": {
+    "x": 131.9,
+    "y": 192,
+    "w": 138.1,
+    "h": 42
+   },
+   "Social": {
+    "x": 131.9,
+    "y": 192,
+    "w": 138.1,
+    "h": 42
+   },
+   "#home-register-slot": {
+    "x": 0,
+    "y": 492,
+    "w": 402,
+    "h": 80
+   },
+   "#home-register-halo": {
+    "x": 91,
+    "y": 492,
+    "w": 220,
+    "h": 80
+   },
+   "Registrar jogo": {
+    "x": 101,
+    "y": 502,
+    "w": 200,
+    "h": 60
+   },
+   "#home-register-glass": {
+    "x": 101,
+    "y": 502,
+    "w": 200,
+    "h": 60
+   },
+   "#home-register-content": {
+    "x": 101,
+    "y": 502,
+    "w": 200,
+    "h": 60
+   },
+   "#home-register-icon": {
+    "x": 144.6,
+    "y": 519,
+    "w": 26,
+    "h": 26
+   },
+   "#home-register-label": {
+    "x": 180.6,
+    "y": 521,
+    "w": 76.8,
+    "h": 22
+   },
+   "#home-drawer": {
+    "x": 0,
+    "y": 629,
+    "w": 402,
+    "h": 874
+   },
+   "#home-sheet": {
+    "x": 0,
+    "y": 629,
+    "w": 402,
+    "h": 874
+   },
+   "Seu dia": {
+    "x": 0,
+    "y": 630,
+    "w": 402,
+    "h": 28
+   },
+   "#home-peek": {
+    "x": 16,
+    "y": 658,
+    "w": 370,
+    "h": 107
+   },
+   "#home-peek-week-box": {
+    "x": 20,
+    "y": 658,
+    "w": 362,
+    "h": 54
+   },
+   "Sua semana · até domingo: 4h33 de 4h em quadra; 4 de 4 jogos, 1.960 de 2.000 kcal": {
+    "x": 20,
+    "y": 658,
+    "w": 362,
+    "h": 54
+   },
+   "#home-week-rings": {
+    "x": 20,
+    "y": 661,
+    "w": 48,
+    "h": 48
+   },
+   "#home-week-line": {
+    "x": 82,
+    "y": 677,
+    "w": 270,
+    "h": 22
+   },
+   "#home-week-segments": {
+    "x": 82,
+    "y": 707,
+    "w": 270,
+    "h": 5
+   },
+   "#home-week-segment-on": {
+    "x": 82,
+    "y": 707,
+    "w": 28.5,
+    "h": 5
+   },
+   "#home-level-row": {
+    "x": 20,
+    "y": 733,
+    "w": 362,
+    "h": 32
+   },
+   "Seu nível: Spinner · nível 4. Faltam 25 XP para Kicker": {
+    "x": 20,
+    "y": 734.5,
+    "w": 103,
+    "h": 29
+   },
+   "12 semanas seguidas. Semana garantida: esta semana já contou.": {
+    "x": 210.2,
+    "y": 733,
+    "w": 171.8,
+    "h": 32
+   },
+   "#streak-glyph-counted": {
+    "x": 223.2,
+    "y": 742.5,
+    "w": 13,
+    "h": 13
+   },
+   "Onde você mais joga: Arena Pé na Areia · Gonzaga": {
+    "x": 20,
+    "y": 779,
+    "w": 362,
+    "h": 56
+   },
+   "#home-day": {
+    "x": 16,
+    "y": 847,
+    "w": 370,
+    "h": 60
+   },
+   "Nada marcado por enquanto. Reserve uma quadra ou entre num torneio": {
+    "x": 16,
+    "y": 847,
+    "w": 370,
+    "h": 60
+   },
+   "#home-topbar": {
+    "x": 0,
+    "y": 66,
+    "w": 402,
+    "h": 44
+   },
+   "Seu perfil, nível 4": {
+    "x": 16,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "#home-everything-glass": {
+    "x": 66,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "Tudo: todas as funções do Velloo": {
+    "x": 66,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "#home-search-glass": {
+    "x": 292,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "Buscar": {
+    "x": 292,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "#home-bell-glass": {
+    "x": 342,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "Notificações": {
+    "x": 342,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "#home-page-social": {
+    "x": 402,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#social-pane": {
+    "x": 402,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#social-empty": {
+    "x": 402,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "Registrar um jogo": {
+    "x": 516.2,
+    "y": 373,
+    "w": 173.7,
+    "h": 44
+   },
+   "Encontrar jogadores": {
+    "x": 535.1,
+    "y": 437,
+    "w": 135.8,
+    "h": 20
+   },
+   "Seguindo": {
+    "x": 518.3,
+    "y": 71.5,
+    "w": 70.4,
+    "h": 29
+   },
+   "Descobrir": {
+    "x": 614.7,
+    "y": 71.5,
+    "w": 73,
+    "h": 29
+   },
+   "Voltar para o Início": {
+    "x": 408,
+    "y": 60.5,
+    "w": 44,
+    "h": 44
+   },
+   "#home-chat-slot": {
+    "x": 328,
+    "y": 563,
+    "w": 58,
+    "h": 58
+   },
+   "Conversas": {
+    "x": 328,
+    "y": 563,
+    "w": 58,
+    "h": 58
+   },
+   "#menu-bar": {
+    "x": 16,
+    "y": 784,
+    "w": 370,
+    "h": 68
+   },
+   "Início": {
+    "x": 23,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "Quadras": {
+    "x": 96,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "Explorar": {
+    "x": 175,
+    "y": 792,
+    "w": 52,
+    "h": 52
+   },
+   "Torneios": {
+    "x": 233,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "Perfil": {
+    "x": 306,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "#Modal": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#KeyboardAvoidingView": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "#TouchableOpacity": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 87.4
+   },
+   "#AnimatedView": {
+    "x": 0,
+    "y": 87.4,
+    "w": 402,
+    "h": 786.6
+   },
+   "#DraggableView": {
+    "x": 0,
+    "y": 87.4,
+    "w": 402,
+    "h": 23
+   },
+   "#DraggableIcon": {
+    "x": 179,
+    "y": 97.4,
+    "w": 44,
+    "h": 5
+   },
+   "Fechar e publicar": {
+    "x": 350,
+    "y": 112.4,
+    "w": 36,
+    "h": 36
+   },
+   "Título do post": {
+    "x": 29,
+    "y": 175.4,
+    "w": 320,
+    "h": 20
+   },
+   "Descrição": {
+    "x": 29,
+    "y": 233.4,
+    "w": 344,
+    "h": 20
+   },
+   "Card do jogo, 1h18, 512 kcal · 142 bpm": {
+    "x": 16,
+    "y": 316.4,
+    "w": 205.7,
+    "h": 112
+   },
+   "Adicionar foto": {
+    "x": 229.7,
+    "y": 316.4,
+    "w": 156.3,
+    "h": 112
+   },
+   "Sticker Clássico": {
+    "x": 16,
+    "y": 468.4,
+    "w": 92,
+    "h": 131
+   },
+   "Sticker Reset": {
+    "x": 116,
+    "y": 468.4,
+    "w": 92,
+    "h": 131
+   },
+   "#lines-barcode": {
+    "x": 122.4,
+    "y": 571.9,
+    "w": 58.5,
+    "h": 7.1
+   },
+   "#lines-strokes": {
+    "x": 122.4,
+    "y": 580,
+    "w": 58.5,
+    "h": 4.1
+   },
+   "Sticker Ofensividade": {
+    "x": 216,
+    "y": 468.4,
+    "w": 92,
+    "h": 131
+   },
+   "Ver os 12 stickers": {
+    "x": 316,
+    "y": 468.4,
+    "w": 70,
+    "h": 131
+   },
+   "Criar sticker pro story": {
+    "x": 16,
+    "y": 607.4,
+    "w": 370,
+    "h": 44
+   },
+   "Bia Ferreira": {
+    "x": 16,
+    "y": 763.4,
+    "w": 74.8,
+    "h": 36
+   },
+   "Bruno Lima": {
+    "x": 96.8,
+    "y": 763.4,
+    "w": 93.5,
+    "h": 36
+   },
+   "Camila Reis": {
+    "x": 196.4,
+    "y": 763.4,
+    "w": 100.1,
+    "h": 36
+   },
+   "Buscar jogador": {
+    "x": 16,
+    "y": 805.4,
+    "w": 98.4,
+    "h": 38
+   }
+  },
+  "criar": {
+   "x": 16,
+   "y": 607.4,
+   "w": 370,
+   "h": 44
+  }
+ },
+ "02-grade": {
+  "rota": "ShareGame",
+  "rotulos": {
+   "#share-game-screen": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "Voltar": {
+    "x": 20,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "Colocar foto de fundo": {
+    "x": 16,
+    "y": 136,
+    "w": 198,
+    "h": 38
+   },
+   "Sem fundo": {
+    "x": 222,
+    "y": 136,
+    "w": 126.2,
+    "h": 38
+   },
+   "Raquete nos stickers": {
+    "x": 356.1,
+    "y": 136,
+    "w": 135.3,
+    "h": 38
+   },
+   "Sticker Clássico": {
+    "x": 16,
+    "y": 184,
+    "w": 179,
+    "h": 310.2
+   },
+   "Ajustar o sticker": {
+    "x": 64.5,
+    "y": 452.2,
+    "w": 81.9,
+    "h": 28
+   },
+   "Sticker Reset": {
+    "x": 207,
+    "y": 184,
+    "w": 179,
+    "h": 310.2
+   },
+   "#lines-barcode": {
+    "x": 222.1,
+    "y": 433.6,
+    "w": 108,
+    "h": 13.1
+   },
+   "#lines-strokes": {
+    "x": 222.1,
+    "y": 448.6,
+    "w": 108,
+    "h": 7.5
+   },
+   "Sticker Ofensividade": {
+    "x": 16,
+    "y": 506.2,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Batimentos": {
+    "x": 207,
+    "y": 506.2,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Grade": {
+    "x": 16,
+    "y": 828.4,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Lista, assinatura": {
+    "x": 207,
+    "y": 828.4,
+    "w": 179,
+    "h": 310.2
+   },
+   "Story": {
+    "x": 16,
+    "y": 707,
+    "w": 370,
+    "h": 50
+   },
+   "WhatsApp": {
+    "x": 30.3,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Salvar": {
+    "x": 122.8,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Copiar link": {
+    "x": 215.3,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Mais opções": {
+    "x": 307.8,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   }
+  }
+ },
+ "03-escolhido": {
+  "rota": "ShareGame",
+  "rotulos": {
+   "#lines-barcode": {
+    "x": 24.8,
+    "y": 582.1,
+    "w": 255.5,
+    "h": 31.1
+   },
+   "#lines-strokes": {
+    "x": 24.8,
+    "y": 617.7,
+    "w": 255.5,
+    "h": 17.8
+   },
+   "#share-game-screen": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "Voltar": {
+    "x": 20,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "Colocar foto de fundo": {
+    "x": 16,
+    "y": 136,
+    "w": 198,
+    "h": 38
+   },
+   "Sem fundo": {
+    "x": 222,
+    "y": 136,
+    "w": 126.2,
+    "h": 38
+   },
+   "Raquete nos stickers": {
+    "x": 356.1,
+    "y": 136,
+    "w": 135.3,
+    "h": 38
+   },
+   "Sticker Clássico": {
+    "x": 16,
+    "y": 184,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Reset": {
+    "x": 207,
+    "y": 184,
+    "w": 179,
+    "h": 310.2
+   },
+   "Ajustar o sticker": {
+    "x": 255.5,
+    "y": 452.2,
+    "w": 81.9,
+    "h": 28
+   },
+   "Sticker Ofensividade": {
+    "x": 16,
+    "y": 506.2,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Batimentos": {
+    "x": 207,
+    "y": 506.2,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Grade": {
+    "x": 16,
+    "y": 828.4,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Lista, assinatura": {
+    "x": 207,
+    "y": 828.4,
+    "w": 179,
+    "h": 310.2
+   },
+   "Story": {
+    "x": 16,
+    "y": 707,
+    "w": 370,
+    "h": 50
+   },
+   "WhatsApp": {
+    "x": 30.3,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Salvar": {
+    "x": 122.8,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Copiar link": {
+    "x": 215.3,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Mais opções": {
+    "x": 307.8,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   }
+  }
+ },
+ "04-fundo": {
+  "rota": "ShareGame",
+  "rotulos": {
+   "#lines-barcode": {
+    "x": 24.8,
+    "y": 582.1,
+    "w": 255.5,
+    "h": 31.1
+   },
+   "#lines-strokes": {
+    "x": 24.8,
+    "y": 617.7,
+    "w": 255.5,
+    "h": 17.8
+   },
+   "#share-game-screen": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "Voltar": {
+    "x": 20,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "Colocar foto de fundo": {
+    "x": 16,
+    "y": 136,
+    "w": 198,
+    "h": 38
+   },
+   "Sem fundo": {
+    "x": 222,
+    "y": 136,
+    "w": 126.2,
+    "h": 38
+   },
+   "Raquete nos stickers": {
+    "x": 356.1,
+    "y": 136,
+    "w": 135.3,
+    "h": 38
+   },
+   "Sticker Clássico": {
+    "x": 16,
+    "y": 184,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Reset": {
+    "x": 207,
+    "y": 184,
+    "w": 179,
+    "h": 310.2
+   },
+   "Ajustar o sticker": {
+    "x": 255.5,
+    "y": 452.2,
+    "w": 81.9,
+    "h": 28
+   },
+   "Sticker Ofensividade": {
+    "x": 16,
+    "y": 506.2,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Batimentos": {
+    "x": 207,
+    "y": 506.2,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Grade": {
+    "x": 16,
+    "y": 828.4,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Lista, assinatura": {
+    "x": 207,
+    "y": 828.4,
+    "w": 179,
+    "h": 310.2
+   },
+   "Story": {
+    "x": 16,
+    "y": 707,
+    "w": 370,
+    "h": 50
+   },
+   "WhatsApp": {
+    "x": 30.3,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Salvar": {
+    "x": 122.8,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Copiar link": {
+    "x": 215.3,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Mais opções": {
+    "x": 307.8,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "#share-background-sheet": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "Fechar a escolha do fundo": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "Fechar": {
+    "x": 346,
+    "y": 544.5,
+    "w": 40,
+    "h": 40
+   },
+   "Tirar uma foto agora": {
+    "x": 16,
+    "y": 598,
+    "w": 370,
+    "h": 66
+   },
+   "Escolher da galeria": {
+    "x": 16,
+    "y": 672,
+    "w": 370,
+    "h": 66
+   },
+   "Fundo: Sem fundo": {
+    "x": 16,
+    "y": 750,
+    "w": 370,
+    "h": 82
+   }
+  },
+  "galeria": {
+   "x": 16,
+   "y": 672,
+   "w": 370,
+   "h": 66
+  }
+ },
+ "05-com-foto": {
+  "rota": "ShareGame",
+  "rotulos": {
+   "#lines-barcode": {
+    "x": 24.8,
+    "y": 582.1,
+    "w": 255.5,
+    "h": 31.1
+   },
+   "#lines-strokes": {
+    "x": 24.8,
+    "y": 617.7,
+    "w": 255.5,
+    "h": 17.8
+   },
+   "#share-game-screen": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "Voltar": {
+    "x": 20,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "Trocar foto de fundo": {
+    "x": 16,
+    "y": 136,
+    "w": 188.9,
+    "h": 38
+   },
+   "Sem fundo": {
+    "x": 212.9,
+    "y": 136,
+    "w": 126.2,
+    "h": 38
+   },
+   "Sua foto": {
+    "x": 347,
+    "y": 136,
+    "w": 110.9,
+    "h": 38
+   },
+   "Raquete nos stickers": {
+    "x": 466,
+    "y": 136,
+    "w": 135.3,
+    "h": 38
+   },
+   "Sticker Clássico": {
+    "x": 16,
+    "y": 184,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Reset": {
+    "x": 207,
+    "y": 184,
+    "w": 179,
+    "h": 310.2
+   },
+   "Ajustar o sticker": {
+    "x": 255.5,
+    "y": 452.2,
+    "w": 81.9,
+    "h": 28
+   },
+   "Sticker Ofensividade": {
+    "x": 16,
+    "y": 506.2,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Batimentos": {
+    "x": 207,
+    "y": 506.2,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Grade": {
+    "x": 16,
+    "y": 828.4,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Lista, assinatura": {
+    "x": 207,
+    "y": 828.4,
+    "w": 179,
+    "h": 310.2
+   },
+   "Story": {
+    "x": 16,
+    "y": 707,
+    "w": 370,
+    "h": 50
+   },
+   "WhatsApp": {
+    "x": 30.3,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Salvar": {
+    "x": 122.8,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Copiar link": {
+    "x": 215.3,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Mais opções": {
+    "x": 307.8,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   }
+  }
+ },
+ "06-seu-story": {
+  "rota": "ShareGame",
+  "rotulos": {
+   "#lines-barcode": {
+    "x": 24.8,
+    "y": 582.1,
+    "w": 255.5,
+    "h": 31.1
+   },
+   "#lines-strokes": {
+    "x": 24.8,
+    "y": 617.7,
+    "w": 255.5,
+    "h": 17.8
+   },
+   "#share-game-screen": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "Voltar": {
+    "x": 20,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "Trocar foto de fundo": {
+    "x": 16,
+    "y": 136,
+    "w": 188.9,
+    "h": 38
+   },
+   "Sem fundo": {
+    "x": 212.9,
+    "y": 136,
+    "w": 126.2,
+    "h": 38
+   },
+   "Sua foto": {
+    "x": 347,
+    "y": 136,
+    "w": 110.9,
+    "h": 38
+   },
+   "Raquete nos stickers": {
+    "x": 466,
+    "y": 136,
+    "w": 135.3,
+    "h": 38
+   },
+   "Sticker Clássico": {
+    "x": 16,
+    "y": 184,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Reset": {
+    "x": 207,
+    "y": 184,
+    "w": 179,
+    "h": 310.2
+   },
+   "Ajustar o sticker": {
+    "x": 255.5,
+    "y": 452.2,
+    "w": 81.9,
+    "h": 28
+   },
+   "Sticker Ofensividade": {
+    "x": 16,
+    "y": 506.2,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Batimentos": {
+    "x": 207,
+    "y": 506.2,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Grade": {
+    "x": 16,
+    "y": 828.4,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Lista, assinatura": {
+    "x": 207,
+    "y": 828.4,
+    "w": 179,
+    "h": 310.2
+   },
+   "Story": {
+    "x": 16,
+    "y": 707,
+    "w": 370,
+    "h": 50
+   },
+   "WhatsApp": {
+    "x": 30.3,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Salvar": {
+    "x": 122.8,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Copiar link": {
+    "x": 215.3,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Mais opções": {
+    "x": 307.8,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Fundo do story": {
+    "x": 0,
+    "y": 62,
+    "w": 402,
+    "h": 714.7
+   },
+   "Fechar": {
+    "x": 348,
+    "y": 89,
+    "w": 40,
+    "h": 40
+   },
+   "Trocar fundo": {
+    "x": 16,
+    "y": 714,
+    "w": 181,
+    "h": 48
+   },
+   "Trocar sticker": {
+    "x": 205,
+    "y": 714,
+    "w": 181,
+    "h": 48
+   },
+   "Abrir no Instagram": {
+    "x": 16,
+    "y": 774,
+    "w": 302,
+    "h": 52
+   },
+   "Salvar na galeria": {
+    "x": 326,
+    "y": 774,
+    "w": 60,
+    "h": 52
+   }
+  }
+ },
+ "story": {
+  "canvas": {
+   "x": 0,
+   "y": 62,
+   "w": 402,
+   "h": 714.66
+  },
+  "moldura": {
+   "x": 8.52,
+   "y": 461.23,
+   "w": 288.16,
+   "h": 252.53
+  },
+  "raio": "14px",
+  "borda": "1px",
+  "pad": "15.3305px",
+  "sticker": {
+   "x": 24.84,
+   "y": 477.56,
+   "w": 255.5,
+   "h": 219.88
+  }
+ },
+ "storyDepois": {
+  "x": 8.515625,
+  "y": 138.387451171875,
+  "w": 288.15625,
+  "h": 252.53125
+ },
+ "07-arrastado": {
+  "rota": "ShareGame",
+  "rotulos": {
+   "#lines-barcode": {
+    "x": 24.8,
+    "y": 259.3,
+    "w": 255.5,
+    "h": 31.1
+   },
+   "#lines-strokes": {
+    "x": 24.8,
+    "y": 294.8,
+    "w": 255.5,
+    "h": 17.8
+   },
+   "#share-game-screen": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "Voltar": {
+    "x": 20,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "Trocar foto de fundo": {
+    "x": 16,
+    "y": 136,
+    "w": 188.9,
+    "h": 38
+   },
+   "Sem fundo": {
+    "x": 212.9,
+    "y": 136,
+    "w": 126.2,
+    "h": 38
+   },
+   "Sua foto": {
+    "x": 347,
+    "y": 136,
+    "w": 110.9,
+    "h": 38
+   },
+   "Raquete nos stickers": {
+    "x": 466,
+    "y": 136,
+    "w": 135.3,
+    "h": 38
+   },
+   "Sticker Clássico": {
+    "x": 16,
+    "y": 184,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Reset": {
+    "x": 207,
+    "y": 184,
+    "w": 179,
+    "h": 310.2
+   },
+   "Ajustar o sticker": {
+    "x": 255.5,
+    "y": 452.2,
+    "w": 81.9,
+    "h": 28
+   },
+   "Sticker Ofensividade": {
+    "x": 16,
+    "y": 506.2,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Batimentos": {
+    "x": 207,
+    "y": 506.2,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Grade": {
+    "x": 16,
+    "y": 828.4,
+    "w": 179,
+    "h": 310.2
+   },
+   "Sticker Lista, assinatura": {
+    "x": 207,
+    "y": 828.4,
+    "w": 179,
+    "h": 310.2
+   },
+   "Story": {
+    "x": 16,
+    "y": 707,
+    "w": 370,
+    "h": 50
+   },
+   "WhatsApp": {
+    "x": 30.3,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Salvar": {
+    "x": 122.8,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Copiar link": {
+    "x": 215.3,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Mais opções": {
+    "x": 307.8,
+    "y": 769,
+    "w": 64,
+    "h": 65
+   },
+   "Fundo do story": {
+    "x": 0,
+    "y": 62,
+    "w": 402,
+    "h": 714.7
+   },
+   "Fechar": {
+    "x": 348,
+    "y": 89,
+    "w": 40,
+    "h": 40
+   },
+   "Trocar fundo": {
+    "x": 16,
+    "y": 714,
+    "w": 181,
+    "h": 48
+   },
+   "Trocar sticker": {
+    "x": 205,
+    "y": 714,
+    "w": 181,
+    "h": 48
+   },
+   "Abrir no Instagram": {
+    "x": 16,
+    "y": 774,
+    "w": 302,
+    "h": 52
+   },
+   "Salvar na galeria": {
+    "x": 326,
+    "y": 774,
+    "w": 60,
+    "h": 52
+   }
+  }
+ }
+}

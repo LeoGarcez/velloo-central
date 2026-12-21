@@ -1,0 +1,20 @@
+{
+ "content": "",
+ "title": "Jogo de fim de tarde",
+ "activity": {
+  "cards": [
+   "C1"
+  ],
+  "showRacket": true
+ },
+ "cardLayout": "overPhoto",
+ "visibility": "everyone",
+ "sharedToFeed": true,
+ "activityHealth": false,
+ "gameLogId": "665000000000000000000040",
+ "activityMotion": true,
+ "arenaId": "665000000000000000000020",
+ "images": [
+  null
+ ]
+}

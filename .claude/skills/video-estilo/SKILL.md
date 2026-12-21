@@ -1,0 +1,108 @@
+---
+name: video-estilo
+description: Decupa uma referência (Reels, TikTok, YouTube, anúncio, vídeo que o José ou o Leo mandaram, "quero igual a este", "nesse estilo", decupagem de motion escrita pelo José) e faz o vídeo do Velloo sair o mais fiel possível a ela, medindo. Mede planos, tempos, câmera, curvas, tipo de cada transição, texto na tela (OCR), batida da trilha e cor; preenche a ficha REF.md; monta no mesmo tempo; e no fim compara o nosso vídeo com a referência plano a plano. Use SEMPRE que um pedido de vídeo vier com referência, antes de montar.
+---
+
+# Referência → vídeo fiel (decupar, montar no tempo, medir)
+
+> **Neste PC (repositório velloo-central).** Esta skill veio do Mac do Leo e foi adaptada: os caminhos abaixo já
+> apontam para este repositório. Ferramentas em `video/ferramentas/`, kit de motion em `video/kit/`, regras em
+> `video/REGRAS.md` (resumo das memórias), GUIA de peças em `video/GUIA.md` (as seções "GUIA §" citadas), linguagem da rodada 6 em `video/LINGUAGEM.md` (no lugar do
+> BRIEF), instalação no Windows em `video/COMO-FAZER.md`, telas reais em `telas/` e `componentes/`, marca em `marca/`.
+> O que só existe no Mac (código dos apps, captura de tela nova, fotos autorizadas, o quadro ao vivo, a voz paga):
+> diga ao Leo o que falta e peça ao Claude do Mac. Peças ficam em `pecas/<data>-<assunto>/` (fora do git).
+
+Fiel quer dizer: **o mesmo ritmo, a mesma estrutura e o mesmo mecanismo**, plano a plano, com as telas e a
+identidade do Velloo. Os tempos, a ordem, a curva dos movimentos, o tipo de passagem, a direção da câmera, onde e como
+o texto entra e onde caem os cortes na batida vêm da referência. A marca, o logo, a fonte própria, as imagens, a
+música, o texto e os rostos dela não entram nunca (GUIA §3 e §11).
+
+Ferramentas: `S=video/ferramentas`, `PY=voz-venv/Scripts/python`.
+
+## 1. Baixar
+
+- Link aberto (Instagram, TikTok, YouTube/Shorts, X, Vimeo): o `decupar.py` baixa sozinho com `yt-dlp`.
+- Privado, pede login ou o yt-dlp falhou: peça o arquivo ao José pelo Telegram ("enviar como arquivo") ou um link do
+  Drive aberto. **Nunca** entre em conta nem aceite login para baixar.
+- Carrossel/imagem/site: GUIA §3.1 (Chrome só leitura, print).
+
+## 2. Decupar medindo
+
+```bash
+$PY $S/decupar.py "<link ou arquivo>" -o refs/<nome>
+$PY $S/decupar.py ref.mp4 -o refs/<nome> --de 3 --ate 21              # só o trecho que o José apontou
+$PY $S/decupar.py ref.mp4 -o refs/<nome> --recorte 0.06,0.40,0.90,0.24  # vídeo filmado de uma tela: mede só a tela
+```
+
+Sai em `refs/<nome>/`: `REF.md` (números + o que preencher), `info.json`, `molde-tempos.json` (planos, textos, batidas
+e pancadas em segundos), `folha-NN.jpg` (2 quadros/s), `quadros/` (meio de cada plano), `transicoes/` (cada passagem
+em 7 quadros). Leva ~1 a 2 min por 20 s de vídeo, quase tudo no OCR (no Windows o OCR do Mac não existe: use `--sem-ocr` e leia os textos nos quadros).
+
+O que cada número quer dizer:
+- **Planos e trocas.** Corte seco, chicote (borrão + movimento), flash, pelo preto, e passagem contínua (morph,
+  fusão, zoom que atravessa, desliza). Peça de motion sem corte nenhum (estilo Shopify) vira "momentos" separados
+  pelas passagens contínuas: é assim que se lê.
+- **Câmera:** em % do quadro por segundo: "aproxima 2,4%/s", "anda p/ direita 50%/s" (50%/s é rápido; 2–5%/s é a
+  deriva lenta do kit). Câmera na mão tremendo aparece como deriva.
+- **Curva:** "entra rápido e assenta" = `expo.out`/`power3.out`; "acelera para sair" = `power2.in`; "pico no meio" = `power3.inOut`.
+- **Texto:** só letra de vídeo (≥ 28 px de altura no quadro de 1080). Altura, y, tempo na tela e "cresce" (palavra a
+  palavra ou digitado). Texto cinético que troca muito vira muitos blocos curtos: é real.
+- **Trilha:** BPM e regularidade (≥ 0,01 tem pulso, ≥ 0,1 é batida marcada; fala dá ~0,004). "% dos cortes na batida"
+  diz se a montagem segue a música. Pancadas = onde a trilha bate (efeitos).
+
+**Os rótulos de transição são palpite; a tira de 7 quadros é a verdade.** Número não substitui olho.
+
+## 3. Olhar tudo e escrever a ficha
+
+1. Abra (Read) TODAS as folhas, todos os `quadros/` e todas as `transicoes/`. Vídeo rápido: tire uma folha a 10 qps
+   do trecho (`ffmpeg -ss A -to B -i ref.mp4 -vf "fps=10,scale=216:-2,tile=10x4" -frames:v 1 x.jpg`).
+2. Corrija no `REF.md` o que a imagem desmente (tipo de passagem, câmera).
+3. Preencha **Leitura**: estrutura (o que acontece nos 2 primeiros segundos, meio, fecho), tipografia (a fonte do kit
+   mais parecida: Archivo, Creato, DM Sans, Clash; nunca a deles), camadas e profundidade, acabamento (grão, brilho,
+   borrão de movimento), e o que o José/Leo disse que gostou.
+4. Preencha **Receita Velloo**: uma linha por plano da referência, no MESMO tempo: o que acontece lá → que tela real
+   ou objeto do Velloo faz o mesmo papel → como (helper do kit: `R.cam`, `K.morph`, `K.empurra`, `R.titulo`…, curva, som).
+5. Mande ao José/Leo, junto com o entendimento do pedido, uma linha com o mecanismo que vai ser copiado e os conflitos (abaixo).
+
+## 4. Quando a referência e uma regra do Velloo brigam
+
+A regra vence, mas **no mesmo tempo** da referência, e o conflito é dito antes de montar:
+
+| A referência faz | O Velloo faz no lugar (mantendo o tempo do plano) |
+|---|---|
+| chicote seguido, glitch, giro 3D (Sr. Velloo, 08/12) | um chicote só na passagem mais forte; os outros viram zoom ease-in-out, morph ou blur leve, na mesma duração |
+| texto que fica < 1,2 s / abaixo do tempo de leitura | mesmo jeito de entrar (palavra a palavra, máscara), tempo mínimo de leitura; encurte o texto em vez de apressar |
+| pílula, cápsula, selo | destaque por cor (`#4FD4E3`) ou peso, sem pílula |
+| texto fora de y 230–1520 | mesma composição puxada para dentro da zona segura |
+| fundo/cor da marca deles | paleta da conta (App P&B + ciano; Club escuro) com a mesma luz (claro/escuro, um brilho) |
+| tela ou produto genérico | captura do app real, recortada ou aproximada para fazer o mesmo papel |
+| logo no começo | app em ação no quadro 0; logo só no fim (regra do Sr. Velloo), salvo o José pedir |
+| música da referência | só efeitos no ritmo dela; o José põe a faixa licenciada no Instagram |
+
+Se o Leo ou o José disserem "fiel mesmo, ignora a regra X" para aquela peça, vale o que disseram.
+**Decupagem de motion escrita pelo José** (tabela de tempos/curvas) é o próprio brief: siga os tempos, as curvas e a
+ordem à risca; onde ela se contradiz, entregue as duas versões (GUIA §15).
+
+## 5. Montar no tempo da referência
+
+- Use o `molde-tempos.json`: cortes nos mesmos segundos. Se a duração muda (ex.: 24 s → 40 s), escale os tempos
+  igualmente e diga o fator; não estique um plano só.
+- Referência com pulso: `bpm: <BPM da referência>` no `cenas.js` do kit (o kit aceita) e as trocas nas batidas que a
+  referência usa (`molde-tempos.json` → `batidas`). Sem pulso: corte nos tempos medidos.
+- Curva e direção de cada passagem iguais às medidas. Texto na mesma altura relativa e com o mesmo jeito de entrar.
+- Efeitos nas mesmas pancadas da referência, só onde algo acontece na tela (`/video-som`, `sfx.mjs`).
+- Linguagem nova: monte os primeiros ~8 s, compare (passo 6) e só depois o resto.
+
+## 6. Medir a fidelidade (obrigatório antes de entregar)
+
+```bash
+$PY $S/decupar.py export/<slug>-previa.mp4 -o _revisao/<slug>-medida
+$PY $S/compara.py refs/<nome> _revisao/<slug>-medida -o _revisao/<slug>-compara
+```
+
+Leia `COMPARA.md` ("O que ajustar") e olhe `pares.jpg` (meio de cada plano: referência à esquerda, nosso à direita).
+Ajuste e meça de novo. Alvo, com a mesma duração: plano médio a ±20% do da referência, mesmas famílias de passagem
+(fora as trocadas pela seção 4), ≥ 70% dos cortes casados a ±0,15 s, texto na mesma faixa de altura.
+
+Na entrega, uma linha: qual mecanismo da referência foi usado e onde, o que foi trocado por regra do Velloo, e o
+resumo da medição ("12 de 14 cortes no tempo da referência; plano médio 1,7 × 1,65 s").

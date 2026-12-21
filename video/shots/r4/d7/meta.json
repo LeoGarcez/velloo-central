@@ -1,0 +1,437 @@
+{
+ "c1-criar": {
+  "rects": {
+   "titulo": {
+    "x": 72,
+    "y": 77.5,
+    "w": 310,
+    "h": 25
+   },
+   "nome": {
+    "x": 16,
+    "y": 288,
+    "w": 101,
+    "h": 18
+   },
+   "esporte": {
+    "x": 16,
+    "y": 402,
+    "w": 370,
+    "h": 48
+   },
+   "formato": {
+    "x": 16,
+    "y": 705,
+    "w": 370,
+    "h": 48
+   },
+   "tipo": {
+    "x": 16,
+    "y": 580,
+    "w": 25.9,
+    "h": 18
+   },
+   "individual": {
+    "x": 16,
+    "y": 604,
+    "w": 181,
+    "h": 59
+   },
+   "duplas": {
+    "x": 205,
+    "y": 604,
+    "w": 181,
+    "h": 59
+   },
+   "como": {
+    "x": 16,
+    "y": 759,
+    "w": 370,
+    "h": 82
+   },
+   "criar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   }
+  },
+  "rola": {
+   "top": 0,
+   "sh": 2270,
+   "ch": 641,
+   "y": 134
+  }
+ },
+ "c1b-esportes": {
+  "rects": {}
+ },
+ "c2-criar-rolado": {
+  "rects": {
+   "titulo": {
+    "x": 72,
+    "y": 77.5,
+    "w": 310,
+    "h": 25
+   },
+   "nome": {
+    "x": 16,
+    "y": 13,
+    "w": 101,
+    "h": 18
+   },
+   "esporte": {
+    "x": 16,
+    "y": 127,
+    "w": 370,
+    "h": 48
+   },
+   "formato": {
+    "x": 16,
+    "y": 430,
+    "w": 370,
+    "h": 48
+   },
+   "tipo": {
+    "x": 16,
+    "y": 305,
+    "w": 25.9,
+    "h": 18
+   },
+   "individual": {
+    "x": 16,
+    "y": 329,
+    "w": 181,
+    "h": 59
+   },
+   "duplas": {
+    "x": 205,
+    "y": 329,
+    "w": 181,
+    "h": 59
+   },
+   "como": {
+    "x": 16,
+    "y": 484,
+    "w": 370,
+    "h": 82
+   },
+   "criar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   }
+  },
+  "rola": {
+   "top": 275,
+   "sh": 2270,
+   "ch": 641,
+   "y": 134
+  }
+ },
+ "c3-formatos": {
+  "rects": {
+   "menu": {
+    "x": 16,
+    "y": 70,
+    "w": 370,
+    "h": 354
+   },
+   "linhas": [
+    {
+     "t": "Super 8 | 8 jogadores · 7 jogos cada",
+     "x": 23,
+     "y": 77,
+     "w": 356,
+     "h": 52
+    },
+    {
+     "t": "Super 10 | 10 jogadores · 8 jogos cada",
+     "x": 23,
+     "y": 131,
+     "w": 356,
+     "h": 52
+    },
+    {
+     "t": "Super 12 | 12 jogadores · 11 jogos cada",
+     "x": 23,
+     "y": 185,
+     "w": 356,
+     "h": 52
+    },
+    {
+     "t": "Super 16 | 16 jogadores · 15 jogos cada",
+     "x": 23,
+     "y": 239,
+     "w": 356,
+     "h": 52
+    },
+    {
+     "t": "Super X | Quantos jogadores quiser (par, 4 ou mais)",
+     "x": 23,
+     "y": 293,
+     "w": 356,
+     "h": 52
+    },
+    {
+     "t": "Pontos corridos | Todos contra todos, uma vez",
+     "x": 23,
+     "y": 347,
+     "w": 356,
+     "h": 52
+    },
+    {
+     "t": "Fase de grupos | Grupos e depois mata-mata",
+     "x": 23,
+     "y": 401,
+     "w": 356,
+     "h": 52
+    },
+    {
+     "t": "Rei da quadra / King of the Court | A dupla muda a cada quadra · quem vence sobe",
+     "x": 23,
+     "y": 455,
+     "w": 356,
+     "h": 52
+    },
+    {
+     "t": "Mexicano | 4 a 32 jogadores · a rodada sai pela pontuação",
+     "x": 23,
+     "y": 509,
+     "w": 356,
+     "h": 52
+    }
+   ]
+  }
+ },
+ "nomes": {
+  "Beach Tennis": [
+   "Super 8 | 8 jogadores · 7 jogos cada",
+   "Super 10 | 10 jogadores · 8 jogos cada",
+   "Super 12 | 12 jogadores · 11 jogos cada",
+   "Super 16 | 16 jogadores · 15 jogos cada",
+   "Super X | Quantos jogadores quiser (par, 4 ou mais)",
+   "Pontos corridos | Todos contra todos, uma vez",
+   "Fase de grupos | Grupos e depois mata-mata",
+   "Rei da quadra / King of the Court | A dupla muda a cada quadra · quem vence sobe",
+   "Mexicano | 4 a 32 jogadores · a rodada sai pela pontuação"
+  ],
+  "Padel": [
+   "Americano 8 | 8 jogadores · 7 jogos cada",
+   "Americano 10 | 10 jogadores · 8 jogos cada",
+   "Americano 12 | 12 jogadores · 11 jogos cada",
+   "Americano 16 | 16 jogadores · 15 jogos cada",
+   "Americano | Quantos jogadores quiser (par, 4 ou mais)",
+   "Round Robin | Todos contra todos, uma vez",
+   "Fase de grupos | Grupos e depois mata-mata",
+   "Rei da quadra / King of the Court | A dupla muda a cada quadra · quem vence sobe",
+   "Mexicano | 4 a 32 jogadores · a rodada sai pela pontuação"
+  ],
+  "Tênis": [
+   "Duplas rotativas 8 | 8 jogadores · 7 jogos cada",
+   "Duplas rotativas 10 | 10 jogadores · 8 jogos cada",
+   "Duplas rotativas 12 | 12 jogadores · 11 jogos cada",
+   "Duplas rotativas 16 | 16 jogadores · 15 jogos cada",
+   "Duplas rotativas | Quantos jogadores quiser (par, 4 ou mais)",
+   "Round Robin | Todos contra todos, uma vez",
+   "Fase de grupos | Grupos e depois mata-mata",
+   "Rei da quadra / King of the Court | A dupla muda a cada quadra · quem vence sobe",
+   "Mexicano | 4 a 32 jogadores · a rodada sai pela pontuação"
+  ],
+  "Pickleball": [
+   "Duplas rotativas 8 | 8 jogadores · 7 jogos cada",
+   "Duplas rotativas 10 | 10 jogadores · 8 jogos cada",
+   "Duplas rotativas 12 | 12 jogadores · 11 jogos cada",
+   "Duplas rotativas 16 | 16 jogadores · 15 jogos cada",
+   "Duplas rotativas | Quantos jogadores quiser (par, 4 ou mais)",
+   "Round Robin | Todos contra todos, uma vez",
+   "Fase de grupos | Grupos e depois mata-mata",
+   "Rei da quadra / King of the Court | A dupla muda a cada quadra · quem vence sobe",
+   "Mexicano | 4 a 32 jogadores · a rodada sai pela pontuação"
+  ]
+ },
+ "p1-torneio": {
+  "rects": {
+   "podio": {
+    "x": 226.8,
+    "y": 200,
+    "w": 37,
+    "h": 20
+   }
+  },
+  "rola": {
+   "top": 0,
+   "sh": 972,
+   "ch": 740,
+   "y": 134
+  }
+ },
+ "p2-podio": {
+  "rects": {
+   "fotos": [
+    {
+     "src": "r4-nay.jpg",
+     "x": 71.7,
+     "y": 393,
+     "w": 40,
+     "h": 40
+    },
+    {
+     "src": "r4-homem.jpg",
+     "x": 173,
+     "y": 349,
+     "w": 56,
+     "h": 56
+    },
+    {
+     "src": "av-bl",
+     "x": 290.3,
+     "y": 413,
+     "w": 40,
+     "h": 40
+    },
+    {
+     "src": "av-ma",
+     "x": 75,
+     "y": 637,
+     "w": 34,
+     "h": 34
+    },
+    {
+     "src": "av-dr",
+     "x": 75,
+     "y": 701,
+     "w": 34,
+     "h": 34
+    },
+    {
+     "src": "av-cr",
+     "x": 75,
+     "y": 765,
+     "w": 34,
+     "h": 34
+    },
+    {
+     "src": "av-tc",
+     "x": 75,
+     "y": 829,
+     "w": 34,
+     "h": 34
+    },
+    {
+     "src": "av-jc",
+     "x": 75,
+     "y": 893,
+     "w": 34,
+     "h": 34
+    }
+   ],
+   "final": {
+    "x": 37,
+    "y": 283.5,
+    "w": 45.2,
+    "h": 19
+   },
+   "cartao": {
+    "x": 20,
+    "y": 264,
+    "w": 362,
+    "h": 302
+   },
+   "primeiro": {
+    "x": 161.5,
+    "y": 411,
+    "w": 79,
+    "h": 16
+   },
+   "aba": {
+    "x": 226.8,
+    "y": 158,
+    "w": 37,
+    "h": 20
+   }
+  },
+  "rola": {
+   "top": 0,
+   "sh": 860,
+   "ch": 740,
+   "y": 134
+  }
+ },
+ "c1c-formatos": {
+  "rects": {
+   "menu": {
+    "x": 16,
+    "y": 201,
+    "w": 370,
+    "h": 498
+   },
+   "linhas": [
+    {
+     "t": "Super 8 | 8 jogadores · 7 jogos cada",
+     "x": 23,
+     "y": 208,
+     "w": 356,
+     "h": 52
+    },
+    {
+     "t": "Super 10 | 10 jogadores · 8 jogos cada",
+     "x": 23,
+     "y": 262,
+     "w": 356,
+     "h": 52
+    },
+    {
+     "t": "Super 12 | 12 jogadores · 11 jogos cada",
+     "x": 23,
+     "y": 316,
+     "w": 356,
+     "h": 52
+    },
+    {
+     "t": "Super 16 | 16 jogadores · 15 jogos cada",
+     "x": 23,
+     "y": 370,
+     "w": 356,
+     "h": 52
+    },
+    {
+     "t": "Super X | Quantos jogadores quiser (par, 4 ou mais)",
+     "x": 23,
+     "y": 424,
+     "w": 356,
+     "h": 52
+    },
+    {
+     "t": "Pontos corridos | Todos contra todos, uma vez",
+     "x": 23,
+     "y": 478,
+     "w": 356,
+     "h": 52
+    },
+    {
+     "t": "Fase de grupos | Grupos e depois mata-mata",
+     "x": 23,
+     "y": 532,
+     "w": 356,
+     "h": 52
+    },
+    {
+     "t": "Rei da quadra / King of the Court | A dupla muda a cada quadra · quem vence sobe",
+     "x": 23,
+     "y": 586,
+     "w": 356,
+     "h": 52
+    },
+    {
+     "t": "Mexicano | 4 a 32 jogadores · a rodada sai pela pontuação",
+     "x": 23,
+     "y": 640,
+     "w": 356,
+     "h": 52
+    }
+   ]
+  }
+ }
+}

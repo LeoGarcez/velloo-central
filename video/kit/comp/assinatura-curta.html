@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head><meta charset="UTF-8" /></head>
+  <body>
+    <template>
+      <!-- ASSINATURA CURTA dos shorts (5 batidas) · logo no centro do quadro + "@vellooapp".
+           Uso (cenas.js da peça):  { id: 'assinatura-curta', batidas: 5, arquivo: 'kit/comp/assinatura-curta.html' } -->
+      <style>
+        #assinatura-curta { position: absolute; inset: 0; }
+        #asc-grupo { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+        #asc-linha { position: absolute; left: 0; top: 1166px; width: 1080px; --wght: 600; font-size: 50px; }
+      </style>
+      <div id="assinatura-curta" data-composition-id="assinatura-curta" data-width="1080" data-height="1920">
+        <div class="palco theme-app">
+          <div id="asc-grupo">
+            <div class="logo" id="asc-logo"></div>
+            <div class="apoio" id="asc-linha">@vellooapp</div>
+          </div>
+        </div>
+      </div>
+      <script>
+        (function () {
+          var C = K.cena('assinatura-curta'), tl = gsap.timeline({ paused: true });
+          var W = 640, pos = K.logoCentro(W), host = document.getElementById('asc-logo');
+          host.style.left = pos.left + 'px';
+          host.style.top = pos.top + 'px';
+          var L = K.logo(host, { w: W });
+          K.assinatura(tl, L, C.b(0), { tArco: C.b(0.5), tChega: C.b(1.5), linha: '#asc-linha', tLinha: C.b(2) });
+          K.drift(tl, '#asc-grupo', C.b(0), C.dur, { scale: 1.03 });
+          window.__timelines['assinatura-curta'] = tl;
+        })();
+      </script>
+    </template>
+  </body>
+</html>

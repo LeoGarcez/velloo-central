@@ -1,0 +1,106 @@
+{
+ "scr": {
+  "y": 184,
+  "h": 508,
+  "sh": 1937,
+  "inner": 1937.3125
+ },
+ "barra": {
+  "y": 692,
+  "h": 182,
+  "r": "28px"
+ },
+ "alta": {
+  "y": 184,
+  "h": 2175,
+  "sh": 2175,
+  "inner": 1937.3125
+ },
+ "ladrilhos": [
+  {
+   "rotulo": "Sticker Clássico",
+   "x": 16,
+   "y": 0,
+   "w": 179,
+   "h": 310.2
+  },
+  {
+   "rotulo": "Sticker Reset",
+   "x": 207,
+   "y": 0,
+   "w": 179,
+   "h": 310.2
+  },
+  {
+   "rotulo": "Sticker Ofensividade",
+   "x": 16,
+   "y": 322.2,
+   "w": 179,
+   "h": 310.2
+  },
+  {
+   "rotulo": "Sticker Batimentos",
+   "x": 207,
+   "y": 322.2,
+   "w": 179,
+   "h": 310.2
+  },
+  {
+   "rotulo": "Sticker Grade",
+   "x": 16,
+   "y": 644.4,
+   "w": 179,
+   "h": 310.2
+  },
+  {
+   "rotulo": "Sticker Lista, assinatura",
+   "x": 207,
+   "y": 644.4,
+   "w": 179,
+   "h": 310.2
+  },
+  {
+   "rotulo": "Sticker Selo, assinatura",
+   "x": 16,
+   "y": 966.7,
+   "w": 179,
+   "h": 310.2
+  },
+  {
+   "rotulo": "Sticker Reset no centro, assinatura",
+   "x": 207,
+   "y": 966.7,
+   "w": 179,
+   "h": 310.2
+  },
+  {
+   "rotulo": "Sticker Reset a cada 10 min",
+   "x": 16,
+   "y": 1288.9,
+   "w": 179,
+   "h": 310.2
+  },
+  {
+   "rotulo": "Sticker Resumo, vertical",
+   "x": 207,
+   "y": 1288.9,
+   "w": 179,
+   "h": 310.2
+  },
+  {
+   "rotulo": "Sticker Reset médio, vertical",
+   "x": 16,
+   "y": 1611.1,
+   "w": 179,
+   "h": 310.2
+  },
+  {
+   "rotulo": "Sticker Coluna, vertical",
+   "x": 207,
+   "y": 1611.1,
+   "w": 179,
+   "h": 310.2
+  }
+ ],
+ "conteudoH": 1948
+}

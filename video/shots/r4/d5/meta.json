@@ -1,0 +1,3301 @@
+{
+ "inicio": {
+  "rota": "Main",
+  "texto": "Boa tarde, Lucas | Social | 3 novos | Registrar | Seu dia | sábado, 5 dez | SUA SEMANA · ATÉ DOMINGO | 3h15 de 4h em quadra | Spinner · nível 4 | 12 semanas seguidas | ONDE VOCÊ MAIS JOGA | Arena Pé na Areia · Gonzaga | Nada marcado por enquanto | Reserve uma quadra ou entre num torneio | Reservar | Marina Alves | hoje, 10:20 · Arena Pé na Areia | JOGO | BEACH TENNIS | Sábado de areia | Último set foi no detalhe. | Vitória em dupla | Relógio | 1º | 2º | 3º | Marina e Ana | 6 | 5 | 6 | Pedro e Gabriel | 3 | 7 | 4 | Em quadra | 1h34 | Calorias | 604 kcal | FC média | 143 bpm | ver jogo completo | Ana no jogo · Pedro e Gabriel marcados | 20 | 3 | Diego Rocha | hoje, 08:10 · Clube Beira-Mar | JOGO | PADEL | Revanche no vidro | Fechamos no tie-break do terceiro. | Vitória em dupla | PADEL · Relógio | ponto de ouro · tie-break no 3º | 1º | 2º | 3º | Diego e Thiago | 6 | 4 | 7 | Rafael e Gabrie",
+  "rects": {
+   "home-page-inicio": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "home-inicio": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "home-palco": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "home-palco-luz": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "home-palco-vivo": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "palco-nuvem": {
+    "x": -309.2,
+    "y": 108.1,
+    "w": 338.4,
+    "h": 257.9
+   },
+   "palco-meta": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "palco-pontas": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "palco-bola": {
+    "x": 255.6,
+    "y": 404.3,
+    "w": 40,
+    "h": 40
+   },
+   "home-palco-blur": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "home-top-shade": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 134
+   },
+   "home-top": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 234
+   },
+   "home-greeting": {
+    "x": 88.3,
+    "y": 136,
+    "w": 225.4,
+    "h": 38
+   },
+   "home-social-glass": {
+    "x": 106.4,
+    "y": 192,
+    "w": 189.1,
+    "h": 42
+   },
+   "home-social": {
+    "x": 106.4,
+    "y": 192,
+    "w": 189.1,
+    "h": 42
+   },
+   "home-social-count": {
+    "x": 240.6,
+    "y": 205,
+    "w": 41,
+    "h": 16
+   },
+   "home-register-slot": {
+    "x": 0,
+    "y": 492,
+    "w": 402,
+    "h": 80
+   },
+   "home-register-halo": {
+    "x": 91,
+    "y": 492,
+    "w": 220,
+    "h": 80
+   },
+   "home-register": {
+    "x": 101,
+    "y": 502,
+    "w": 200,
+    "h": 60
+   },
+   "home-register-glass": {
+    "x": 101,
+    "y": 502,
+    "w": 200,
+    "h": 60
+   },
+   "home-register-content": {
+    "x": 101,
+    "y": 502,
+    "w": 200,
+    "h": 60
+   },
+   "home-register-icon": {
+    "x": 144.6,
+    "y": 519,
+    "w": 26,
+    "h": 26
+   },
+   "home-register-label": {
+    "x": 180.6,
+    "y": 521,
+    "w": 76.8,
+    "h": 22
+   },
+   "home-drawer": {
+    "x": 0,
+    "y": 629,
+    "w": 402,
+    "h": 874
+   },
+   "home-sheet": {
+    "x": 0,
+    "y": 629,
+    "w": 402,
+    "h": 874
+   },
+   "home-drawer-grab": {
+    "x": 0,
+    "y": 630,
+    "w": 402,
+    "h": 28
+   },
+   "home-peek": {
+    "x": 16,
+    "y": 658,
+    "w": 370,
+    "h": 107
+   },
+   "home-peek-week-box": {
+    "x": 20,
+    "y": 658,
+    "w": 362,
+    "h": 54
+   },
+   "home-peek-week": {
+    "x": 20,
+    "y": 658,
+    "w": 362,
+    "h": 54
+   },
+   "home-week-rings": {
+    "x": 20,
+    "y": 661,
+    "w": 48,
+    "h": 48
+   },
+   "home-week-line": {
+    "x": 82,
+    "y": 677,
+    "w": 270,
+    "h": 22
+   },
+   "home-week-segments": {
+    "x": 82,
+    "y": 707,
+    "w": 270,
+    "h": 5
+   },
+   "home-week-segment-on": {
+    "x": 82,
+    "y": 707,
+    "w": 28.5,
+    "h": 5
+   },
+   "home-level-row": {
+    "x": 20,
+    "y": 733,
+    "w": 362,
+    "h": 32
+   },
+   "home-level": {
+    "x": 20,
+    "y": 734.5,
+    "w": 103,
+    "h": 29
+   },
+   "home-level-xp": {
+    "x": 20,
+    "y": 760.5,
+    "w": 103,
+    "h": 3
+   },
+   "home-level-xp-on": {
+    "x": 20,
+    "y": 760.5,
+    "w": 101,
+    "h": 3
+   },
+   "home-streak": {
+    "x": 210.2,
+    "y": 733,
+    "w": 171.8,
+    "h": 32
+   },
+   "streak-glyph-counted": {
+    "x": 223.2,
+    "y": 742.5,
+    "w": 13,
+    "h": 13
+   },
+   "home-peek-arena": {
+    "x": 20,
+    "y": 779,
+    "w": 362,
+    "h": 56
+   },
+   "home-day": {
+    "x": 16,
+    "y": 847,
+    "w": 370,
+    "h": 60
+   },
+   "home-day-empty": {
+    "x": 16,
+    "y": 847,
+    "w": 370,
+    "h": 60
+   },
+   "home-topbar": {
+    "x": 0,
+    "y": 66,
+    "w": 402,
+    "h": 44
+   },
+   "home-me": {
+    "x": 16,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "home-everything-glass": {
+    "x": 66,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "home-everything": {
+    "x": 66,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "home-search-glass": {
+    "x": 292,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "home-search": {
+    "x": 292,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "home-bell-glass": {
+    "x": 342,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "home-bell": {
+    "x": 342,
+    "y": 66,
+    "w": 44,
+    "h": 44
+   },
+   "home-page-social": {
+    "x": 402,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "social-pane": {
+    "x": 402,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "social-full": {
+    "x": 402,
+    "y": 110,
+    "w": 402,
+    "h": 764
+   },
+   "social-full-66a000000000000000000021": {
+    "x": 402,
+    "y": 110,
+    "w": 402,
+    "h": 764
+   },
+   "social-page-scroll": {
+    "x": 402,
+    "y": 110,
+    "w": 402,
+    "h": 764
+   },
+   "social-page-card": {
+    "x": 418,
+    "y": 162,
+    "w": 370,
+    "h": 542
+   },
+   "a11y:Marina Alves": {
+    "x": 466.5,
+    "y": 437.5,
+    "w": 20,
+    "h": 20
+   },
+   "a11y:Ana Souza": {
+    "x": 481.5,
+    "y": 437.5,
+    "w": 20,
+    "h": 20
+   },
+   "a11y:Pedro Santos": {
+    "x": 466.5,
+    "y": 466.5,
+    "w": 20,
+    "h": 20
+   },
+   "a11y:Gabriel Dias": {
+    "x": 481.5,
+    "y": 466.5,
+    "w": 20,
+    "h": 20
+   },
+   "a11y:Fechar o card do jogo": {
+    "x": 583,
+    "y": 569,
+    "w": 40,
+    "h": 16
+   },
+   "a11y:Ana no jogo · Pedro e Gabriel marcados. Ver quem foi marcado": {
+    "x": 435,
+    "y": 621,
+    "w": 231.5,
+    "h": 24
+   },
+   "a11y:Reagir, 20 reações": {
+    "x": 432,
+    "y": 658,
+    "w": 71,
+    "h": 32
+   },
+   "a11y:Ver quem reagiu, 20 reações": {
+    "x": 503,
+    "y": 658,
+    "w": 28.8,
+    "h": 32
+   },
+   "a11y:Comentar, 3 comentários": {
+    "x": 536.8,
+    "y": 657,
+    "w": 45.5,
+    "h": 34
+   },
+   "a11y:Encaminhar": {
+    "x": 586.3,
+    "y": 657,
+    "w": 34,
+    "h": 34
+   },
+   "a11y:Compartilhar": {
+    "x": 741,
+    "y": 657,
+    "w": 34,
+    "h": 34
+   },
+   "social-full-66a000000000000000000022": {
+    "x": 402,
+    "y": 874,
+    "w": 402,
+    "h": 764
+   },
+   "feed-scope-following": {
+    "x": 518.3,
+    "y": 73.5,
+    "w": 70.4,
+    "h": 29
+   },
+   "feed-scope-discover": {
+    "x": 614.7,
+    "y": 73.5,
+    "w": 73,
+    "h": 29
+   },
+   "social-back": {
+    "x": 408,
+    "y": 62.5,
+    "w": 44,
+    "h": 44
+   },
+   "home-chat-slot": {
+    "x": 328,
+    "y": 563,
+    "w": 58,
+    "h": 58
+   },
+   "home-chat": {
+    "x": 328,
+    "y": 563,
+    "w": 58,
+    "h": 58
+   },
+   "menu-bar": {
+    "x": 16,
+    "y": 784,
+    "w": 370,
+    "h": 68
+   },
+   "menu-tab-home": {
+    "x": 23,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-map": {
+    "x": 96,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-explore": {
+    "x": 175,
+    "y": 792,
+    "w": 52,
+    "h": 52
+   },
+   "menu-tab-challenges": {
+    "x": 233,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-profile": {
+    "x": 306,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   }
+  }
+ },
+ "explorar": {
+  "rota": "Explore",
+  "texto": "Explorar | Atletas, arenas, torneios | ACHAR JOGO | 2 procurando jogo | 3 jogos abertos perto · Beach tennis | Ver no mapa | Desafios do Velloo | Ver todos | ATÉ DOMINGO | Sua semana | meta de 4 jogos | 3 de 4 · falta 1 jogo | Em alta | Ver mais | JOGO · HOJE | 6-3 5-7 6-4 | Marina Alves | 11 · Arena Pé na Areia | JOGO · HOJE | 6-3 4-6 7-6 | Diego Rocha | 9 · Clube Beira-Mar | JOGO · ONTEM | 7-6 6-4 | Rafael Nunes | 6 · Clube Beira-Mar | Início | Quadras | Torneios | Perfil",
+  "rects": {
+   "explore": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "explore-map": {
+    "x": 338,
+    "y": 70,
+    "w": 44,
+    "h": 44
+   },
+   "explore-search": {
+    "x": 16,
+    "y": 130,
+    "w": 370,
+    "h": 50
+   },
+   "explore-match-band": {
+    "x": 16,
+    "y": 212,
+    "w": 370,
+    "h": 160
+   },
+   "explore-match-band-title": {
+    "x": 35,
+    "y": 249,
+    "w": 222,
+    "h": 27
+   },
+   "explore-match-band-sub": {
+    "x": 35,
+    "y": 280,
+    "w": 222,
+    "h": 18
+   },
+   "explore-challenges": {
+    "x": 0,
+    "y": 404,
+    "w": 402,
+    "h": 172
+   },
+   "explore-challenges-more": {
+    "x": 325.3,
+    "y": 409,
+    "w": 56.8,
+    "h": 18
+   },
+   "explore-challenges-rail": {
+    "x": 0,
+    "y": 440,
+    "w": 402,
+    "h": 136
+   },
+   "explore-challenge-goal:games": {
+    "x": 33,
+    "y": 455,
+    "w": 202,
+    "h": 106
+   },
+   "explore-trending": {
+    "x": 0,
+    "y": 608,
+    "w": 402,
+    "h": 226
+   },
+   "explore-trending-more": {
+    "x": 331.7,
+    "y": 613,
+    "w": 50.3,
+    "h": 18
+   },
+   "explore-trending-rail": {
+    "x": 0,
+    "y": 644,
+    "w": 402,
+    "h": 190
+   },
+   "explore-post-66a000000000000000000021": {
+    "x": 16,
+    "y": 644,
+    "w": 160,
+    "h": 190
+   },
+   "explore-post-66a000000000000000000022": {
+    "x": 186,
+    "y": 644,
+    "w": 160,
+    "h": 190
+   },
+   "explore-post-66a000000000000000000023": {
+    "x": 356,
+    "y": 644,
+    "w": 160,
+    "h": 190
+   },
+   "menu-bar": {
+    "x": 16,
+    "y": 784,
+    "w": 370,
+    "h": 68
+   },
+   "menu-tab-home": {
+    "x": 23,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-map": {
+    "x": 96,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-explore": {
+    "x": 175,
+    "y": 792,
+    "w": 52,
+    "h": 52
+   },
+   "menu-tab-challenges": {
+    "x": 233,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   },
+   "menu-tab-profile": {
+    "x": 306,
+    "y": 784,
+    "w": 73,
+    "h": 68
+   }
+  },
+  "verNoMapa": {
+   "x": 35,
+   "y": 321,
+   "w": 101.2,
+   "h": 34
+  }
+ },
+ "mapa": {
+  "rota": "MatchMap",
+  "texto": "Arena Pé na Areia | Clube Beira-Mar | Bia · hoje à noite | “Falta 1 pra 19h” | Marina · C | Rafael · B | +5 | hoje 19h · C+B · falta 1 | Diego · amanhã | “Topo jogar cedo” | Carla · B | hoje 20h30 · B+A · faltam 2 · +1 | Santos | Beach tennis | Beach tennis · 3 jogos abertos · 2 procurando jogo | Ligar sinal | Bia | Diego | Ver lista | Abrir jogo",
+  "rects": {
+   "match-map": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "arenas-map": {
+    "x": 0,
+    "y": 0,
+    "w": 402,
+    "h": 874
+   },
+   "match-face-665000000000000000000102": {
+    "x": 25.8,
+    "y": 200.7,
+    "w": 128,
+    "h": 120
+   },
+   "a11y:Bia Ferreira, procurando jogo hoje à noite: Falta 1 pra 19h": {
+    "x": 25.8,
+    "y": 200.7,
+    "w": 128,
+    "h": 120
+   },
+   "match-face-dot": {
+    "x": 41,
+    "y": 290.2,
+    "w": 7,
+    "h": 7
+   },
+   "match-face-665000000000000000000107": {
+    "x": 165.8,
+    "y": 216.7,
+    "w": 128,
+    "h": 88
+   },
+   "a11y:Marina Alves, categoria C": {
+    "x": 165.8,
+    "y": 216.7,
+    "w": 128,
+    "h": 88
+   },
+   "match-face-665000000000000000000106": {
+    "x": 95.8,
+    "y": 116.7,
+    "w": 128,
+    "h": 88
+   },
+   "a11y:Rafael Nunes, categoria B": {
+    "x": 95.8,
+    "y": 116.7,
+    "w": 128,
+    "h": 88
+   },
+   "match-more-club:665000000000000000000020": {
+    "x": 137.8,
+    "y": 231.7,
+    "w": 44,
+    "h": 44
+   },
+   "match-game-6650000000000000000000d2": {
+    "x": 70,
+    "y": 364.7,
+    "w": 179.7,
+    "h": 38
+   },
+   "match-face-665000000000000000000105": {
+    "x": 90.8,
+    "y": 431.2,
+    "w": 128,
+    "h": 120
+   },
+   "a11y:Diego Rocha, procurando jogo amanhã: Topo jogar cedo": {
+    "x": 90.8,
+    "y": 431.2,
+    "w": 128,
+    "h": 120
+   },
+   "match-face-665000000000000000000109": {
+    "x": 230.8,
+    "y": 447.2,
+    "w": 128,
+    "h": 88
+   },
+   "a11y:Carla Mendes, categoria B": {
+    "x": 230.8,
+    "y": 447.2,
+    "w": 128,
+    "h": 88
+   },
+   "match-game-6650000000000000000000d3": {
+    "x": 112.6,
+    "y": 595.2,
+    "w": 224.3,
+    "h": 38
+   },
+   "a11y:Ir para a minha localização": {
+    "x": 346,
+    "y": 597,
+    "w": 44,
+    "h": 44
+   },
+   "a11y:Voltar": {
+    "x": 12,
+    "y": 70,
+    "w": 44,
+    "h": 44
+   },
+   "match-map-me": {
+    "x": 64,
+    "y": 70,
+    "w": 44,
+    "h": 44
+   },
+   "match-map-me-off": {
+    "x": 92,
+    "y": 98,
+    "w": 18,
+    "h": 18
+   },
+   "a11y:Quem te vê no mapa": {
+    "x": 346,
+    "y": 70,
+    "w": 44,
+    "h": 44
+   },
+   "match-map-place": {
+    "x": 158.4,
+    "y": 70,
+    "w": 85.1,
+    "h": 44
+   },
+   "match-map-sport": {
+    "x": 240.9,
+    "y": 122,
+    "w": 149.1,
+    "h": 36
+   },
+   "match-dock": {
+    "x": 12,
+    "y": 653,
+    "w": 378,
+    "h": 183
+   },
+   "match-dock-summary": {
+    "x": 30,
+    "y": 665,
+    "w": 342,
+    "h": 20
+   },
+   "match-dock-search": {
+    "x": 24,
+    "y": 702.5,
+    "w": 52,
+    "h": 52
+   },
+   "match-dock-rail": {
+    "x": 84,
+    "y": 695,
+    "w": 294,
+    "h": 67
+   },
+   "match-dock-me": {
+    "x": 86,
+    "y": 695,
+    "w": 60,
+    "h": 67
+   },
+   "match-dock-face-665000000000000000000102": {
+    "x": 150,
+    "y": 695,
+    "w": 60,
+    "h": 67
+   },
+   "match-dock-face-665000000000000000000105": {
+    "x": 214,
+    "y": 695,
+    "w": 60,
+    "h": 67
+   },
+   "match-dock-list": {
+    "x": 24,
+    "y": 772,
+    "w": 154.9,
+    "h": 52
+   },
+   "match-dock-open-game": {
+    "x": 188.9,
+    "y": 772,
+    "w": 189.1,
+    "h": 52
+   }
+  }
+ },
+ "marcadores": [
+  {
+   "i": 0,
+   "id": null,
+   "txt": "",
+   "x": 100.4,
+   "y": 425.8,
+   "w": 248.7,
+   "h": 248.7,
+   "z": "0"
+  },
+  {
+   "i": 1,
+   "id": null,
+   "txt": "",
+   "x": 117.8,
+   "y": 443.2,
+   "w": 214,
+   "h": 214,
+   "z": "0"
+  },
+  {
+   "i": 2,
+   "id": null,
+   "txt": "",
+   "x": 134,
+   "y": 459.4,
+   "w": 181.6,
+   "h": 181.6,
+   "z": "0"
+  },
+  {
+   "i": 3,
+   "id": null,
+   "txt": "",
+   "x": 148.9,
+   "y": 474.3,
+   "w": 151.8,
+   "h": 151.8,
+   "z": "0"
+  },
+  {
+   "i": 4,
+   "id": null,
+   "txt": "",
+   "x": 162.6,
+   "y": 488,
+   "w": 124.4,
+   "h": 124.4,
+   "z": "0"
+  },
+  {
+   "i": 5,
+   "id": null,
+   "txt": "",
+   "x": 176.3,
+   "y": 501.7,
+   "w": 96.9,
+   "h": 96.9,
+   "z": "0"
+  },
+  {
+   "i": 6,
+   "id": null,
+   "txt": "",
+   "x": 188.7,
+   "y": 514.1,
+   "w": 72.1,
+   "h": 72.1,
+   "z": "0"
+  },
+  {
+   "i": 7,
+   "id": null,
+   "txt": "",
+   "x": 199.9,
+   "y": 525.3,
+   "w": 49.8,
+   "h": 49.8,
+   "z": "0"
+  },
+  {
+   "i": 8,
+   "id": null,
+   "txt": "",
+   "x": 35.5,
+   "y": 195.3,
+   "w": 248.7,
+   "h": 248.7,
+   "z": "0"
+  },
+  {
+   "i": 9,
+   "id": null,
+   "txt": "",
+   "x": 52.8,
+   "y": 212.7,
+   "w": 214,
+   "h": 214,
+   "z": "0"
+  },
+  {
+   "i": 10,
+   "id": null,
+   "txt": "",
+   "x": 69,
+   "y": 228.9,
+   "w": 181.6,
+   "h": 181.6,
+   "z": "0"
+  },
+  {
+   "i": 11,
+   "id": null,
+   "txt": "",
+   "x": 84,
+   "y": 243.8,
+   "w": 151.8,
+   "h": 151.8,
+   "z": "0"
+  },
+  {
+   "i": 12,
+   "id": null,
+   "txt": "",
+   "x": 97.6,
+   "y": 257.5,
+   "w": 124.4,
+   "h": 124.4,
+   "z": "0"
+  },
+  {
+   "i": 13,
+   "id": null,
+   "txt": "",
+   "x": 111.4,
+   "y": 271.2,
+   "w": 96.9,
+   "h": 96.9,
+   "z": "0"
+  },
+  {
+   "i": 14,
+   "id": null,
+   "txt": "",
+   "x": 123.8,
+   "y": 283.6,
+   "w": 72.1,
+   "h": 72.1,
+   "z": "0"
+  },
+  {
+   "i": 15,
+   "id": null,
+   "txt": "",
+   "x": 134.9,
+   "y": 294.8,
+   "w": 49.8,
+   "h": 49.8,
+   "z": "0"
+  },
+  {
+   "i": 16,
+   "id": null,
+   "txt": "Arena Pé na Areia",
+   "x": 84.8,
+   "y": 288.7,
+   "w": 150,
+   "h": 62,
+   "z": "60"
+  },
+  {
+   "i": 17,
+   "id": null,
+   "txt": "Clube Beira-Mar",
+   "x": 149.8,
+   "y": 519.2,
+   "w": 150,
+   "h": 62,
+   "z": "60"
+  },
+  {
+   "i": 18,
+   "id": "match-face-665000000000000000000102",
+   "txt": "Bia · hoje à noite“Falta 1 pra 19h”",
+   "x": 25.8,
+   "y": 200.7,
+   "w": 128,
+   "h": 120,
+   "z": "1250"
+  },
+  {
+   "i": 19,
+   "id": "match-face-665000000000000000000107",
+   "txt": "Marina · C",
+   "x": 165.8,
+   "y": 216.7,
+   "w": 128,
+   "h": 88,
+   "z": "1200"
+  },
+  {
+   "i": 20,
+   "id": "match-face-665000000000000000000106",
+   "txt": "Rafael · B",
+   "x": 95.8,
+   "y": 116.7,
+   "w": 128,
+   "h": 88,
+   "z": "1200"
+  },
+  {
+   "i": 21,
+   "id": "match-more-club:665000000000000000000020",
+   "txt": "+5",
+   "x": 137.8,
+   "y": 231.7,
+   "w": 44,
+   "h": 44,
+   "z": "1150"
+  },
+  {
+   "i": 22,
+   "id": "match-game-6650000000000000000000d2",
+   "txt": "hoje 19h · C+B · falta 1",
+   "x": 70,
+   "y": 364.7,
+   "w": 179.7,
+   "h": 38,
+   "z": "1050"
+  },
+  {
+   "i": 23,
+   "id": "match-face-665000000000000000000105",
+   "txt": "Diego · amanhã“Topo jogar cedo”",
+   "x": 90.8,
+   "y": 431.2,
+   "w": 128,
+   "h": 120,
+   "z": "1250"
+  },
+  {
+   "i": 24,
+   "id": "match-face-665000000000000000000109",
+   "txt": "Carla · B",
+   "x": 230.8,
+   "y": 447.2,
+   "w": 128,
+   "h": 88,
+   "z": "1200"
+  },
+  {
+   "i": 25,
+   "id": "match-game-6650000000000000000000d3",
+   "txt": "hoje 20h30 · B+A · faltam 2 · +1",
+   "x": 112.6,
+   "y": 595.2,
+   "w": 224.3,
+   "h": 38,
+   "z": "1050"
+  }
+ ],
+ "sp:mk-0": {
+  "x": 86,
+  "y": 411,
+  "w": 278,
+  "h": 278,
+  "el": {
+   "x": 100.44,
+   "y": 425.84,
+   "w": 248.66,
+   "h": 248.66
+  }
+ },
+ "sp:mk-1": {
+  "x": 103,
+  "y": 429,
+  "w": 243,
+  "h": 243,
+  "el": {
+   "x": 117.8,
+   "y": 443.19,
+   "w": 213.95,
+   "h": 213.95
+  }
+ },
+ "sp:mk-2": {
+  "x": 119,
+  "y": 445,
+  "w": 211,
+  "h": 210,
+  "el": {
+   "x": 133.98,
+   "y": 459.38,
+   "w": 181.59,
+   "h": 181.59
+  }
+ },
+ "sp:mk-3": {
+  "x": 134,
+  "y": 460,
+  "w": 181,
+  "h": 181,
+  "el": {
+   "x": 148.91,
+   "y": 474.3,
+   "w": 151.75,
+   "h": 151.75
+  }
+ },
+ "sp:mk-4": {
+  "x": 148,
+  "y": 473,
+  "w": 153,
+  "h": 154,
+  "el": {
+   "x": 162.56,
+   "y": 487.97,
+   "w": 124.42,
+   "h": 124.42
+  }
+ },
+ "sp:mk-5": {
+  "x": 162,
+  "y": 487,
+  "w": 126,
+  "h": 126,
+  "el": {
+   "x": 176.31,
+   "y": 501.72,
+   "w": 96.91,
+   "h": 96.91
+  }
+ },
+ "sp:mk-6": {
+  "x": 174,
+  "y": 500,
+  "w": 101,
+  "h": 101,
+  "el": {
+   "x": 188.72,
+   "y": 514.13,
+   "w": 72.09,
+   "h": 72.09
+  }
+ },
+ "sp:mk-7": {
+  "x": 185,
+  "y": 511,
+  "w": 79,
+  "h": 79,
+  "el": {
+   "x": 199.88,
+   "y": 525.27,
+   "w": 49.8,
+   "h": 49.8
+  }
+ },
+ "sp:mk-8": {
+  "x": 21,
+  "y": 181,
+  "w": 278,
+  "h": 277,
+  "el": {
+   "x": 35.5,
+   "y": 195.33,
+   "w": 248.66,
+   "h": 248.66
+  }
+ },
+ "sp:mk-9": {
+  "x": 38,
+  "y": 198,
+  "w": 243,
+  "h": 243,
+  "el": {
+   "x": 52.84,
+   "y": 212.67,
+   "w": 213.95,
+   "h": 213.95
+  }
+ },
+ "sp:mk-10": {
+  "x": 55,
+  "y": 214,
+  "w": 210,
+  "h": 211,
+  "el": {
+   "x": 69.03,
+   "y": 228.86,
+   "w": 181.59,
+   "h": 181.59
+  }
+ },
+ "sp:mk-11": {
+  "x": 69,
+  "y": 229,
+  "w": 181,
+  "h": 181,
+  "el": {
+   "x": 83.95,
+   "y": 243.78,
+   "w": 151.75,
+   "h": 151.75
+  }
+ },
+ "sp:mk-12": {
+  "x": 83,
+  "y": 243,
+  "w": 154,
+  "h": 153,
+  "el": {
+   "x": 97.61,
+   "y": 257.45,
+   "w": 124.42,
+   "h": 124.42
+  }
+ },
+ "sp:mk-13": {
+  "x": 97,
+  "y": 257,
+  "w": 126,
+  "h": 126,
+  "el": {
+   "x": 111.38,
+   "y": 271.2,
+   "w": 96.91,
+   "h": 96.91
+  }
+ },
+ "sp:mk-14": {
+  "x": 109,
+  "y": 269,
+  "w": 101,
+  "h": 101,
+  "el": {
+   "x": 123.78,
+   "y": 283.61,
+   "w": 72.09,
+   "h": 72.09
+  }
+ },
+ "sp:mk-15": {
+  "x": 120,
+  "y": 280,
+  "w": 79,
+  "h": 79,
+  "el": {
+   "x": 134.92,
+   "y": 294.77,
+   "w": 49.8,
+   "h": 49.8
+  }
+ },
+ "sp:mk-16": {
+  "x": 70,
+  "y": 274,
+  "w": 179,
+  "h": 91,
+  "el": {
+   "x": 84.83,
+   "y": 288.66,
+   "w": 150,
+   "h": 62
+  }
+ },
+ "sp:mk-17": {
+  "x": 135,
+  "y": 505,
+  "w": 179,
+  "h": 91,
+  "el": {
+   "x": 149.78,
+   "y": 519.17,
+   "w": 150,
+   "h": 62
+  }
+ },
+ "sp:mk-18": {
+  "x": 11,
+  "y": 186,
+  "w": 157,
+  "h": 149,
+  "el": {
+   "x": 25.83,
+   "y": 200.66,
+   "w": 128,
+   "h": 120
+  }
+ },
+ "sp:mk-19": {
+  "x": 151,
+  "y": 202,
+  "w": 157,
+  "h": 117,
+  "el": {
+   "x": 165.83,
+   "y": 216.66,
+   "w": 128,
+   "h": 88
+  }
+ },
+ "sp:mk-20": {
+  "x": 81,
+  "y": 102,
+  "w": 157,
+  "h": 117,
+  "el": {
+   "x": 95.83,
+   "y": 116.66,
+   "w": 128,
+   "h": 88
+  }
+ },
+ "sp:mk-21": {
+  "x": 123,
+  "y": 217,
+  "w": 73,
+  "h": 73,
+  "el": {
+   "x": 137.83,
+   "y": 231.66,
+   "w": 44,
+   "h": 44
+  }
+ },
+ "sp:mk-22": {
+  "x": 55,
+  "y": 350,
+  "w": 209,
+  "h": 67,
+  "el": {
+   "x": 69.99,
+   "y": 364.66,
+   "w": 179.67,
+   "h": 38
+  }
+ },
+ "sp:mk-23": {
+  "x": 76,
+  "y": 417,
+  "w": 157,
+  "h": 149,
+  "el": {
+   "x": 90.78,
+   "y": 431.17,
+   "w": 128,
+   "h": 120
+  }
+ },
+ "sp:mk-24": {
+  "x": 216,
+  "y": 433,
+  "w": 157,
+  "h": 117,
+  "el": {
+   "x": 230.78,
+   "y": 447.17,
+   "w": 128,
+   "h": 88
+  }
+ },
+ "sp:mk-25": {
+  "x": 98,
+  "y": 581,
+  "w": 253,
+  "h": 67,
+  "el": {
+   "x": 112.62,
+   "y": 595.17,
+   "w": 224.33,
+   "h": 38
+  }
+ },
+ "lobby3": {
+  "rota": "MatchLobby",
+  "texto": "Lobby | Arena Pé na Areia · hoje 19:00 | Beach tennis · Dupla · 4 · Categoria C+B | COMPETITIVO | Falta 1 pra fechar | começa em 3h20 | CRIOU | Bia | Cat. B · mão direita | Bruno | Cat. B · mão direita | Camila | Cat. C · mão esquerda | Vaga | Categoria C ou B | RECADO | “Valendo. Chega 10 min antes” | Lista de espera | 0 esperando · abre quando lotar | O chat abre quando o jogo fechar. | Entrar",
+  "rects": {
+   "match.header.leading": {
+    "x": 16,
+    "y": 58,
+    "w": 44,
+    "h": 44
+   },
+   "match.lobby.share": {
+    "x": 342,
+    "y": 58,
+    "w": 44,
+    "h": 44
+   },
+   "match.lobby.title": {
+    "x": 61.3,
+    "y": 120,
+    "w": 279.4,
+    "h": 26
+   },
+   "match.lobby.subtitle": {
+    "x": 87.6,
+    "y": 150,
+    "w": 226.9,
+    "h": 19
+   },
+   "match.lobby.competitive": {
+    "x": 154.2,
+    "y": 175,
+    "w": 93.6,
+    "h": 16
+   },
+   "match.lobby.status": {
+    "x": 16,
+    "y": 211,
+    "w": 129.1,
+    "h": 22
+   },
+   "a11y:Começa em 3h20": {
+    "x": 243.7,
+    "y": 207,
+    "w": 142.3,
+    "h": 30
+   },
+   "match.lobby.slots": {
+    "x": 16,
+    "y": 253,
+    "w": 370,
+    "h": 282
+   },
+   "match.slot.665000000000000000000102": {
+    "x": 16,
+    "y": 253,
+    "w": 180,
+    "h": 136
+   },
+   "match.slot.665000000000000000000103": {
+    "x": 206,
+    "y": 253,
+    "w": 180,
+    "h": 136
+   },
+   "match.slot.665000000000000000000104": {
+    "x": 16,
+    "y": 399,
+    "w": 180,
+    "h": 136
+   },
+   "match.slot.open-0": {
+    "x": 206,
+    "y": 399,
+    "w": 180,
+    "h": 136
+   },
+   "match.lobby.waitlist": {
+    "x": 16,
+    "y": 633,
+    "w": 370,
+    "h": 44
+   },
+   "match.lobby.join": {
+    "x": 16,
+    "y": 786,
+    "w": 370,
+    "h": 54
+   }
+  },
+  "slots": [
+   {
+    "txt": "CriouBiaCat. B · mão direita",
+    "x": 16,
+    "y": 253,
+    "w": 180,
+    "h": 136,
+    "raio": "22px",
+    "av": {
+     "x": 78,
+     "y": 270,
+     "w": 56,
+     "h": 56
+    }
+   },
+   {
+    "txt": "BrunoCat. B · mão direita",
+    "x": 206,
+    "y": 253,
+    "w": 180,
+    "h": 136,
+    "raio": "22px",
+    "av": {
+     "x": 268,
+     "y": 270,
+     "w": 56,
+     "h": 56
+    }
+   },
+   {
+    "txt": "CamilaCat. C · mão esquerda",
+    "x": 16,
+    "y": 399,
+    "w": 180,
+    "h": 136,
+    "raio": "22px",
+    "av": {
+     "x": 78,
+     "y": 416,
+     "w": 56,
+     "h": 56
+    }
+   },
+   {
+    "txt": "VagaCategoria C ou B",
+    "x": 206,
+    "y": 399,
+    "w": 180,
+    "h": 136,
+    "raio": "22px",
+    "av": null
+   }
+  ]
+ },
+ "lobby4": {
+  "rota": "MatchLobby",
+  "texto": "Lobby | Arena Pé na Areia · hoje 19:00 | Beach tennis · Dupla · 4 · Categoria C+B | COMPETITIVO | Lotado | começa em 3h20 | CRIOU | Bia | Cat. B · mão direita | Bruno | Cat. B · mão direita | Camila | Cat. C · mão esquerda | Você | Cat. B · mão direita | RECADO | “Valendo. Chega 10 min antes” | Lista de espera | 0 esperando | O chat abre quando o jogo fechar. | Convidar alguém | Sair do jogo",
+  "rects": {
+   "match.header.leading": {
+    "x": 16,
+    "y": 58,
+    "w": 44,
+    "h": 44
+   },
+   "match.lobby.share": {
+    "x": 342,
+    "y": 58,
+    "w": 44,
+    "h": 44
+   },
+   "match.lobby.title": {
+    "x": 61.3,
+    "y": 120,
+    "w": 279.4,
+    "h": 26
+   },
+   "match.lobby.subtitle": {
+    "x": 87.6,
+    "y": 150,
+    "w": 226.9,
+    "h": 19
+   },
+   "match.lobby.competitive": {
+    "x": 154.2,
+    "y": 175,
+    "w": 93.6,
+    "h": 16
+   },
+   "match.lobby.status": {
+    "x": 16,
+    "y": 211,
+    "w": 52.9,
+    "h": 22
+   },
+   "a11y:Começa em 3h20": {
+    "x": 243.7,
+    "y": 207,
+    "w": 142.3,
+    "h": 30
+   },
+   "match.lobby.slots": {
+    "x": 16,
+    "y": 253,
+    "w": 370,
+    "h": 282
+   },
+   "match.slot.665000000000000000000102": {
+    "x": 16,
+    "y": 253,
+    "w": 180,
+    "h": 136
+   },
+   "match.slot.665000000000000000000103": {
+    "x": 206,
+    "y": 253,
+    "w": 180,
+    "h": 136
+   },
+   "match.slot.665000000000000000000104": {
+    "x": 16,
+    "y": 399,
+    "w": 180,
+    "h": 136
+   },
+   "match.slot.665000000000000000000001": {
+    "x": 206,
+    "y": 399,
+    "w": 180,
+    "h": 136
+   },
+   "match.lobby.waitlist": {
+    "x": 16,
+    "y": 633,
+    "w": 370,
+    "h": 44
+   },
+   "match.lobby.invite": {
+    "x": 16,
+    "y": 736,
+    "w": 370,
+    "h": 54
+   },
+   "match.lobby.leave": {
+    "x": 152.3,
+    "y": 796,
+    "w": 97.5,
+    "h": 44
+   }
+  },
+  "slots": [
+   {
+    "txt": "CriouBiaCat. B · mão direita",
+    "x": 16,
+    "y": 253,
+    "w": 180,
+    "h": 136,
+    "raio": "22px",
+    "av": {
+     "x": 78,
+     "y": 270,
+     "w": 56,
+     "h": 56
+    }
+   },
+   {
+    "txt": "BrunoCat. B · mão direita",
+    "x": 206,
+    "y": 253,
+    "w": 180,
+    "h": 136,
+    "raio": "22px",
+    "av": {
+     "x": 268,
+     "y": 270,
+     "w": 56,
+     "h": 56
+    }
+   },
+   {
+    "txt": "CamilaCat. C · mão esquerda",
+    "x": 16,
+    "y": 399,
+    "w": 180,
+    "h": 136,
+    "raio": "22px",
+    "av": {
+     "x": 78,
+     "y": 416,
+     "w": 56,
+     "h": 56
+    }
+   },
+   {
+    "txt": "VocêCat. B · mão direita",
+    "x": 206,
+    "y": 399,
+    "w": 180,
+    "h": 136,
+    "raio": "22px",
+    "av": {
+     "x": 268,
+     "y": 416,
+     "w": 56,
+     "h": 56
+    }
+   }
+  ]
+ },
+ "fechado": {
+  "rota": "MatchLobby",
+  "texto": "Jogo fechado! | Arena Pé na Areia · hoje 19:00 · Quadra 2 | Av. da Praia, 100 · Ponta da Praia | Arena Pé na Areia | Maps | Waze | Hoje, 19:00 às 20:30 | Quadra 2 · reservada | Reserva no app | Falar com a arena | Abrir chat do jogo | Sair do jogo",
+  "rects": {
+   "match.closed.close": {
+    "x": 342,
+    "y": 58,
+    "w": 44,
+    "h": 44
+   },
+   "match.closed": {
+    "x": 16,
+    "y": 128,
+    "w": 370,
+    "h": 233
+   },
+   "match.closed.maps": {
+    "x": 236.2,
+    "y": 403,
+    "w": 62.6,
+    "h": 38
+   },
+   "match.closed.waze": {
+    "x": 306.9,
+    "y": 403,
+    "w": 64.1,
+    "h": 38
+   },
+   "match.closed.court": {
+    "x": 31,
+    "y": 510,
+    "w": 340,
+    "h": 50
+   },
+   "match.closed.talk": {
+    "x": 31,
+    "y": 560,
+    "w": 340,
+    "h": 50
+   },
+   "match.closed.chat": {
+    "x": 16,
+    "y": 736,
+    "w": 370,
+    "h": 54
+   },
+   "match.closed.leave": {
+    "x": 152.3,
+    "y": 796,
+    "w": 97.5,
+    "h": 44
+   }
+  },
+  "faces": [
+   {
+    "tag": "DIV",
+    "x": 125,
+    "y": 288,
+    "w": 44,
+    "bw": "0px",
+    "bg": "none"
+   },
+   {
+    "tag": "DIV",
+    "x": 127,
+    "y": 290,
+    "w": 40,
+    "bw": "0px",
+    "bg": "none"
+   },
+   {
+    "tag": "DIV",
+    "x": 161,
+    "y": 288,
+    "w": 44,
+    "bw": "0px",
+    "bg": "none"
+   },
+   {
+    "tag": "DIV",
+    "x": 163,
+    "y": 290,
+    "w": 40,
+    "bw": "0px",
+    "bg": "none"
+   },
+   {
+    "tag": "DIV",
+    "x": 197,
+    "y": 288,
+    "w": 44,
+    "bw": "0px",
+    "bg": "none"
+   },
+   {
+    "tag": "DIV",
+    "x": 199,
+    "y": 290,
+    "w": 40,
+    "bw": "0px",
+    "bg": "none"
+   },
+   {
+    "tag": "DIV",
+    "x": 233,
+    "y": 288,
+    "w": 44,
+    "bw": "0px",
+    "bg": "none"
+   },
+   {
+    "tag": "DIV",
+    "x": 235,
+    "y": 290,
+    "w": 40,
+    "bw": "0px",
+    "bg": "none"
+   }
+  ],
+  "chat": {
+   "x": 16,
+   "y": 736,
+   "w": 370,
+   "h": 54
+  },
+  "maps": {
+   "x": 236.2,
+   "y": 403,
+   "w": 62.6,
+   "h": 38
+  },
+  "waze": {
+   "x": 306.9,
+   "y": 403,
+   "w": 64.1,
+   "h": 38
+  },
+  "falar": {
+   "x": 31,
+   "y": 560,
+   "w": 340,
+   "h": 50
+  },
+  "titulo": {
+   "x": 100.9,
+   "y": 240,
+   "w": 200.1,
+   "h": 38
+  },
+  "cartao": {
+   "x": 16,
+   "y": 379,
+   "w": 370,
+   "h": 236
+  }
+ },
+ "chat0": {
+  "rota": "Chat",
+  "texto": "Arena Pé na Areia · sáb 05/12 19h | 4 pessoas | JOGO FECHADO | Arena Pé na Areia · Quadra 2 · hoje 19:00 às 20:30 | Como chegar | Falar com a arena | Quadra reservada: Quadra 2 | Hoje | Jogo fechado! Beach tennis · Dupla | Arena Pé na Areia · Av. da Praia, 100 · Ponta da Praia | Hoje, 05/12 às 19h | Quadra: quem criou reserva pelo app agora.",
+  "rects": {
+   "a11y:Voltar": {
+    "x": 16,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "chat-group-ranking": {
+    "x": 296,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "a11y:Mais opções da conversa": {
+    "x": 346,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "chat.game": {
+    "x": 14,
+    "y": 135,
+    "w": 374,
+    "h": 116
+   },
+   "chat.game.directions": {
+    "x": 29,
+    "y": 200,
+    "w": 130.8,
+    "h": 38
+   },
+   "chat.game.talk": {
+    "x": 167.8,
+    "y": 200,
+    "w": 134.7,
+    "h": 38
+   },
+   "a11y:Enviar mensagem": {
+    "x": 344,
+    "y": 796,
+    "w": 44,
+    "h": 44
+   }
+  },
+  "cel": [
+   {
+    "i": 0,
+    "txt": "HojeJogo fechado! Beach tennis · Dupla\nArena Pé na Areia · Av. da Praia, 100 · Ponta da Praia\nHoje, 05/12 às 19h\nQuadra: quem criou reserva pelo app agora.",
+    "x": 14,
+    "y": 609,
+    "w": 374,
+    "h": 114
+   },
+   {
+    "i": 1,
+    "txt": "Quadra reservada: Quadra 2",
+    "x": 14,
+    "y": 723,
+    "w": 374,
+    "h": 28
+   }
+  ]
+ },
+ "chat1": {
+  "rota": "Chat",
+  "texto": "Arena Pé na Areia · sáb 05/12 19h | 4 pessoas | JOGO FECHADO | Arena Pé na Areia · Quadra 2 · hoje 19:00 às 20:30 | Como chegar | Falar com a arena | Bia | Fechou! Reservei a Quadra 2. | 15:34 | Quadra reservada: Quadra 2 | Hoje | Jogo fechado! Beach tennis · Dupla | Arena Pé na Areia · Av. da Praia, 100 · Ponta da Praia | Hoje, 05/12 às 19h | Quadra: quem criou reserva pelo app agora.",
+  "rects": {
+   "a11y:Voltar": {
+    "x": 16,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "chat-group-ranking": {
+    "x": 296,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "a11y:Mais opções da conversa": {
+    "x": 346,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "chat.game": {
+    "x": 14,
+    "y": 135,
+    "w": 374,
+    "h": 116
+   },
+   "chat.game.directions": {
+    "x": 29,
+    "y": 200,
+    "w": 130.8,
+    "h": 38
+   },
+   "chat.game.talk": {
+    "x": 167.8,
+    "y": 200,
+    "w": 134.7,
+    "h": 38
+   },
+   "a11y:Enviar mensagem": {
+    "x": 344,
+    "y": 796,
+    "w": 44,
+    "h": 44
+   }
+  },
+  "cel": [
+   {
+    "i": 0,
+    "txt": "HojeJogo fechado! Beach tennis · Dupla\nArena Pé na Areia · Av. da Praia, 100 · Ponta da Praia\nHoje, 05/12 às 19h\nQuadra: quem criou reserva pelo app agora.",
+    "x": 14,
+    "y": 527,
+    "w": 374,
+    "h": 114
+   },
+   {
+    "i": 1,
+    "txt": "Quadra reservada: Quadra 2",
+    "x": 14,
+    "y": 641,
+    "w": 374,
+    "h": 28
+   },
+   {
+    "i": 2,
+    "txt": "BiaFechou! Reservei a Quadra 2.15:34",
+    "x": 14,
+    "y": 669,
+    "w": 374,
+    "h": 82
+   }
+  ]
+ },
+ "chat2": {
+  "rota": "Chat",
+  "texto": "Arena Pé na Areia · sáb 05/12 19h | 4 pessoas | JOGO FECHADO | Arena Pé na Areia · Quadra 2 · hoje 19:00 às 20:30 | Como chegar | Falar com a arena | Camila | Boa! Eu levo as bolas. | 15:36 | Bia | Fechou! Reservei a Quadra 2. | 15:34 | Quadra reservada: Quadra 2 | Hoje | Jogo fechado! Beach tennis · Dupla | Arena Pé na Areia · Av. da Praia, 100 · Ponta da Praia | Hoje, 05/12 às 19h | Quadra: quem criou reserva pelo app agora.",
+  "rects": {
+   "a11y:Voltar": {
+    "x": 16,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "chat-group-ranking": {
+    "x": 296,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "a11y:Mais opções da conversa": {
+    "x": 346,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "chat.game": {
+    "x": 14,
+    "y": 135,
+    "w": 374,
+    "h": 116
+   },
+   "chat.game.directions": {
+    "x": 29,
+    "y": 200,
+    "w": 130.8,
+    "h": 38
+   },
+   "chat.game.talk": {
+    "x": 167.8,
+    "y": 200,
+    "w": 134.7,
+    "h": 38
+   },
+   "a11y:Enviar mensagem": {
+    "x": 344,
+    "y": 796,
+    "w": 44,
+    "h": 44
+   }
+  },
+  "cel": [
+   {
+    "i": 0,
+    "txt": "HojeJogo fechado! Beach tennis · Dupla\nArena Pé na Areia · Av. da Praia, 100 · Ponta da Praia\nHoje, 05/12 às 19h\nQuadra: quem criou reserva pelo app agora.",
+    "x": 14,
+    "y": 445,
+    "w": 374,
+    "h": 114
+   },
+   {
+    "i": 1,
+    "txt": "Quadra reservada: Quadra 2",
+    "x": 14,
+    "y": 559,
+    "w": 374,
+    "h": 28
+   },
+   {
+    "i": 2,
+    "txt": "BiaFechou! Reservei a Quadra 2.15:34",
+    "x": 14,
+    "y": 587,
+    "w": 374,
+    "h": 82
+   },
+   {
+    "i": 3,
+    "txt": "CamilaBoa! Eu levo as bolas.15:36",
+    "x": 14,
+    "y": 669,
+    "w": 374,
+    "h": 82
+   }
+  ]
+ },
+ "chat3": {
+  "rota": "Chat",
+  "texto": "Arena Pé na Areia · sáb 05/12 19h | 4 pessoas | JOGO FECHADO | Arena Pé na Areia · Quadra 2 · hoje 19:00 às 20:30 | Como chegar | Falar com a arena | Tô dentro. Até já! | 15:37 | Camila | Boa! Eu levo as bolas. | 15:36 | Bia | Fechou! Reservei a Quadra 2. | 15:34 | Quadra reservada: Quadra 2 | Hoje | Jogo fechado! Beach tennis · Dupla | Arena Pé na Areia · Av. da Praia, 100 · Ponta da Praia | Hoje, 05/12 às 19h | Quadra: quem criou reserva pelo app agora.",
+  "rects": {
+   "a11y:Voltar": {
+    "x": 16,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "chat-group-ranking": {
+    "x": 296,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "a11y:Mais opções da conversa": {
+    "x": 346,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "chat.game": {
+    "x": 14,
+    "y": 135,
+    "w": 374,
+    "h": 116
+   },
+   "chat.game.directions": {
+    "x": 29,
+    "y": 200,
+    "w": 130.8,
+    "h": 38
+   },
+   "chat.game.talk": {
+    "x": 167.8,
+    "y": 200,
+    "w": 134.7,
+    "h": 38
+   },
+   "a11y:Enviar mensagem": {
+    "x": 344,
+    "y": 796,
+    "w": 44,
+    "h": 44
+   }
+  },
+  "cel": [
+   {
+    "i": 0,
+    "txt": "HojeJogo fechado! Beach tennis · Dupla\nArena Pé na Areia · Av. da Praia, 100 · Ponta da Praia\nHoje, 05/12 às 19h\nQuadra: quem criou reserva pelo app agora.",
+    "x": 14,
+    "y": 384,
+    "w": 374,
+    "h": 114
+   },
+   {
+    "i": 1,
+    "txt": "Quadra reservada: Quadra 2",
+    "x": 14,
+    "y": 498,
+    "w": 374,
+    "h": 28
+   },
+   {
+    "i": 2,
+    "txt": "BiaFechou! Reservei a Quadra 2.15:34",
+    "x": 14,
+    "y": 526,
+    "w": 374,
+    "h": 82
+   },
+   {
+    "i": 3,
+    "txt": "CamilaBoa! Eu levo as bolas.15:36",
+    "x": 14,
+    "y": 608,
+    "w": 374,
+    "h": 82
+   },
+   {
+    "i": 4,
+    "txt": "Tô dentro. Até já!15:37",
+    "x": 14,
+    "y": 690,
+    "w": 374,
+    "h": 61
+   }
+  ]
+ },
+ "chat4": {
+  "rota": "Chat",
+  "texto": "Arena Pé na Areia · sáb 05/12 19h | 4 pessoas | JOGO FECHADO | Arena Pé na Areia · Quadra 2 · hoje 19:00 às 20:30 | Como chegar | Falar com a arena | Bruno | Chego 18h45 pra aquecer | 15:38 | Tô dentro. Até já! | 15:37 | Camila | Boa! Eu levo as bolas. | 15:36 | Bia | Fechou! Reservei a Quadra 2. | 15:34 | Quadra reservada: Quadra 2 | Hoje | Jogo fechado! Beach tennis · Dupla | Arena Pé na Areia · Av. da Praia, 100 · Ponta da Praia | Hoje, 05/12 às 19h | Quadra: quem criou reserva pelo app agora.",
+  "rects": {
+   "a11y:Voltar": {
+    "x": 16,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "chat-group-ranking": {
+    "x": 296,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "a11y:Mais opções da conversa": {
+    "x": 346,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "chat.game": {
+    "x": 14,
+    "y": 135,
+    "w": 374,
+    "h": 116
+   },
+   "chat.game.directions": {
+    "x": 29,
+    "y": 200,
+    "w": 130.8,
+    "h": 38
+   },
+   "chat.game.talk": {
+    "x": 167.8,
+    "y": 200,
+    "w": 134.7,
+    "h": 38
+   },
+   "a11y:Enviar mensagem": {
+    "x": 344,
+    "y": 796,
+    "w": 44,
+    "h": 44
+   }
+  },
+  "cel": [
+   {
+    "i": 0,
+    "txt": "HojeJogo fechado! Beach tennis · Dupla\nArena Pé na Areia · Av. da Praia, 100 · Ponta da Praia\nHoje, 05/12 às 19h\nQuadra: quem criou reserva pelo app agora.",
+    "x": 14,
+    "y": 302,
+    "w": 374,
+    "h": 114
+   },
+   {
+    "i": 1,
+    "txt": "Quadra reservada: Quadra 2",
+    "x": 14,
+    "y": 416,
+    "w": 374,
+    "h": 28
+   },
+   {
+    "i": 2,
+    "txt": "BiaFechou! Reservei a Quadra 2.15:34",
+    "x": 14,
+    "y": 444,
+    "w": 374,
+    "h": 82
+   },
+   {
+    "i": 3,
+    "txt": "CamilaBoa! Eu levo as bolas.15:36",
+    "x": 14,
+    "y": 526,
+    "w": 374,
+    "h": 82
+   },
+   {
+    "i": 4,
+    "txt": "Tô dentro. Até já!15:37",
+    "x": 14,
+    "y": 608,
+    "w": 374,
+    "h": 61
+   },
+   {
+    "i": 5,
+    "txt": "BrunoChego 18h45 pra aquecer15:38",
+    "x": 14,
+    "y": 669,
+    "w": 374,
+    "h": 82
+   }
+  ]
+ },
+ "sp:chat-cel0": {
+  "x": 14,
+  "y": 302,
+  "w": 374,
+  "h": 114,
+  "el": {
+   "x": 14,
+   "y": 302,
+   "w": 374,
+   "h": 114
+  }
+ },
+ "sp:chat-cel1": {
+  "x": 14,
+  "y": 416,
+  "w": 374,
+  "h": 28,
+  "el": {
+   "x": 14,
+   "y": 416,
+   "w": 374,
+   "h": 28
+  }
+ },
+ "sp:chat-cel2": {
+  "x": 14,
+  "y": 444,
+  "w": 374,
+  "h": 82,
+  "el": {
+   "x": 14,
+   "y": 444,
+   "w": 374,
+   "h": 82
+  }
+ },
+ "sp:chat-cel3": {
+  "x": 14,
+  "y": 526,
+  "w": 374,
+  "h": 82,
+  "el": {
+   "x": 14,
+   "y": 526,
+   "w": 374,
+   "h": 82
+  }
+ },
+ "sp:chat-cel4": {
+  "x": 14,
+  "y": 608,
+  "w": 374,
+  "h": 61,
+  "el": {
+   "x": 14,
+   "y": 608,
+   "w": 374,
+   "h": 61
+  }
+ },
+ "sp:chat-cel5": {
+  "x": 14,
+  "y": 669,
+  "w": 374,
+  "h": 82,
+  "el": {
+   "x": 14,
+   "y": 669,
+   "w": 374,
+   "h": 82
+  }
+ },
+ "depois0": {
+  "rota": "MatchAfter",
+  "texto": "Placar confirmado · 6-4 · 7-5 · Arena Pé na Areia | 3 toques sobre o jogo | 1. O jogo foi pra valer? | Pra valer | Foi mais treino | 2. Como foi o nível do jogo? | Fácil demais | Equilibrado | Difícil demais | 3. Em que categoria seus adversários jogaram hoje? | Bruno Lima | adversário | Iniciante | D | C | B | A | Pro | Camila Reis | adversária | Iniciante | D | C | B | A | Pro | Anônimo. Ninguém vê o que você respondeu. | Enviar | Pular",
+  "rects": {
+   "match.header.leading": {
+    "x": 16,
+    "y": 58,
+    "w": 44,
+    "h": 44
+   },
+   "match.after.steps": {
+    "x": 294,
+    "y": 78,
+    "w": 92,
+    "h": 4
+   },
+   "match.after.headline": {
+    "x": 16,
+    "y": 120,
+    "w": 370,
+    "h": 17
+   },
+   "match.after.title": {
+    "x": 16,
+    "y": 141,
+    "w": 370,
+    "h": 26
+   },
+   "match.after.questions": {
+    "x": 16,
+    "y": 183,
+    "w": 370,
+    "h": 425
+   },
+   "match.after.real": {
+    "x": 16,
+    "y": 211,
+    "w": 370,
+    "h": 46
+   },
+   "match.after.real.real": {
+    "x": 20,
+    "y": 215,
+    "w": 179,
+    "h": 38
+   },
+   "match.after.real.training": {
+    "x": 203,
+    "y": 215,
+    "w": 179,
+    "h": 38
+   },
+   "match.after.level": {
+    "x": 16,
+    "y": 303,
+    "w": 370,
+    "h": 46
+   },
+   "match.after.level.easy": {
+    "x": 20,
+    "y": 307,
+    "w": 118,
+    "h": 38
+   },
+   "match.after.level.balanced": {
+    "x": 142,
+    "y": 307,
+    "w": 118,
+    "h": 38
+   },
+   "match.after.level.hard": {
+    "x": 264,
+    "y": 307,
+    "w": 118,
+    "h": 38
+   },
+   "match.after.opponent.665000000000000000000103": {
+    "x": 16,
+    "y": 399,
+    "w": 370,
+    "h": 81
+   },
+   "match.after.category.665000000000000000000103.Iniciante": {
+    "x": 16,
+    "y": 444,
+    "w": 81.5,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.D": {
+    "x": 105.5,
+    "y": 444,
+    "w": 38.9,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.C": {
+    "x": 152.3,
+    "y": 444,
+    "w": 39,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.B": {
+    "x": 199.3,
+    "y": 444,
+    "w": 38.3,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.A": {
+    "x": 245.6,
+    "y": 444,
+    "w": 37.7,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.Pro": {
+    "x": 291.3,
+    "y": 444,
+    "w": 49.5,
+    "h": 36
+   },
+   "match.after.opponent.665000000000000000000104": {
+    "x": 16,
+    "y": 492,
+    "w": 370,
+    "h": 81
+   },
+   "match.after.category.665000000000000000000104.Iniciante": {
+    "x": 16,
+    "y": 537,
+    "w": 81.5,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.D": {
+    "x": 105.5,
+    "y": 537,
+    "w": 38.9,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.C": {
+    "x": 152.3,
+    "y": 537,
+    "w": 39,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.B": {
+    "x": 199.3,
+    "y": 537,
+    "w": 38.3,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.A": {
+    "x": 245.6,
+    "y": 537,
+    "w": 37.7,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.Pro": {
+    "x": 291.3,
+    "y": 537,
+    "w": 49.5,
+    "h": 36
+   },
+   "match.after.send": {
+    "x": 16,
+    "y": 736,
+    "w": 370,
+    "h": 54
+   },
+   "match.after.skip": {
+    "x": 173,
+    "y": 796,
+    "w": 56,
+    "h": 44
+   }
+  },
+  "real": {
+   "x": 20,
+   "y": 215,
+   "w": 179,
+   "h": 38
+  },
+  "nivel": {
+   "x": 142,
+   "y": 307,
+   "w": 118,
+   "h": 38
+  }
+ },
+ "depois1": {
+  "rota": "MatchAfter",
+  "texto": "Placar confirmado · 6-4 · 7-5 · Arena Pé na Areia | 3 toques sobre o jogo | 1. O jogo foi pra valer? | Pra valer | Foi mais treino | 2. Como foi o nível do jogo? | Fácil demais | Equilibrado | Difícil demais | 3. Em que categoria seus adversários jogaram hoje? | Bruno Lima | adversário | Iniciante | D | C | B | A | Pro | Camila Reis | adversária | Iniciante | D | C | B | A | Pro | Anônimo. Ninguém vê o que você respondeu. | Enviar | Pular",
+  "rects": {
+   "match.header.leading": {
+    "x": 16,
+    "y": 58,
+    "w": 44,
+    "h": 44
+   },
+   "match.after.steps": {
+    "x": 294,
+    "y": 78,
+    "w": 92,
+    "h": 4
+   },
+   "match.after.headline": {
+    "x": 16,
+    "y": 120,
+    "w": 370,
+    "h": 17
+   },
+   "match.after.title": {
+    "x": 16,
+    "y": 141,
+    "w": 370,
+    "h": 26
+   },
+   "match.after.questions": {
+    "x": 16,
+    "y": 183,
+    "w": 370,
+    "h": 425
+   },
+   "match.after.real": {
+    "x": 16,
+    "y": 211,
+    "w": 370,
+    "h": 46
+   },
+   "match.after.real.real": {
+    "x": 20,
+    "y": 215,
+    "w": 179,
+    "h": 38
+   },
+   "match.after.real.training": {
+    "x": 203,
+    "y": 215,
+    "w": 179,
+    "h": 38
+   },
+   "match.after.level": {
+    "x": 16,
+    "y": 303,
+    "w": 370,
+    "h": 46
+   },
+   "match.after.level.easy": {
+    "x": 20,
+    "y": 307,
+    "w": 118,
+    "h": 38
+   },
+   "match.after.level.balanced": {
+    "x": 142,
+    "y": 307,
+    "w": 118,
+    "h": 38
+   },
+   "match.after.level.hard": {
+    "x": 264,
+    "y": 307,
+    "w": 118,
+    "h": 38
+   },
+   "match.after.opponent.665000000000000000000103": {
+    "x": 16,
+    "y": 399,
+    "w": 370,
+    "h": 81
+   },
+   "match.after.category.665000000000000000000103.Iniciante": {
+    "x": 16,
+    "y": 444,
+    "w": 81.5,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.D": {
+    "x": 105.5,
+    "y": 444,
+    "w": 38.9,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.C": {
+    "x": 152.3,
+    "y": 444,
+    "w": 39,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.B": {
+    "x": 199.3,
+    "y": 444,
+    "w": 38.3,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.A": {
+    "x": 245.6,
+    "y": 444,
+    "w": 37.7,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.Pro": {
+    "x": 291.3,
+    "y": 444,
+    "w": 49.5,
+    "h": 36
+   },
+   "match.after.opponent.665000000000000000000104": {
+    "x": 16,
+    "y": 492,
+    "w": 370,
+    "h": 81
+   },
+   "match.after.category.665000000000000000000104.Iniciante": {
+    "x": 16,
+    "y": 537,
+    "w": 81.5,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.D": {
+    "x": 105.5,
+    "y": 537,
+    "w": 38.9,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.C": {
+    "x": 152.3,
+    "y": 537,
+    "w": 39,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.B": {
+    "x": 199.3,
+    "y": 537,
+    "w": 38.3,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.A": {
+    "x": 245.6,
+    "y": 537,
+    "w": 37.7,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.Pro": {
+    "x": 291.3,
+    "y": 537,
+    "w": 49.5,
+    "h": 36
+   },
+   "match.after.send": {
+    "x": 16,
+    "y": 736,
+    "w": 370,
+    "h": 54
+   },
+   "match.after.skip": {
+    "x": 173,
+    "y": 796,
+    "w": 56,
+    "h": 44
+   }
+  }
+ },
+ "depois2": {
+  "rota": "MatchAfter",
+  "texto": "Placar confirmado · 6-4 · 7-5 · Arena Pé na Areia | 3 toques sobre o jogo | 1. O jogo foi pra valer? | Pra valer | Foi mais treino | 2. Como foi o nível do jogo? | Fácil demais | Equilibrado | Difícil demais | 3. Em que categoria seus adversários jogaram hoje? | Bruno Lima | adversário | Iniciante | D | C | B | A | Pro | Camila Reis | adversária | Iniciante | D | C | B | A | Pro | Anônimo. Ninguém vê o que você respondeu. | Enviar | Pular",
+  "rects": {
+   "match.header.leading": {
+    "x": 16,
+    "y": 58,
+    "w": 44,
+    "h": 44
+   },
+   "match.after.steps": {
+    "x": 294,
+    "y": 78,
+    "w": 92,
+    "h": 4
+   },
+   "match.after.headline": {
+    "x": 16,
+    "y": 120,
+    "w": 370,
+    "h": 17
+   },
+   "match.after.title": {
+    "x": 16,
+    "y": 141,
+    "w": 370,
+    "h": 26
+   },
+   "match.after.questions": {
+    "x": 16,
+    "y": 183,
+    "w": 370,
+    "h": 425
+   },
+   "match.after.real": {
+    "x": 16,
+    "y": 211,
+    "w": 370,
+    "h": 46
+   },
+   "match.after.real.real": {
+    "x": 20,
+    "y": 215,
+    "w": 179,
+    "h": 38
+   },
+   "match.after.real.training": {
+    "x": 203,
+    "y": 215,
+    "w": 179,
+    "h": 38
+   },
+   "match.after.level": {
+    "x": 16,
+    "y": 303,
+    "w": 370,
+    "h": 46
+   },
+   "match.after.level.easy": {
+    "x": 20,
+    "y": 307,
+    "w": 118,
+    "h": 38
+   },
+   "match.after.level.balanced": {
+    "x": 142,
+    "y": 307,
+    "w": 118,
+    "h": 38
+   },
+   "match.after.level.hard": {
+    "x": 264,
+    "y": 307,
+    "w": 118,
+    "h": 38
+   },
+   "match.after.opponent.665000000000000000000103": {
+    "x": 16,
+    "y": 399,
+    "w": 370,
+    "h": 81
+   },
+   "match.after.category.665000000000000000000103.Iniciante": {
+    "x": 16,
+    "y": 444,
+    "w": 81.5,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.D": {
+    "x": 105.5,
+    "y": 444,
+    "w": 38.9,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.C": {
+    "x": 152.3,
+    "y": 444,
+    "w": 39,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.B": {
+    "x": 199.3,
+    "y": 444,
+    "w": 38.3,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.A": {
+    "x": 245.6,
+    "y": 444,
+    "w": 37.7,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.Pro": {
+    "x": 291.3,
+    "y": 444,
+    "w": 49.5,
+    "h": 36
+   },
+   "match.after.opponent.665000000000000000000104": {
+    "x": 16,
+    "y": 492,
+    "w": 370,
+    "h": 81
+   },
+   "match.after.category.665000000000000000000104.Iniciante": {
+    "x": 16,
+    "y": 537,
+    "w": 81.5,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.D": {
+    "x": 105.5,
+    "y": 537,
+    "w": 38.9,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.C": {
+    "x": 152.3,
+    "y": 537,
+    "w": 39,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.B": {
+    "x": 199.3,
+    "y": 537,
+    "w": 38.3,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.A": {
+    "x": 245.6,
+    "y": 537,
+    "w": 37.7,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.Pro": {
+    "x": 291.3,
+    "y": 537,
+    "w": 49.5,
+    "h": 36
+   },
+   "match.after.send": {
+    "x": 16,
+    "y": 736,
+    "w": 370,
+    "h": 54
+   },
+   "match.after.skip": {
+    "x": 173,
+    "y": 796,
+    "w": 56,
+    "h": 44
+   }
+  }
+ },
+ "depois3": {
+  "rota": "MatchAfter",
+  "texto": "Placar confirmado · 6-4 · 7-5 · Arena Pé na Areia | 3 toques sobre o jogo | 1. O jogo foi pra valer? | Pra valer | Foi mais treino | 2. Como foi o nível do jogo? | Fácil demais | Equilibrado | Difícil demais | 3. Em que categoria seus adversários jogaram hoje? | Bruno Lima | adversário | Iniciante | D | C | B | A | Pro | Camila Reis | adversária | Iniciante | D | C | B | A | Pro | Anônimo. Ninguém vê o que você respondeu. | Enviar | Pular",
+  "rects": {
+   "match.header.leading": {
+    "x": 16,
+    "y": 58,
+    "w": 44,
+    "h": 44
+   },
+   "match.after.steps": {
+    "x": 294,
+    "y": 78,
+    "w": 92,
+    "h": 4
+   },
+   "match.after.headline": {
+    "x": 16,
+    "y": 120,
+    "w": 370,
+    "h": 17
+   },
+   "match.after.title": {
+    "x": 16,
+    "y": 141,
+    "w": 370,
+    "h": 26
+   },
+   "match.after.questions": {
+    "x": 16,
+    "y": 183,
+    "w": 370,
+    "h": 425
+   },
+   "match.after.real": {
+    "x": 16,
+    "y": 211,
+    "w": 370,
+    "h": 46
+   },
+   "match.after.real.real": {
+    "x": 20,
+    "y": 215,
+    "w": 179,
+    "h": 38
+   },
+   "match.after.real.training": {
+    "x": 203,
+    "y": 215,
+    "w": 179,
+    "h": 38
+   },
+   "match.after.level": {
+    "x": 16,
+    "y": 303,
+    "w": 370,
+    "h": 46
+   },
+   "match.after.level.easy": {
+    "x": 20,
+    "y": 307,
+    "w": 118,
+    "h": 38
+   },
+   "match.after.level.balanced": {
+    "x": 142,
+    "y": 307,
+    "w": 118,
+    "h": 38
+   },
+   "match.after.level.hard": {
+    "x": 264,
+    "y": 307,
+    "w": 118,
+    "h": 38
+   },
+   "match.after.opponent.665000000000000000000103": {
+    "x": 16,
+    "y": 399,
+    "w": 370,
+    "h": 81
+   },
+   "match.after.category.665000000000000000000103.Iniciante": {
+    "x": 16,
+    "y": 444,
+    "w": 81.5,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.D": {
+    "x": 105.5,
+    "y": 444,
+    "w": 38.9,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.C": {
+    "x": 152.3,
+    "y": 444,
+    "w": 39,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.B": {
+    "x": 199.3,
+    "y": 444,
+    "w": 38.3,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.A": {
+    "x": 245.6,
+    "y": 444,
+    "w": 37.7,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.Pro": {
+    "x": 291.3,
+    "y": 444,
+    "w": 49.5,
+    "h": 36
+   },
+   "match.after.opponent.665000000000000000000104": {
+    "x": 16,
+    "y": 492,
+    "w": 370,
+    "h": 81
+   },
+   "match.after.category.665000000000000000000104.Iniciante": {
+    "x": 16,
+    "y": 537,
+    "w": 81.5,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.D": {
+    "x": 105.5,
+    "y": 537,
+    "w": 38.9,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.C": {
+    "x": 152.3,
+    "y": 537,
+    "w": 39,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.B": {
+    "x": 199.3,
+    "y": 537,
+    "w": 38.3,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.A": {
+    "x": 245.6,
+    "y": 537,
+    "w": 37.7,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.Pro": {
+    "x": 291.3,
+    "y": 537,
+    "w": 49.5,
+    "h": 36
+   },
+   "match.after.send": {
+    "x": 16,
+    "y": 736,
+    "w": 370,
+    "h": 54
+   },
+   "match.after.skip": {
+    "x": 173,
+    "y": 796,
+    "w": 56,
+    "h": 44
+   }
+  }
+ },
+ "depois4": {
+  "rota": "MatchAfter",
+  "texto": "Placar confirmado · 6-4 · 7-5 · Arena Pé na Areia | 3 toques sobre o jogo | 1. O jogo foi pra valer? | Pra valer | Foi mais treino | 2. Como foi o nível do jogo? | Fácil demais | Equilibrado | Difícil demais | 3. Em que categoria seus adversários jogaram hoje? | Bruno Lima | adversário | Iniciante | D | C | B | A | Pro | Camila Reis | adversária | Iniciante | D | C | B | A | Pro | Anônimo. Ninguém vê o que você respondeu. | Enviar | Pular",
+  "rects": {
+   "match.header.leading": {
+    "x": 16,
+    "y": 58,
+    "w": 44,
+    "h": 44
+   },
+   "match.after.steps": {
+    "x": 294,
+    "y": 78,
+    "w": 92,
+    "h": 4
+   },
+   "match.after.headline": {
+    "x": 16,
+    "y": 120,
+    "w": 370,
+    "h": 17
+   },
+   "match.after.title": {
+    "x": 16,
+    "y": 141,
+    "w": 370,
+    "h": 26
+   },
+   "match.after.questions": {
+    "x": 16,
+    "y": 183,
+    "w": 370,
+    "h": 425
+   },
+   "match.after.real": {
+    "x": 16,
+    "y": 211,
+    "w": 370,
+    "h": 46
+   },
+   "match.after.real.real": {
+    "x": 20,
+    "y": 215,
+    "w": 179,
+    "h": 38
+   },
+   "match.after.real.training": {
+    "x": 203,
+    "y": 215,
+    "w": 179,
+    "h": 38
+   },
+   "match.after.level": {
+    "x": 16,
+    "y": 303,
+    "w": 370,
+    "h": 46
+   },
+   "match.after.level.easy": {
+    "x": 20,
+    "y": 307,
+    "w": 118,
+    "h": 38
+   },
+   "match.after.level.balanced": {
+    "x": 142,
+    "y": 307,
+    "w": 118,
+    "h": 38
+   },
+   "match.after.level.hard": {
+    "x": 264,
+    "y": 307,
+    "w": 118,
+    "h": 38
+   },
+   "match.after.opponent.665000000000000000000103": {
+    "x": 16,
+    "y": 399,
+    "w": 370,
+    "h": 81
+   },
+   "match.after.category.665000000000000000000103.Iniciante": {
+    "x": 16,
+    "y": 444,
+    "w": 81.5,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.D": {
+    "x": 105.5,
+    "y": 444,
+    "w": 38.9,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.C": {
+    "x": 152.3,
+    "y": 444,
+    "w": 39,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.B": {
+    "x": 199.3,
+    "y": 444,
+    "w": 38.3,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.A": {
+    "x": 245.6,
+    "y": 444,
+    "w": 37.7,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000103.Pro": {
+    "x": 291.3,
+    "y": 444,
+    "w": 49.5,
+    "h": 36
+   },
+   "match.after.opponent.665000000000000000000104": {
+    "x": 16,
+    "y": 492,
+    "w": 370,
+    "h": 81
+   },
+   "match.after.category.665000000000000000000104.Iniciante": {
+    "x": 16,
+    "y": 537,
+    "w": 81.5,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.D": {
+    "x": 105.5,
+    "y": 537,
+    "w": 38.9,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.C": {
+    "x": 152.3,
+    "y": 537,
+    "w": 39,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.B": {
+    "x": 199.3,
+    "y": 537,
+    "w": 38.3,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.A": {
+    "x": 245.6,
+    "y": 537,
+    "w": 37.7,
+    "h": 36
+   },
+   "match.after.category.665000000000000000000104.Pro": {
+    "x": 291.3,
+    "y": 537,
+    "w": 49.5,
+    "h": 36
+   },
+   "match.after.send": {
+    "x": 16,
+    "y": 736,
+    "w": 370,
+    "h": 54
+   },
+   "match.after.skip": {
+    "x": 173,
+    "y": 796,
+    "w": 56,
+    "h": 44
+   }
+  }
+ },
+ "pontos": [
+  {
+   "x": 79.99,
+   "y": 380.16,
+   "w": 7,
+   "bg": "rgb(255, 255, 255)"
+  },
+  {
+   "x": 89.99,
+   "y": 380.16,
+   "w": 7,
+   "bg": "rgb(255, 255, 255)"
+  },
+  {
+   "x": 99.99,
+   "y": 380.16,
+   "w": 7,
+   "bg": "rgb(255, 255, 255)"
+  },
+  {
+   "x": 109.99,
+   "y": 380.16,
+   "w": 7,
+   "bg": "rgba(255, 255, 255, 0.25)"
+  }
+ ],
+ "fechado2": {
+  "rota": "MatchLobby",
+  "texto": "Jogo fechado! | Arena Pé na Areia · hoje 19:00 · Quadra 2 | Av. da Praia, 100 · Ponta da Praia | Arena Pé na Areia | Maps | Waze | Hoje, 19:00 às 20:30 | Quadra 2 · reservada | Reserva no app | Falar com a arena | Como foi o jogo? | Abrir chat do jogo | Sair do jogo",
+  "rects": {
+   "match.closed.close": {
+    "x": 342,
+    "y": 58,
+    "w": 44,
+    "h": 44
+   },
+   "match.closed": {
+    "x": 16,
+    "y": 128,
+    "w": 370,
+    "h": 233
+   },
+   "match.closed.maps": {
+    "x": 236.2,
+    "y": 403,
+    "w": 62.6,
+    "h": 38
+   },
+   "match.closed.waze": {
+    "x": 306.9,
+    "y": 403,
+    "w": 64.1,
+    "h": 38
+   },
+   "match.closed.court": {
+    "x": 31,
+    "y": 510,
+    "w": 340,
+    "h": 50
+   },
+   "match.closed.talk": {
+    "x": 31,
+    "y": 560,
+    "w": 340,
+    "h": 50
+   },
+   "match.closed.after": {
+    "x": 16,
+    "y": 676,
+    "w": 370,
+    "h": 54
+   },
+   "match.closed.chat": {
+    "x": 16,
+    "y": 736,
+    "w": 370,
+    "h": 54
+   },
+   "match.closed.leave": {
+    "x": 152.3,
+    "y": 796,
+    "w": 97.5,
+    "h": 44
+   }
+  }
+ }
+}

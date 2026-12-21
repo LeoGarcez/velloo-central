@@ -1,0 +1,330 @@
+{
+ "inicio": {
+  "rota": "Now",
+  "rects": {
+   "torneio": null,
+   "texto": null,
+   "cartao": null
+  },
+  "adj": []
+ },
+ "torneio-0": {
+  "rota": "TournamentDetail",
+  "rects": {
+   "share": {
+    "x": 290,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "abaInscricoes": {
+    "x": 123,
+    "y": 146,
+    "w": 68,
+    "h": 20
+   },
+   "botaoShare": {
+    "x": 20,
+    "y": 726,
+    "w": 362,
+    "h": 52
+   }
+  },
+  "adj": [
+   "Toque pra gerar a chave, publicar os jog: 14→12.5",
+   "Chave eliminatória · Duplas · Misto: 14→11.75"
+  ]
+ },
+ "torneio-0-fim": {
+  "rota": "TournamentDetail",
+  "rects": {
+   "botaoShare": {
+    "x": 20,
+    "y": 726,
+    "w": 362,
+    "h": 52
+   }
+  },
+  "adj": []
+ },
+ "inscricoes-0": {
+  "rota": "TournamentDetail",
+  "rects": {},
+  "adj": []
+ },
+ "torneio-1": {
+  "rota": "TournamentDetail",
+  "rects": {
+   "share": {
+    "x": 290,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   },
+   "abaInscricoes": {
+    "x": 123,
+    "y": 146,
+    "w": 68,
+    "h": 20
+   },
+   "botaoShare": {
+    "x": 20,
+    "y": 726,
+    "w": 362,
+    "h": 52
+   }
+  },
+  "adj": [
+   "Toque pra gerar a chave, publicar os jog: 14→12.5",
+   "Chave eliminatória · Duplas · Misto: 14→11.75"
+  ]
+ },
+ "torneio-1-fim": {
+  "rota": "TournamentDetail",
+  "rects": {
+   "botaoShare": {
+    "x": 20,
+    "y": 726,
+    "w": 362,
+    "h": 52
+   }
+  },
+  "adj": []
+ },
+ "inscricoes-1": {
+  "rota": "TournamentDetail",
+  "rects": {},
+  "adj": [
+   "Bia Ferreira e Lucas Almeida: 16→14"
+  ]
+ },
+ "agora": {
+  "rota": "Now",
+  "rects": {
+   "eventos": {
+    "x": 259,
+    "y": 816,
+    "w": 44,
+    "h": 16
+   }
+  },
+  "adj": []
+ },
+ "eventos": {
+  "rota": "Events",
+  "rects": {
+   "novo": {
+    "x": 130,
+    "y": 494,
+    "w": 142,
+    "h": 44
+   },
+   "mais": {
+    "x": 130.109375,
+    "y": 494,
+    "w": 141.765625,
+    "h": 44
+   },
+   "aba": {
+    "x": 259.296875,
+    "y": 816,
+    "w": 44.125,
+    "h": 16
+   }
+  },
+  "adj": []
+ },
+ "esporte": {
+  "rota": "TournamentKind",
+  "rects": {
+   "bt": {
+    "x": 20,
+    "y": 369,
+    "w": 362,
+    "h": 94
+   },
+   "titulo": {
+    "x": 20,
+    "y": 142,
+    "w": 362,
+    "h": 25
+   }
+  },
+  "adj": []
+ },
+ "formato": {
+  "rota": "TournamentKind",
+  "rects": {
+   "campeonato": {
+    "x": 20,
+    "y": 377,
+    "w": 362,
+    "h": 94
+   },
+   "titulo": {
+    "x": 20,
+    "y": 186,
+    "w": 362,
+    "h": 25
+   }
+  },
+  "adj": []
+ },
+ "criar-1a": {
+  "rota": "CreateTournament",
+  "rects": {
+   "nome": {
+    "x": 20,
+    "y": 390,
+    "w": 362,
+    "h": 20
+   },
+   "continuar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   }
+  },
+  "adj": []
+ },
+ "criar-1b": {
+  "rota": "CreateTournament",
+  "rects": {},
+  "adj": []
+ },
+ "criar-1c": {
+  "rota": "CreateTournament",
+  "rects": {
+   "nome": {
+    "x": 20,
+    "y": 390,
+    "w": 362,
+    "h": 20
+   },
+   "continuar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   }
+  },
+  "adj": []
+ },
+ "criar-1": {
+  "rota": "CreateTournament",
+  "rects": {
+   "nome": {
+    "x": 20,
+    "y": 390,
+    "w": 362,
+    "h": 20
+   },
+   "continuar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   }
+  },
+  "adj": []
+ },
+ "criar-2": {
+  "rota": "CreateTournament",
+  "rects": {
+   "aberta": {
+    "x": 20,
+    "y": 324,
+    "w": 362,
+    "h": 72
+   },
+   "continuar": {
+    "x": 185,
+    "y": 788,
+    "w": 197,
+    "h": 52
+   }
+  },
+  "adj": [
+   "O preço muda por lote: pela ordem de che: 12→9.5"
+  ]
+ },
+ "criar-2b": {
+  "rota": "CreateTournament",
+  "rects": {
+   "aberta": {
+    "x": 20,
+    "y": 324,
+    "w": 362,
+    "h": 72
+   },
+   "continuar": {
+    "x": 185,
+    "y": 788,
+    "w": 197,
+    "h": 52
+   }
+  },
+  "adj": []
+ },
+ "criar-3": {
+  "rota": "CreateTournament",
+  "rects": {
+   "continuar": {
+    "x": 185,
+    "y": 788,
+    "w": 197,
+    "h": 52
+   }
+  },
+  "adj": []
+ },
+ "criar-4": {
+  "rota": "CreateTournament",
+  "rects": {
+   "criar": {
+    "x": 185,
+    "y": 788,
+    "w": 197,
+    "h": 52
+   }
+  },
+  "adj": [
+   "Criar campeonato: 18→17.75"
+  ]
+ },
+ "inscricoes-0-todos": {
+  "rota": "TournamentDetail",
+  "rects": {
+   "chip": {
+    "x": 135,
+    "y": 190,
+    "w": 87,
+    "h": 38
+   },
+   "dupla": null
+  },
+  "adj": []
+ },
+ "inscricoes-1-todos": {
+  "rota": "TournamentDetail",
+  "rects": {
+   "chip": {
+    "x": 149,
+    "y": 190,
+    "w": 83,
+    "h": 38
+   },
+   "dupla": {
+    "x": 20,
+    "y": 310,
+    "w": 362,
+    "h": 76,
+    "t": "Bia Ferreira e Lucas Almeida"
+   }
+  },
+  "adj": [
+   "Bia Ferreira e Lucas Almeida: 16→14"
+  ]
+ }
+}

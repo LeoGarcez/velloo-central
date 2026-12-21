@@ -1,0 +1,530 @@
+{
+ "etapa1": {
+  "rota": {
+   "name": "ArenaClaimAbout"
+  },
+  "rects": {
+   "etapa": {
+    "x": 20,
+    "y": 126,
+    "w": 362,
+    "h": 20
+   },
+   "titulo": {
+    "x": 20,
+    "y": 152,
+    "w": 362,
+    "h": 25
+   },
+   "gratis": {
+    "x": 20,
+    "y": 183,
+    "w": 362,
+    "h": 48
+   },
+   "cartao": {
+    "x": 20,
+    "y": 275,
+    "w": 362,
+    "h": 86
+   },
+   "continuar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   }
+  }
+ },
+ "etapa1-fim": {
+  "rota": {
+   "name": "ArenaClaimAbout"
+  },
+  "rects": {
+   "assistente": {
+    "x": 20,
+    "y": 529,
+    "w": 362,
+    "h": 84
+   },
+   "nome": {
+    "x": 37,
+    "y": 213,
+    "w": 328,
+    "h": 20
+   },
+   "papel": {
+    "x": 37,
+    "y": 297,
+    "w": 328,
+    "h": 20
+   },
+   "email": {
+    "x": 37,
+    "y": 381,
+    "w": 328,
+    "h": 20
+   },
+   "continuar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   },
+   "campos": [
+    {
+     "x": 37,
+     "y": 239,
+     "w": 328,
+     "h": 46,
+     "ph": "Nome e sobrenome",
+     "v": "Carla Mendes"
+    },
+    {
+     "x": 37,
+     "y": 407,
+     "w": 328,
+     "h": 46,
+     "ph": "voce@suaarena.com.br",
+     "v": "carla@arenapenaareiasantos.com.br"
+    }
+   ]
+  }
+ },
+ "vel-0": {
+  "rota": {
+   "name": "ArenaClaimVel"
+  },
+  "rects": {
+   "campos": [
+    {
+     "x": 20,
+     "y": 770,
+     "w": 310,
+     "h": 70,
+     "ph": "Escreva ou cole um link",
+     "v": ""
+    }
+   ]
+  }
+ },
+ "vel-1-link": {
+  "rota": {
+   "name": "ArenaClaimVel"
+  },
+  "rects": {
+   "campos": [
+    {
+     "x": 20,
+     "y": 770,
+     "w": 310,
+     "h": 70,
+     "ph": "Escreva ou cole um link",
+     "v": "arenapenaareiasantos.com.br"
+    }
+   ],
+   "enviar": {
+    "x": 338,
+    "y": 796,
+    "w": 44,
+    "h": 44
+   }
+  }
+ },
+ "vel-1b-digitando": {
+  "rota": {
+   "name": "ArenaClaimVel"
+  },
+  "rects": {
+   "link": {
+    "x": 164.8,
+    "y": 350,
+    "w": 204.3,
+    "h": 24
+   },
+   "digitando": {
+    "x": 33,
+    "y": 400,
+    "w": 74,
+    "h": 24
+   }
+  }
+ },
+ "vel-2-resumo": {
+  "rota": {
+   "name": "ArenaClaimVel"
+  },
+  "rects": {
+   "cartao": {
+    "x": 20,
+    "y": 347,
+    "w": 362,
+    "h": 284,
+    "raio": 22
+   },
+   "titulo": {
+    "x": 33,
+    "y": 357,
+    "w": 154.8,
+    "h": 20
+   },
+   "fala": {
+    "x": 33,
+    "y": 208,
+    "w": 281.7,
+    "h": 72
+   },
+   "esporte": {
+    "x": 33,
+    "y": 395,
+    "w": 48,
+    "h": 20
+   },
+   "quadras": {
+    "x": 33,
+    "y": 432,
+    "w": 51.3,
+    "h": 20
+   },
+   "horarios": {
+    "x": 33,
+    "y": 469,
+    "w": 50.3,
+    "h": 80
+   },
+   "duracao": {
+    "x": 33,
+    "y": 566,
+    "w": 50.9,
+    "h": 20
+   },
+   "agoraNao": {
+    "x": 285.6,
+    "y": 711,
+    "w": 96.4,
+    "h": 38
+   },
+   "link": {
+    "x": 205.8,
+    "y": 359,
+    "w": 153.2,
+    "h": 16
+   }
+  }
+ },
+ "vel-3-pronto": {
+  "rota": {
+   "name": "ArenaClaimVel"
+  },
+  "rects": {
+   "pronto": {
+    "x": 33,
+    "y": 709,
+    "w": 281.7,
+    "h": 48
+   },
+   "continuar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   },
+   "cartao": {
+    "x": 20,
+    "y": 334,
+    "w": 362,
+    "h": 284,
+    "raio": 22
+   }
+  }
+ },
+ "etapa3": {
+  "rota": {
+   "name": "ArenaClaimProof"
+  },
+  "rects": {
+   "etapa": {
+    "x": 20,
+    "y": 126,
+    "w": 362,
+    "h": 20
+   },
+   "titulo": {
+    "x": 20,
+    "y": 152,
+    "w": 362,
+    "h": 25
+   },
+   "mandar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   }
+  }
+ },
+ "codigo-0": {
+  "rota": {
+   "name": "ArenaClaimProof"
+  },
+  "rects": {
+   "campo": {
+    "x": 20,
+    "y": 387,
+    "w": 362,
+    "h": 160
+   },
+   "campos": [
+    {
+     "x": 37,
+     "y": 430,
+     "w": 328,
+     "h": 46,
+     "ph": "",
+     "v": ""
+    }
+   ]
+  }
+ },
+ "codigo-1": {
+  "rota": {
+   "name": "ArenaClaimProof"
+  },
+  "rects": {}
+ },
+ "codigo-2": {
+  "rota": {
+   "name": "ArenaClaimProof"
+  },
+  "rects": {}
+ },
+ "codigo-3": {
+  "rota": {
+   "name": "ArenaClaimProof"
+  },
+  "rects": {}
+ },
+ "codigo-4": {
+  "rota": {
+   "name": "ArenaClaimProof"
+  },
+  "rects": {}
+ },
+ "codigo-5": {
+  "rota": {
+   "name": "ArenaClaimProof"
+  },
+  "rects": {
+   "campos": [
+    {
+     "x": 37,
+     "y": 430,
+     "w": 328,
+     "h": 46,
+     "ph": "",
+     "v": "12345"
+    }
+   ]
+  }
+ },
+ "codigo-6": {
+  "rota": {
+   "name": "ArenaClaimProof"
+  },
+  "rects": {
+   "campos": [
+    {
+     "x": 37,
+     "y": 430,
+     "w": 328,
+     "h": 46,
+     "ph": "",
+     "v": "123456"
+    }
+   ]
+  }
+ },
+ "senha-0": {
+  "rota": {
+   "name": "ArenaClaimPassword"
+  },
+  "rects": {
+   "titulo": {
+    "x": 20,
+    "y": 176,
+    "w": 362,
+    "h": 25
+   },
+   "senha": {
+    "x": 20,
+    "y": 435,
+    "w": 362,
+    "h": 20
+   },
+   "repetir": {
+    "x": 20,
+    "y": 521,
+    "w": 362,
+    "h": 20
+   },
+   "criar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   },
+   "campos": [
+    {
+     "x": 21,
+     "y": 462,
+     "w": 316,
+     "h": 44,
+     "ph": "Pelo menos 8 caracteres",
+     "v": ""
+    },
+    {
+     "x": 21,
+     "y": 548,
+     "w": 316,
+     "h": 44,
+     "ph": "A mesma senha",
+     "v": ""
+    }
+   ]
+  }
+ },
+ "senha-1": {
+  "rota": {
+   "name": "ArenaClaimPassword"
+  },
+  "rects": {
+   "campos": [
+    {
+     "x": 21,
+     "y": 462,
+     "w": 316,
+     "h": 44,
+     "ph": "Pelo menos 8 caracteres",
+     "v": "•••••••••••••"
+    },
+    {
+     "x": 21,
+     "y": 548,
+     "w": 316,
+     "h": 44,
+     "ph": "A mesma senha",
+     "v": ""
+    }
+   ]
+  }
+ },
+ "senha-2": {
+  "rota": {
+   "name": "ArenaClaimPassword"
+  },
+  "rects": {
+   "campos": [
+    {
+     "x": 21,
+     "y": 462,
+     "w": 316,
+     "h": 44,
+     "ph": "Pelo menos 8 caracteres",
+     "v": "•••••••••••••"
+    },
+    {
+     "x": 21,
+     "y": 548,
+     "w": 316,
+     "h": 44,
+     "ph": "A mesma senha",
+     "v": "•••••••••••••"
+    }
+   ],
+   "criar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   }
+  }
+ },
+ "pronto": {
+  "rota": {
+   "name": "ArenaClaimDone"
+  },
+  "rects": {
+   "titulo": {
+    "x": 20,
+    "y": 126,
+    "w": 362,
+    "h": 28
+   },
+   "gratis": {
+    "x": 20,
+    "y": 160,
+    "w": 362,
+    "h": 72
+   },
+   "aviso": {
+    "x": 58,
+    "y": 628,
+    "w": 312,
+    "h": 60
+   },
+   "abrir": {
+    "x": 37,
+    "y": 362,
+    "w": 328,
+    "h": 52
+   },
+   "voltar": {
+    "x": 20,
+    "y": 788,
+    "w": 362,
+    "h": 52
+   },
+   "celular": {
+    "x": 20,
+    "y": 246,
+    "w": 362,
+    "h": 185
+   }
+  }
+ },
+ "arena": {
+  "rota": {
+   "name": "ProfileArena",
+   "params": {
+    "gymId": "66a000000000000000000001"
+   }
+  },
+  "rects": {
+   "nome": {
+    "x": 37,
+    "y": 261,
+    "w": 177,
+    "h": 28
+   },
+   "selo": {
+    "x": 137.7,
+    "y": 212,
+    "w": 119.3,
+    "h": 24
+   },
+   "reservar": {
+    "x": 37,
+    "y": 527,
+    "w": 158,
+    "h": 48
+   },
+   "preco": null,
+   "compartilhar": {
+    "x": 342,
+    "y": 70,
+    "w": 40,
+    "h": 40
+   }
+  }
+ }
+}
