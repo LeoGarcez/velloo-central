@@ -1,0 +1,186 @@
+{
+ "jogo": {
+  "reset": {
+   "x": 86.1,
+   "y": 305,
+   "w": 62.5,
+   "h": 16
+  },
+  "titulo": {
+   "x": 37,
+   "y": 262,
+   "w": 265.5,
+   "h": 16
+  },
+  "melhor": {
+   "x": 251,
+   "y": 302,
+   "w": 114,
+   "h": 21
+  },
+  "duracao": {
+   "x": 37,
+   "y": 623,
+   "w": 43,
+   "h": 16
+  }
+ },
+ "jogoPe": {
+  "botao": {
+   "x": 121.5,
+   "y": 787,
+   "w": 187.1,
+   "h": 26
+  }
+ },
+ "rota": "ShareGame",
+ "story": {
+  "Seu story": {
+   "x": 66,
+   "y": 66,
+   "w": 208,
+   "h": 20
+  },
+  "área do Instagram": {
+   "x": 154.2,
+   "y": 149.6,
+   "w": 93.5,
+   "h": 16
+  },
+  "Arraste, pince e gire": {
+   "x": 155.5,
+   "y": 211.2,
+   "w": 108.1,
+   "h": 16
+  },
+  "Resumo": {
+   "x": 33,
+   "y": 669,
+   "w": 44.6,
+   "h": 16
+  },
+  "Placar": {
+   "x": 109.6,
+   "y": 669,
+   "w": 34.1,
+   "h": 16
+  },
+  "Golpes": null,
+  "Batimentos": {
+   "x": 303.4,
+   "y": 669,
+   "w": 64.7,
+   "h": 16
+  },
+  "Movimento": {
+   "x": 400.1,
+   "y": 669,
+   "w": 62.3,
+   "h": 16
+  },
+  "Três dados": {
+   "x": 95.7,
+   "y": 744,
+   "w": 59.1,
+   "h": 16
+  },
+  "Linha": {
+   "x": 262,
+   "y": 744,
+   "w": 29.5,
+   "h": 16
+  },
+  "Abrir no Instagram": {
+   "x": 146.6,
+   "y": 801,
+   "w": 138.8,
+   "h": 24
+  },
+  "RESET MÉDIO": null,
+  "EM QUADRA": null,
+  "KCAL": null
+ },
+ "storyFoto": {
+  "área do Instagram": {
+   "x": 154.2,
+   "y": 149.6,
+   "w": 93.5,
+   "h": 16
+  },
+  "RESET MÉDIO": null,
+  "EM QUADRA": null,
+  "KCAL": null,
+  "Abrir no Instagram": {
+   "x": 146.6,
+   "y": 801,
+   "w": 138.8,
+   "h": 24
+  },
+  "Três dados": {
+   "x": 95.7,
+   "y": 744,
+   "w": 59.1,
+   "h": 16
+  },
+  "Linha": {
+   "x": 262,
+   "y": 744,
+   "w": 29.5,
+   "h": 16
+  }
+ },
+ "textos": [
+  "BEACH",
+  "TENNIS",
+  "1h18",
+  "EM QUADRA",
+  "512",
+  "KCAL",
+  "9 s",
+  "RESET",
+  "BEACH",
+  "TENNIS",
+  "1h18",
+  "EM QUADRA",
+  "512",
+  "KCAL",
+  "9 s",
+  "RESET",
+  "Seu story",
+  "o sticker sai sem fundo",
+  "BEACH",
+  "TENNIS",
+  "1h18",
+  "EM QUADRA",
+  "512",
+  "KCAL",
+  "9 s",
+  "RESET",
+  "área do Instagram",
+  "área do Instagram",
+  "Arraste, pince e gire",
+  "Resumo",
+  "Placar",
+  "Golpes",
+  "Ralis",
+  "Batimentos",
+  "Movimento",
+  "Três dados",
+  "Linha",
+  "Abrir no Instagram"
+ ],
+ "semFixture": [
+  "/public/app-config",
+  "/challenges/quick",
+  "/me/reservations",
+  "/me/watch-inbox",
+  "/me/post-moments",
+  "/public/tournaments/my-matches",
+  "/me/tags/pending",
+  "/chat/rooms",
+  "/me/invoices",
+  "/me/vel/summary",
+  "/posts/user/665000000000000000000001"
+ ],
+ "erros": []
+}

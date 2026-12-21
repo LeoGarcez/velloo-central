@@ -15,7 +15,8 @@ Tudo aqui é **grátis**. Ferramenta paga (HeyGen, ElevenLabs, Higgsfield) só e
 | [`video/kit/`](kit/) | o **kit de motion** de dezembro (cópia de `~/velloo-pecas/dez07/kit` do Mac): CSS e JS do palco, título, câmera, aparelhos, relógio, fecho App/Club, efeitos sonoros (`som.mjs`), render de cinema, conferências. Manual completo em [`kit/LEIA.md`](kit/LEIA.md) (seções "Rodada 4" e "Rodada 6" são as atuais). O molde de peça nova é [`kit/molde5/`](kit/molde5/) |
 | [`video/ferramentas/`](ferramentas/) | os scripts das skills de vídeo: `decupar.py` (decupagem medida de referência), `compara.py` (referência × nosso), `corte.py` (corte de fala), `batida.py`/`ritmo.py` (BPM), `sfx.mjs` (efeitos para qualquer vídeo), `narrar.py` (voz Kokoro), `conferir.sh` (conferência final). Sem o `eleven.sh` (pago) |
 | [`video/piloto-e2-stickers/`](piloto-e2-stickers/) | o código do piloto da linguagem atual (`movimento.js`, `compositions/corpo.html`, `peca.css`, `cenas.js`, `som.json`). As imagens dele estão em `shots/` e `fotos/` |
-| [`video/shots/`](shots/) | as **capturas em camadas** do kit (`r4/`, `r5/`, `r6/`, 290 MB): telas do app com dados fictícios, fundos e recortes, com `meta.json` de medidas em pontos. São as que o `molde5` e o piloto usam (`shots/r4/...`, `shots/r5/fundo/...`) |
+| [`video/molde-g1-relogio/`](molde-g1-relogio/) | o código do **Reels do relógio de 30 s** (21/12): modelo de peça com **uma composição por cena**, os **aparelhos em 3D** (`assets/relogio3d`, `assets/celular3d`) e as telas do VellooWatch (`assets/w`). Leia o [`LEIA.md`](molde-g1-relogio/LEIA.md) dele |
+| [`video/shots/`](shots/) | as **capturas em camadas** do kit (`r4/`, `r5/`, `r6/`, 290 MB; e `g1/`, o fluxo do relógio no celular em 21/12: jogo com o Reset, "Seu story", stickers exportados): telas do app com dados fictícios, fundos e recortes, com `meta.json` de medidas em pontos. São as que o `molde5` e o piloto usam (`shots/r4/...`, `shots/r5/fundo/...`) |
 | [`video/fotos/`](fotos/) | as fotos **autorizadas** (Leo, 21/12/2026): o homem de costas (`r4-homem`, `avatar-lucas`, `atleta-costas-jose`), a Nay (`r4-nay*`, `atleta-marina*`, `jogadora-leo*`) e a jogadora ruiva (`a-avatar-bia`, `b-bia-rosto`, `jogadora-jose*`). Nenhuma outra pessoa real entra em peça |
 | [`video/exemplos/`](exemplos/) | quadros dos vídeos de dezembro (lista em [`LINGUAGEM.md`](LINGUAGEM.md) §8) |
 | [`../telas/`](../telas/) | **as telas** do App, do Club e do painel em imagem, com nome, como se chega e o que cada toque faz (`telas/app/CATALOGO.md`). É daqui que sai a tela que entra no vídeo |
@@ -122,7 +123,9 @@ convertidos para px do quadro).
 3. **Referência?** Decupe (§6) e escreva a receita no mesmo tempo dela.
 4. **Telas:** escolha as imagens em `telas/` e `componentes/`. Recorte e aproxime; nunca redesenhe. Se precisar de
    camada (fundo + conteúdo que rola) ou de captura em 6× para macro e ela não existir, peça ao Leo.
-5. **Montar:** primeiro ~8 s (piloto), depois o resto.
+5. **Montar o vídeo INTEIRO**, na duração pedida (Leo, 21/12: "quando eu peço um vídeo eu não quero piloto, quero tudo
+   completo"). Peça de 20 s ou mais: uma composição por cena, como o [`molde-g1-relogio/`](molde-g1-relogio/). Piloto só se
+   o Leo pedir, ou em lote de várias peças (a primeira inteira serve de piloto).
 6. **Conferir** (§7) e mandar a **prévia** com a folha de quadros. Peça do Club: o José aprova antes do final.
 7. **Som** (§8).
 8. **Final:** render de cinema (§9) e conferência de novo.

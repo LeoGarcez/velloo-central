@@ -37,6 +37,18 @@ o padrão delas (1920×1080, `npx hyperframes@latest`, música em todo filme, He
 
 ## 3. O que já derrubou vídeo (resumo; o detalhe está em `video/REGRAS.md`)
 
+- **Pedido de vídeo = vídeo COMPLETO na primeira entrega** (Leo, 21/12: "quando eu peço um vídeo eu não quero piloto,
+  quero tudo completo, o melhor possível"). A duração pedida inteira, do quadro 0 ao logo, com som. Modular é por dentro
+  (uma composição por cena, tempos numa tabela no topo), para ajustar depois. Piloto só quando o Leo pedir, ou em LOTE
+  (a primeira peça inteira é o piloto do lote).
+- **Antes de montar, a lista do que o vídeo TEM de mostrar**, tirada do pedido e conferida no fim: as telas de cada
+  passo (relógio E celular quando o fluxo passa pelos dois), a métrica principal da função (relógio = **Reset**) e o
+  desfecho que o pedido nomeia (ex.: "até o compartilhamento dos stickers" = o sticker no story). Faltou um item, não entrega.
+- **A tela é a do app que o Leo usa HOJE.** Captura envelhece (o sticker mudou em 15/12): confira a data no `CATALOGO.md`
+  da tela. O fluxo do relógio de 21/12 (jogo com o Reset, "Seu story", stickers exportados) está em `video/shots/g1/`.
+  Falta uma tela ou um estado: peça ao Claude do Mac, não desenhe.
+- **Aparelho bonito:** relógio e celular são render 3D (`video/molde-g1-relogio/assets/relogio3d` e `celular3d`, cada um
+  com `meta.json` e `LEIA.md`), com a captura real na tela. O relógio desenhado em CSS levou "tá feio".
 - **Tela de app = captura do app real** (as de `telas/`). Réplica desenhada levou "o mock tá bem ruim".
   Aparelho em moldura moderna, na proporção real, tela inteira, de frente.
 - **Só o que está no ar.** Conferir no código da versão da loja; o que não existe vira adaptação dita ao Leo com `arquivo:linha`.
@@ -91,9 +103,10 @@ sem perguntar. Do `/media-use` valem só os caminhos locais (ffmpeg, whisper, LU
    Conflito entre o pedido/referência e uma regra do Velloo: diga em uma linha o que vai fazer no lugar.
 2. **Quadro:** pedido de vídeo entra no quadro de versões (`/quadro`), como os de dezembro; muda quando vai para "testar".
 3. **Produto:** cada coisa que o roteiro mostra existe na versão da loja? Rótulos letra por letra do código.
-4. **Referência** → `/video-estilo`. **Montar** → `/video-funcao` ou `/video-corte`. Linguagem nova: piloto de ~8 s antes do resto.
-5. **Prévia** (rascunho + folha) mandada assim que existe (GUIA 14: todo render vai ao José na hora, com uma linha do
-   que falta). Peça do Club: o José aprova a prévia antes do final.
+4. **Referência** → `/video-estilo`. **Montar** → `/video-funcao` ou `/video-corte`. Monte o vídeo INTEIRO, na duração
+   pedida, uma composição por cena (é o que deixa ajustar depois). Nada de piloto, salvo pedido do Leo.
+5. **Prévia** = o vídeo inteiro em rascunho + folha, mandada assim que existe (GUIA 14: todo render vai ao José na hora,
+   com uma linha do que falta). Peça do Club: o José aprova a prévia antes do final.
 6. **Som** → `/video-som`.
 7. **Final:** render, `conferir.sh`, `compara.py` se houve referência, checklist do GUIA 13. Logo medido no centro.
 8. **Entrega** (GUIA 14) e **fim de rodada:** anote o que mudou em `notas-do-pc/` e avise o Leo (o Claude do Mac grava a regra nova).

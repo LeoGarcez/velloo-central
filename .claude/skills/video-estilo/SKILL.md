@@ -91,7 +91,8 @@ ordem à risca; onde ela se contradiz, entregue as duas versões (GUIA §15).
   referência usa (`molde-tempos.json` → `batidas`). Sem pulso: corte nos tempos medidos.
 - Curva e direção de cada passagem iguais às medidas. Texto na mesma altura relativa e com o mesmo jeito de entrar.
 - Efeitos nas mesmas pancadas da referência, só onde algo acontece na tela (`/video-som`, `sfx.mjs`).
-- Linguagem nova: monte os primeiros ~8 s, compare (passo 6) e só depois o resto.
+- Monte o vídeo INTEIRO no tempo da referência (uma composição por cena) e compare o vídeo completo (passo 6). Trecho
+  entregue como piloto levou "não" do Leo (21/12): só se ele pedir.
 
 ## 6. Medir a fidelidade (obrigatório antes de entregar)
 

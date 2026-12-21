@@ -1,0 +1,51 @@
+{
+ "w": 2000,
+ "h": 4000,
+ "tela": {
+  "x": 480,
+  "y": 1380,
+  "w": 1040,
+  "h": 1240,
+  "r": 185
+ },
+ "caixa": {
+  "x": 379,
+  "y": 1267,
+  "w": 1242,
+  "h": 1466
+ },
+ "corpoComCoroa": {
+  "x": 379,
+  "y": 1267,
+  "w": 1323,
+  "h": 1466
+ },
+ "vidroPlano": {
+  "x": 470,
+  "y": 1358,
+  "w": 1060,
+  "h": 1284
+ },
+ "sombra": {
+  "x": 0,
+  "y": 0,
+  "w": 2000,
+  "h": 4000
+ },
+ "centro": {
+  "x": 1000.0,
+  "y": 2000.0
+ },
+ "pxPorMm": 32.0988,
+ "telaLogica": {
+  "w": 416,
+  "h": 496,
+  "fator": 2.5
+ },
+ "arquivos": {
+  "corpo": "corpo.png",
+  "corpoPulseiraLonga": "corpo-pulseira-longa.png",
+  "brilho": "brilho.png",
+  "sombra": "sombra.png"
+ }
+}

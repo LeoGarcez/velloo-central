@@ -158,3 +158,18 @@ Os quadros foram tirados dos finais da rodada 6 (11/12), reduzidos para 720×128
 | `club-02-inscreve-pix-8s.jpg` | celular entrando na frente do notebook (inscrição pelo link) |
 | `club-03-push-chamada-24s.jpg` | push real "Sua partida foi chamada" na tela bloqueada |
 | `club-04-fecho-link-na-bio-43s.jpg` | fecho do Club: `#0D5C6D`, "velloo CLUB", "link na bio" |
+
+Do Reels do relógio de 30 s (21/12, código em [`molde-g1-relogio/`](molde-g1-relogio/)):
+
+| Arquivo | O que mostra |
+|---|---|
+| `relogio30-01-relogio-iniciar-1s.jpg` | relógio em 3D com a tela real, toque em Iniciar, legenda empilhada "seu jogo / no pulso" |
+| `relogio30-02-tres-faixas-3s.jpg` | a tela dividida em três faixas (beach tennis, padel, tênis), em P&B, uma acendendo por vez |
+| `relogio30-03-em-jogo-acelera-7s.jpg` | "Em jogo" com cronômetro e batimento correndo, "no ponto, / acelera" |
+| `relogio30-04-jogo-salvo-11s.jpg` | "Jogo salvo" no relógio, "acabou, / salvou" |
+| `relogio30-05-relogio-acende-celular-13s.jpg` | o relógio e o celular juntos: o ponto azul sai do relógio e acende o celular |
+| `relogio30-06-reset-no-celular-16s.jpg` | o card real do Reset em destaque, "o velloo mede / seu reset" (azul só na palavra) |
+| `relogio30-07-sticker-salta-19s.jpg` | o sticker exportado pelo app ampliado sobre a prévia do story, com o toque no chip |
+| `relogio30-08-com-a-sua-foto-23s.jpg` | a foto da pessoa atrás do sticker (a cor entra aqui), pinça com dois dedos |
+| `relogio30-09-story-tela-cheia-25s.jpg` | o story em tela cheia, "direto pro / story" |
+| `relogio30-10-fecho-logo-29s.jpg` | fecho do App: o logo do sticker virou o logo no centro, `@vellooapp` |

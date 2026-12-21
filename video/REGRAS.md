@@ -22,7 +22,11 @@ Quem é quem: **Leo** (fundador, decide e aprova), **José** (o "Sr. Velloo", pe
    mais próximo que existe, e isso é dito ao Leo. Nunca desenhar tela, botão ou dado que o produto não tem
    (fatos já conferidos em §11).
 4. Referência mandada (link, vídeo)? Decupar e medir ANTES de montar ([`COMO-FAZER.md`](COMO-FAZER.md) §4).
-5. Linguagem nova ou peça grande: piloto de ~8 s antes do resto.
+5. **Pedido de vídeo = vídeo completo na primeira entrega** (Leo, 21/12/2026: "quando eu peço um vídeo eu não quero piloto,
+   quero tudo completo o melhor possível. é legal fazer modular pra editar depois? sim, mas fazer o vídeo completo"). A
+   duração pedida inteira, com som; modular por dentro (uma composição por cena). Antes de montar, liste o que o pedido
+   nomeia (cada tela do fluxo, a métrica principal da função, o desfecho) e confira no fim. Piloto só se o Leo pedir, ou
+   em lote de várias peças.
 6. Prévia sempre: todo render (rascunho, trecho, final) vai para o Leo/José assim que existe, com uma linha do que falta.
    **Peça do Club: o José aprova a prévia antes do final.**
 

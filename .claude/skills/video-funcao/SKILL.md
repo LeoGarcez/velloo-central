@@ -37,7 +37,12 @@ Carrossel de função (imagem) é outra coisa: GUIA §8.2 (apresentação, sem "
 - Use as capturas de `telas/` (cada tela com nome e código no `CATALOGO.md`) e `componentes/`. Elas saíram do código
   atual com dados de teste. Tela nova, outro estado ou captura em camadas (fundo + conteúdo com alfa): peça ao Claude
   do Mac, que captura e sobe aqui.
-- Gente: nomes fictícios do kit (`video/REGRAS.md`); fotos autorizadas não estão neste repositório.
+- Gente: nomes fictícios do kit (`video/REGRAS.md`); as fotos autorizadas estão em `video/fotos/`.
+- **Fluxo do relógio (21/12):** telas do VellooWatch em `video/molde-g1-relogio/assets/w/` (capturas do simulador ampliadas;
+  só o que anda, cronômetro, bpm, kcal, contagem e hora, é texto vivo por cima) e as do celular em `video/shots/g1/`
+  (jogo com o Reset, "Seu story", folha "Fundo do story", stickers exportados pelo app). Medidas no `LEIA.md` do molde.
+- **Aparelhos:** render 3D em `video/molde-g1-relogio/assets/relogio3d` e `assets/celular3d` (sombra, corpo, brilho/frente,
+  `meta.json` com o retângulo da tela). Use esses; o aparelho desenhado em CSS levou "o relógio tá feio".
 
 ## 4. Montar (linguagem da rodada 6)
 
@@ -45,9 +50,24 @@ Carrossel de função (imagem) é outra coisa: GUIA §8.2 (apresentação, sem "
 cd $K && kit/novo5.sh <slug>        # videos/<slug>/ a partir de kit/molde5 (já roda)
 ```
 
-Copie o jeito de fazer do piloto `videos/e2-stickers` (`movimento.js`, `compositions/corpo.html`, `peca.css`). Uma
-composição `corpo`, tempos em segundos no `movimento.js`, `python3 junta.py` embute, duração em `cenas.js` +
-`node kit/montar.mjs`. `var R = K.r5(tl, C)`: `R.titulo`, `R.cam`, `R.orbita`, `R.entra`, `R.reflexo`, `R.toque`,
+Peça curta (até ~15 s): copie o jeito de `video/piloto-e2-stickers` (`movimento.js`, `compositions/corpo.html`, `peca.css`),
+uma composição `corpo`. **Peça de 20 s ou mais: uma composição por cena**, como `video/molde-g1-relogio` (`compositions/<cena>.html`
++ `mov/<cena>.js`, tabela `T` de tempos no topo; cada cena começa na MESMA pose em que a anterior termina, e o `--criar` do
+`montar.mjs` faz nascer a cena nova). Tempos em segundos, `python3 junta.py` embute, duração em `cenas.js` +
+`node kit/montar.mjs`. Sempre o vídeo inteiro na duração pedida (sem piloto, salvo pedido do Leo).
+
+Armadilhas de várias cenas no mesmo documento (todas custaram tempo em 21/12):
+- ids com prefixo da cena (`r-…`, `c-…`); classe nova conferida contra o kit (procure `.nome` em `kit/*.css`): uma `.ct`
+  minha herdou `z-index:20` da `.ct` do kit e escondeu a barra de status e a ilha do celular.
+- `R.cam`/`R.poe`/`R.fechoApp` procuram `#mundo`, `#fimbg`, `#fim`, `#fim-l` no documento inteiro: com mais de uma cena,
+  escreva a câmera da cena (`tl.to('#c-mundo', R.alvo(v))`) e crie os três ids do fecho no HTML da última.
+- erro de JS no script da cena (ex.: checagem de tempo de leitura que lança erro) deixa a cena parada no quadro 0 sem aviso;
+  dois tweens ao mesmo tempo na mesma propriedade erram no snapshot (seek) mesmo que o render acerte.
+- número que corre (cronômetro, contador) muda só na grade de 30 qps (`Math.floor(t * 30 + 1e-4) / 30`): o `kit/cinema.sh` junta
+  5 quadros de 240 qps em cada quadro final e número trocando no meio vira dígito borrado. A prévia (30 qps) não mostra isso:
+  olhe um quadro do FINAL em tamanho real onde há número correndo.
+
+Ajudantes do kit: `var R = K.r5(tl, C)`: `R.titulo`, `R.cam`, `R.orbita`, `R.entra`, `R.reflexo`, `R.toque`,
 `R.fechoApp`/`R.fechoClub`; do r4 `K.morph`, `K.passa`, `K.empurra`, `K.folha`, `K.estado`, `K.count`, `K.pt`/`K.rpt`.
 **Não edite `kit/`**: defeito do kit vai no relatório e se contorna na peça.
 
@@ -74,6 +94,6 @@ Olhe tudo. Defeitos que já voltaram: toque ou texto abaixo de y 1520; buraco de
 slide"; duas interfaces em dupla exposição; metade de baixo vazia; letra pequena no desfecho; título dizendo uma ordem
 e a tela mostrando outra. `grep` de "tu/teu/tua", preço, "grátis", nome de arena/empresa real no que aparece.
 
-Mande a prévia (com som: `/video-som`) ao Leo/José. Final depois do ok: `kit/cinema.sh <slug>` (4–7 min, um por vez),
+Mande a prévia (o vídeo INTEIRO, com som: `/video-som`) ao Leo/José. Final depois do ok: `kit/cinema.sh <slug>` (4–7 min, um por vez),
 som de novo, `bash $S/conferir.sh $K/export/<slug>.mp4 -o $K/_revisao --fecho 700-1100`, cópia para a pasta de entrega.
 Relatório curto: duração, % parado, títulos com tempos, o que mudou do roteiro e por quê, o que acha mais fraco.

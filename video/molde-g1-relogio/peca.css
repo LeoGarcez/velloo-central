@@ -1,0 +1,115 @@
+/* g1-relogio · só o que é DESTA peça (três cenas: relogio, celular, fecho). O comum do kit está em kit/r5.css e kit/r4.css.
+   Ids: r-… = cena do relógio · c-… = cena do celular · f-… = fecho. Pilha: fundo 0 · amb 1 · escuro 2 · mundo 20 · faixas/story 30 · vinheta 45 · clarão 46 · topo 50 · legenda 60. */
+
+/* ---------- palco comum ---------- */
+.g1{background:#000}
+.g1 .fundo{position:absolute;inset:0;z-index:0;background:radial-gradient(880px 1180px at 50% 54%,#1b2129 0,#0d1116 46%,#040507 100%)}
+.g1 .amb{z-index:1;opacity:0}
+.g1 .escuro{position:absolute;inset:0;background:#000;opacity:0;z-index:2}
+.g1 .mundo{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;z-index:20}
+.g1 .kick,.g1 .orb{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 960px}
+.g1 .vin{position:absolute;inset:0;z-index:45;pointer-events:none;background:radial-gradient(1150px 1500px at 50% 52%,rgba(0,0,0,0) 50%,rgba(0,0,0,.6) 100%)}
+.g1 .clarao{position:absolute;inset:0;background:#fff;opacity:0;z-index:46;pointer-events:none}
+.g1 .preto{position:absolute;inset:0;background:#000;opacity:0;z-index:70;pointer-events:none}
+.g1 .topo{position:absolute;left:0;top:0;width:1080px;height:720px;z-index:50;pointer-events:none;
+  background:linear-gradient(180deg,rgba(0,0,0,.74) 0,rgba(0,0,0,.62) 44%,rgba(0,0,0,.28) 74%,rgba(0,0,0,0) 100%)}
+.g1 .luzr{position:absolute;border-radius:50%;opacity:.3;background:radial-gradient(closest-side,rgba(190,215,225,.5),rgba(150,180,195,.15) 55%,rgba(0,0,0,0))}
+
+/* ---------- LEGENDA EMPILHADA (referência A): minúscula, grossa, apertada, linha pequena + linha grande, palavra por palavra.
+   Sempre no MESMO lugar (esquerda, tinta em y ~296–480) nas três cenas. ---------- */
+.cp{position:absolute;left:84px;top:286px;z-index:60;color:#fff;white-space:nowrap;
+  font-family:"Archivo",sans-serif;font-weight:800;font-variation-settings:"wght" 800,"wdth" 100;letter-spacing:-.045em;text-transform:lowercase}
+.cp .l{display:block}
+.cp .l i{display:inline-block;font-style:normal;opacity:0}
+.cp .a{font-size:72px;line-height:76px;margin-left:5px}
+.cp .c{font-size:150px;line-height:136px}
+.cp .az{color:#4FD4E3}
+
+/* ---------- RELÓGIO 3D (assets/relogio3d, render offline): sombra → corpo → TELA (captura real do simulador) → brilho do vidro.
+   A imagem tem 2000×4000 e entra a 0,55: caixa com 683 px, tela com 572×682 (canto 101,75) em (264, 759) da imagem.
+   Dentro da tela a unidade é o px da captura (416×496): o `zoom` leva para o tamanho do mundo sem borrar o texto vivo. ---------- */
+.rel3d{position:absolute;left:-10px;top:-140px;width:1100px;height:2200px}
+.rel3d>img{position:absolute;left:0;top:0;width:1100px;height:2200px;display:block;max-width:none}
+.rel3d .tela{position:absolute;left:264px;top:759px;width:572px;height:682px;border-radius:101.75px;overflow:hidden;background:#000}
+.wsc{position:absolute;left:0;top:0;width:416px;height:496px;overflow:hidden;background:#000;zoom:1.375}
+.wt{position:absolute;left:0;top:0;width:416px;height:496px}
+.wt .t{position:absolute;left:0;top:0;width:416px;height:496px;display:block;max-width:none}
+/* números VIVOS por cima da captura (calibrados no px contra watchsim2/*.png: erro ≤ 1 px) */
+.wl{position:absolute;white-space:nowrap;line-height:1;color:#fff;font-kerning:normal}
+.wl.sys{right:31px;top:36px;font:500 30.7px/1 -apple-system,system-ui,"Helvetica Neue",sans-serif;letter-spacing:1.1px;color:#F2F2F2;z-index:5}
+.wl.tempo{left:4px;top:156px;font:700 78.6px/1 "Clash",sans-serif}
+.wl.bk{left:5px;top:260px;font:700 38.6px/1 "Serotiva",serif;display:flex;gap:22px}
+.wl.bk .b{color:#FF8A7A}.wl.bk .k{color:#C8EF5C}
+.wl.num{left:108px;top:207px;width:200px;text-align:center;font:700 120px/1 "Clash",sans-serif}
+.wl.ctl{left:5px;top:100px;font:700 25.5px/1 "Creato",sans-serif;letter-spacing:2.9px;color:#4FD4E3}
+/* frase de baixo do "Jogo salvo" no caso sem outros jogos pendentes (ContentView.swift:1476), calibrada contra a captura:
+   Serotiva 400 a 30,5 px, passo de linha 42,8 px, 1ª linha de base em y 385,2, cor Palette.muted */
+.wl.sub{left:3.63px;top:355.2px;font:400 30.5px/42.8px "Serotiva",serif;color:#C9CED6}
+/* toque num botão da captura: um clarão no formato do botão */
+.wp{position:absolute;background:#fff;opacity:0;z-index:4}
+/* "segure para finalizar": o clarão que enche a cápsula (HoldPillButton: branco a 35% por cima do vermelho) */
+.wh{position:absolute;left:4px;top:251px;width:408px;height:83px;border-radius:41.5px;overflow:hidden;z-index:4}
+.wh i{position:absolute;left:0;top:0;width:408px;height:83px;background:rgba(255,255,255,.35);transform-origin:0 50%;transform:scaleX(0)}
+/* reflexo que passa pelo vidro */
+.wrf{position:absolute;inset:0;z-index:6;pointer-events:none;overflow:hidden}
+.wrf i{position:absolute;left:-520px;top:-160px;width:300px;height:1000px;transform:rotate(18deg);opacity:.9;
+  background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.13) 45%,rgba(255,255,255,.05) 62%,rgba(255,255,255,0))}
+
+/* ---------- FAIXAS (referência C): três janelas de canto redondo, uma quadra em cada, rótulo fino e espaçado com brilho.
+   Cada faixa é uma camada do tamanho do quadro, recortada (clip-path): nasce em cima de uma linha da lista "Esporte" do relógio
+   (mesmo lugar, mesma cor, o MESMO texto da captura), cresce até o lugar dela e, no toque, a do beach tennis abre até o quadro inteiro. ---------- */
+#r-faixas{position:absolute;inset:0;z-index:30}
+.bn{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#1F2937;opacity:0}
+#r-bn1{background:#4FD4E3}
+.bn .bi{position:absolute;left:-36px;width:1152px;height:768px;max-width:none;display:block;opacity:0}
+.bn .bv{position:absolute;inset:0;background:#000;opacity:0}
+.bn .bb{position:absolute;inset:0;background:#fff;opacity:0}
+.bn .bl{position:absolute;display:block;max-width:none}
+.bn .br{position:absolute;left:40px;width:1000px;height:493px;display:flex;align-items:center;justify-content:center;opacity:0}
+.bn .br::before{content:"";position:absolute;left:50%;top:50%;width:900px;height:260px;margin:-130px 0 0 -450px;background:radial-gradient(closest-side,rgba(0,0,0,.42),rgba(0,0,0,0))}
+.bn .br span{position:relative;display:block;white-space:nowrap;color:#fff;text-transform:uppercase;padding-left:.36em;
+  font-family:"Archivo",sans-serif;font-weight:300;font-variation-settings:"wght" 300,"wdth" 108;font-size:58px;line-height:1;letter-spacing:.36em;
+  text-shadow:0 0 14px rgba(255,255,255,.75),0 0 38px rgba(255,255,255,.42),0 0 90px rgba(255,255,255,.22)}
+.bn .br span i{display:inline-block;font-style:normal}
+#r-bn1 .br::before{background:radial-gradient(closest-side,rgba(0,0,0,.5),rgba(0,0,0,0))}   /* a areia é clara: o rótulo precisa de um pouco mais de fundo */
+
+/* ---------- CELULAR 3D (assets/celular3d, render offline 1800×3300): sombra → corpo → TELA (capturas reais do app de hoje, 1206×2622 = 402×874 pt)
+   → frente (ilha + reflexo do vidro). O aparelho entra a 0,9 (gsap.set em mov/celular.js): corpo com 1165 px no mundo = 1,7 × a caixa do relógio.
+   Dentro da tela a unidade é o PONTO do app (402×874): o `zoom:3` leva para o px da captura. 1 pt = 2,7 px do mundo. ---------- */
+.cel3d{position:absolute;left:772.3px;top:-335px;width:1800px;height:3300px;transform-origin:0 0}
+.cel3d>img{position:absolute;left:0;top:0;width:1800px;height:3300px;display:block;max-width:none}
+.cel3d .tela{position:absolute;left:297px;top:339px;width:1206px;height:2622px;border-radius:186px;overflow:hidden;background:#000}
+.csc{position:absolute;left:0;top:0;width:402px;height:874px;overflow:hidden;background:#000;zoom:3}
+.csc img{position:absolute;left:0;top:0;width:402px;height:874px;display:block;max-width:none}
+.cst{position:absolute;left:0;top:0;width:402px;height:874px;overflow:hidden}   /* uma tela do app (não usar .ct: é do kit) */
+/* toque num botão da captura: um clarão no formato do botão */
+.cp2{position:absolute;background:#fff;opacity:0;z-index:4}
+/* barra de status do aparelho (hora, sinal, bateria): as capturas vêm sem ela */
+.csb{position:absolute;left:0;top:0;width:402px;height:54px;z-index:8;pointer-events:none;color:#fff}
+.csb .h{position:absolute;left:0;width:138px;top:19px;text-align:center;font:600 17px/20px -apple-system,system-ui,"Helvetica Neue",sans-serif;letter-spacing:-.2px}
+.csb svg{position:absolute;left:294px;top:21px;width:78px;height:15px;display:block}
+#c-kick,#c-orb{transform-origin:1582.3px 1150px}          /* o soco e o balanço giram em volta do celular */
+/* o jogo saindo do relógio e chegando no celular */
+.pulso{position:absolute;left:0;top:0;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:#4FD4E3;opacity:0;z-index:16;
+  box-shadow:0 0 40px 10px rgba(79,212,227,.7),0 0 130px 36px rgba(79,212,227,.35)}
+.anel{position:absolute;left:0;top:0;width:420px;height:420px;margin:-210px 0 0 -210px;border-radius:50%;border:7px solid #4FD4E3;opacity:0;z-index:16}
+/* o card do Reset que salta da tela */
+#c-fsomb{position:absolute;left:20px;top:245px;width:362px;height:349px;border-radius:24px;opacity:0;box-shadow:0 16px 46px rgba(0,0,0,.7),0 0 70px rgba(79,212,227,.2)}
+#c-foco{position:absolute;left:20px;top:245px;width:362px;height:349px;border-radius:24px;overflow:hidden;opacity:0}
+#c-varre{position:absolute;left:0;top:-70px;width:110px;height:500px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.12) 50%,rgba(255,255,255,0))}
+/* a prévia do story dentro do app: a foto limpa (para o zoom final) e o sticker solto (arrasta e pinça) */
+#c-prev{position:absolute;left:53.5px;top:121px;width:295px;height:524px;border-radius:22px;overflow:hidden}
+#c-prev #c-limpo{width:295px;height:524px}
+#c-prev .sk{top:267.22px;height:156.8px;transform-origin:50% 50%}             /* PNG do app (12 px/pt) na escala da prévia: 0,731 */
+#c-prev #c-stk{left:117.08px;width:60.86px}#c-prev #c-stk2{left:112.84px;width:69.99px}#c-prev #c-stk3{left:112.01px;width:71.46px}
+#c-pdim{position:absolute;inset:0;background:#000;opacity:0}
+/* faixa escura mais forte atrás da legenda enquanto o celular está no quadro (o topo do aparelho some nela e a legenda lê limpa) */
+#c-topo2{position:absolute;left:0;top:0;width:1080px;height:640px;z-index:51;pointer-events:none;opacity:0;
+  background:linear-gradient(180deg,rgba(0,0,0,.92) 0,rgba(0,0,0,.92) 73%,rgba(0,0,0,.55) 85%,rgba(0,0,0,0) 100%)}
+/* a folha "Fundo do story": o escuro por trás e a folha (recorte da captura) que sobe */
+#c-f1{position:absolute;inset:0;background:#000;opacity:0}
+#c-f2{position:absolute;left:0;top:0;width:402px;height:874px;opacity:0;clip-path:inset(516px 0 0 0 round 34px 34px 0 0)}
+
+/* ---------- STORY em tela cheia (cena do fecho): a mesma foto e o mesmo sticker do último quadro da cena do celular ---------- */
+.story{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;z-index:31;background:#000}
+.story img{position:absolute;display:block;max-width:none}
