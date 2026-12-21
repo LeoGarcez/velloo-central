@@ -59,9 +59,9 @@ Este catálogo mostra e descreve todas as telas do app do jogador como estão na
 | [10 · Desempenho e relógio](#10--desempenho-e-relógio) | 9 | 9 | 12 |
 | [11 · Conversas e Vel](#11--conversas-e-vel) | 4 | 8 | 8 |
 | [12 · Configurações](#12--configurações) | 6 | 6 | 9 |
-| [13 · Planos e Velloo+](#13--planos-e-velloo) | 12 | 15 | 23 |
+| [13 · Planos e Velloo+](#13--planos-e-velloo) | 14 | 20 | 28 |
 | [14 · Compartilhar e stickers](#14--compartilhar-e-stickers) | 9 | 13 | 13 |
-| **Total** | **165** | | **304** |
+| **Total** | **167** | | **309** |
 
 ---
 
@@ -1980,6 +1980,23 @@ O Velloo+ é a parte paga do app: os planos Básico, Regular e Top (assinatura m
   - [Tela inteira rolada](13-planos-e-velloo-plus/12-plano-de-evolucao-em-dupla-inteira.jpg)
 
 ---
+
+### 13.13 Gostou do resultado? (cartão no vídeo pronto)
+![Gostou do resultado](13-planos-e-velloo-plus/14-gostou-do-resultado.jpg)
+![A IA errou](13-planos-e-velloo-plus/14-a-ia-errou.jpg)
+![Resultado devolvido](13-planos-e-velloo-plus/14-resultado-devolvido.jpg)
+
+- **Rota técnica:** `Analysis` (o cartão fica em cima dos vídeos, com a análise "Pronta")
+- **O que aparece:** card "Gostou do resultado?" com "Gostei" e "Não gostei"; ao tocar em "Não gostei", "O que deu errado?" com chips ("Trocou o jogador", "Errou o golpe", "Número errado", "Faltou lance bom", "Corte ruim", "Não gostei do visual", "Outra coisa"), um campo opcional e "Mandar resposta".
+- **Se a IA errou:** o card vira "A IA errou. Quer usar mesmo assim?", com "Usar mesmo assim" (ciano), "Não quero, devolver" e "Restam 9 devoluções neste mês." São até 10 por mês; volta o uso do plano, não dinheiro.
+- **Devolvido:** chip cinza "Devolvida", card "Resultado devolvido" e o link "Apagar análise"; os vídeos somem.
+
+### 13.14 Selo Velloo+ (junto do nome)
+![Selo no perfil](13-planos-e-velloo-plus/15-selo-no-perfil.jpg)
+![Selo no post](13-planos-e-velloo-plus/15-selo-no-post.jpg)
+
+- **Onde aparece:** embaixo do nome no perfil; ao lado do nome nos posts e nos comentários. Só para quem assina, visto por todo mundo, também no Club e no Social do painel. Não vai nos vídeos nem nos stories.
+- **Toque:** no perfil, abre os planos.
 
 ## 14 · Compartilhar e stickers
 

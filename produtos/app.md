@@ -34,6 +34,8 @@ O Velloo é o app do jogador, para iPhone e Android: rede social, jogo, torneio 
 
 - **Competição sempre grátis.** Os planos cobram só vídeo e análise.
 - **Planos escondidos até a IA de vídeo existir** (vender o que não existe leva a Apple a recusar o app). **Velloo+** é o botão dos planos; hoje abre "em breve".
+- **Vídeo em que a IA errou:** a pessoa usa mesmo assim (conta no plano) ou devolve (o uso volta), até 10 por mês. Não é dinheiro.
+- **Selo Velloo+** junto do nome de quem assina, visto por todos; nunca nos vídeos nem nos stories.
 - **"O Vrating"**, no masculino, separado do XP. A categoria é só o ponto de partida; jogo casual e desafio não mexem nele. Ajuste: até 0,5, uma vez a cada 30 dias.
 - **Sem Vrating, o Achar jogo não libera.** No mapa a pessoa aparece no ponto da arena, nunca onde ela está.
 - **"Tem jogo perto de você":** no máximo 1 aviso por dia e 3 por semana, nunca à noite.
