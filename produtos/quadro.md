@@ -2,9 +2,9 @@
 
 Atualizado em 22/12/2026.
 
-O quadro tem 333 cards: 5 sendo feitos, 248 esperando teste, 33 testados e 39 no ar. Nas lojas está o App 1.10 (04/11), mais a 1.11 no Android segundo o Leo em 01/12; a 1.13 está pronta no Android e não foi enviada. O detalhe de cada card, com o passo a passo de teste, fica no [Quadro de versões](https://claude.ai/artifact/7YHsjbqNSqSS4qiyfh6Vei).
+O quadro tem 335 cards: 5 sendo feitos, 250 esperando teste, 33 testados e 39 no ar. Nas lojas está o App 1.10 (04/11), mais a 1.11 no Android segundo o Leo em 01/12; a 1.13 está pronta no Android e não foi enviada. O detalhe de cada card, com o passo a passo de teste, fica no [Quadro de versões](https://claude.ai/artifact/7YHsjbqNSqSS4qiyfh6Vei).
 
-Dos que esperam teste, 75 precisam de gente (dinheiro, relógio, telas principais e conta); os outros 173 são rotina ou aparência. Em 21/12 um robô percorreu 54 passos de 21 desses cards nas telas de verdade, num ambiente de teste, e todos passaram; falta a conferência de gente. Dos testados, 18 foram provados pelos testes automáticos, sem ninguém testar na mão. 8 cards foram substituídos por outros mais novos.
+Dos que esperam teste, 77 precisam de gente (dinheiro, relógio, telas principais e conta); os outros 173 são rotina ou aparência. Em 21/12 um robô percorreu 54 passos de 21 desses cards nas telas de verdade, num ambiente de teste, e todos passaram; falta a conferência de gente. Dos testados, 18 foram provados pelos testes automáticos, sem ninguém testar na mão. 8 cards foram substituídos por outros mais novos.
 
 ### Sendo feito
 
@@ -22,6 +22,8 @@ Dos que esperam teste, 75 precisam de gente (dinheiro, relógio, telas principai
 | --- | --- | --- | --- |
 | 22/12 | Reserva no cartão: horário não fica preso nem o dinheiro se perde | App, Backend | Leo |
 | 22/12 | Revisão geral do app: conta, notificações, chat e relógio | App | Leo |
+| 22/12 | WHOOP conectado aparece na hora no Registrar | App | Leo |
+| 22/12 | Trocar o esporte do jogo que veio do relógio | App | Leo |
 | 22/12 | Conta nova pergunta categoria, sexo, mão e lado | App | Leo |
 | 21/12 | Vídeo pronto: gostou ou não, com devolução do uso | App, Backend | Leo |
 | 21/12 | A Vel pergunta quando o relógio não conecta ou a pessoa para de jogar | App, Backend, Painel | Leo |
