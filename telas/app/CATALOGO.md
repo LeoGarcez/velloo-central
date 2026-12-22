@@ -50,18 +50,18 @@ Este catálogo mostra e descreve todas as telas do app do jogador como estão na
 | [01 · Entrada e cadastro](#01--entrada-e-cadastro) | 9 | 28 | 29 |
 | [02 · Início](#02--início) | 9 | 12 | 14 |
 | [03 · Social e posts](#03--social-e-posts) | 22 | 25 | 28 |
-| [04 · Explorar e achar jogo](#04--explorar-e-achar-jogo) | 10 | 12 | 18 |
+| [04 · Explorar e achar jogo](#04--explorar-e-achar-jogo) | 10 | 13 | 19 |
 | [05 · Quadras e reservas](#05--quadras-e-reservas) | 14 | 23 | 31 |
 | [06 · Torneios e ligas](#06--torneios-e-ligas) | 15 | 24 | 32 |
 | [07 · Rankings](#07--rankings) | 12 | 22 | 31 |
 | [08 · Registrar jogo](#08--registrar-jogo) | 18 | 19 | 27 |
 | [09 · Perfil e confrontos](#09--perfil-e-confrontos) | 16 | 20 | 35 |
-| [10 · Desempenho e relógio](#10--desempenho-e-relógio) | 9 | 9 | 12 |
+| [10 · Desempenho e relógio](#10--desempenho-e-relógio) | 9 | 10 | 13 |
 | [11 · Conversas e Vel](#11--conversas-e-vel) | 4 | 8 | 8 |
-| [12 · Configurações](#12--configurações) | 6 | 6 | 9 |
-| [13 · Planos e Velloo+](#13--planos-e-velloo) | 14 | 20 | 28 |
+| [12 · Configurações](#12--configurações) | 7 | 15 | 18 |
+| [13 · Planos e Velloo+](#13--planos-e-velloo) | 14 | 21 | 29 |
 | [14 · Compartilhar e stickers](#14--compartilhar-e-stickers) | 9 | 13 | 13 |
-| **Total** | **167** | | **315** |
+| **Total** | **168** | | **327** |
 
 ---
 
@@ -495,6 +495,7 @@ A aba da bússola (Explorar) junta busca, o atalho para achar jogo, desafios, po
 - **Estados capturados:**
   - [primeira tela](04-explorar-e-achar-jogo/03-achar-jogo.jpg)
   - [tela inteira rolada](04-explorar-e-achar-jogo/03-achar-jogo-inteira.jpg)
+  - [com o convite do guia](04-explorar-e-achar-jogo/03-achar-jogo-convite-do-guia.jpg) — na primeira vez, uma linha com borda ciano "Como achar jogo" e um X; abre o guia (12.7) e some depois de aberta ou fechada.
 - **Observações:** os avatares nos cards aparecem como círculos cinza-claros vazios na captura.
 
 ### 04.4 Mapa de jogos
@@ -1550,7 +1551,7 @@ Onde o jogo gravado pelo relógio vira números: a tela do jogo com Reset, golpe
 - **Como se chega:** Configurações → "Dispositivos"; Metas → "Conectar relógio"; registro do jogo → "Puxar do relógio"; pílula Registrar do Início quando falta relógio.
 - **O que aparece (de cima para baixo):** fundo azul-marinho quase preto, cabeçalho "DISPOSITIVOS". Pergunta grande em fonte fina: "Com o que você joga?". Linha larga "Sem relógio / O celular conta o tempo" com ">". Grade de 2 colunas de cartões escuros com contorno, cada um com o logotipo da marca em branco: "GARMIN", "HUAWEI" (com a flor), "amazfit", "POLAR", "xiaomi" (com o quadradinho "mi"), "COROS", "SAMSUNG" e "Outra marca". Sem barra de abas.
 - **Toques:** cada marca abre o passo a passo dela (tutorial com desenhos) e o pedido de permissão do Saúde; Garmin leva à tela 10.4; WHOOP à 10.5; "Sem relógio" deixa o celular contar o tempo (jogo sem batimento); "Outra marca" ensina a ligar pelo Saúde/Health Connect.
-- **Estados capturados:** [Escolher aparelho](10-desempenho-e-relogio/02-dispositivos.jpg)
+- **Estados capturados:** [Escolher aparelho](10-desempenho-e-relogio/02-dispositivos.jpg); [com o convite do guia](10-desempenho-e-relogio/02-dispositivos-convite-do-guia.jpg), a linha "O que o relógio faz no seu jogo" com X, só na primeira vez (guia em 12.7).
 - **Observações:** na captura não aparecem o cartão do Apple Watch (só aparece no iPhone de verdade; no Android vira Wear OS) nem o do WHOOP (só quando a integração está liberada para a conta). Com um aparelho já ligado, aparece também uma linha de estado em cima da lista.
 
 ### 10.3 Ajustes do relógio
@@ -1790,6 +1791,18 @@ O menu da conta: editar perfil, plano, esportes, aparelhos, metas, raquetes, pri
 
 ---
 
+### 12.7 Guias: Achar jogo, Relógio e Velloo+
+![Guia do Achar jogo](12-configuracoes/07-guia-achar-jogo-1.jpg)
+
+- **Rota técnica:** `Guide` (`{ topic: 'match' | 'watch' | 'plus' }`)
+- **Como se chega:** convite de uma linha no Achar jogo (04.3) e em Dispositivos (10.2); botão na tela Velloo+ (13.1); Configurações → Ajuda.
+- **O que aparece:** fundo escuro, X e o título em maiúsculas; um desenho animado no meio, título, uma ou duas frases, três pontinhos e o botão ciano "Próximo". No último passo o botão leva à função.
+- **Estados capturados:**
+  - Achar jogo: [Entre num jogo com vaga](12-configuracoes/07-guia-achar-jogo-1.jpg), [Avise que quer jogar](12-configuracoes/07-guia-achar-jogo-2.jpg), [Ou abra o seu jogo](12-configuracoes/07-guia-achar-jogo-3.jpg)
+  - Relógio: [Comece no pulso](12-configuracoes/07-guia-relogio-1.jpg), [Jogue, ele mede](12-configuracoes/07-guia-relogio-2.jpg), [O jogo chega no celular](12-configuracoes/07-guia-relogio-3.jpg)
+  - Velloo+: [Seus lances viram highlights](12-configuracoes/07-guia-velloo-mais-1.jpg), [Filme e mande o vídeo](12-configuracoes/07-guia-velloo-mais-2.jpg), [Veja onde melhorar](12-configuracoes/07-guia-velloo-mais-3.jpg)
+- **Observações:** pessoas, placares e notas dos desenhos são exemplos. O guia do Velloo+ só aparece em Configurações para quem já vê o Velloo+.
+
 ## 13 · Planos e Velloo+
 
 O Velloo+ é a parte paga do app: os planos Básico, Regular e Top (assinatura mensal pela loja), e o que eles liberam — highlights dos seus lances, análise de vídeo de jogo ou aula, revisão do Vrating, plano de evolução e os rankings de golpes medidos no vídeo. Competir continua grátis (torneios, ligas, ranking, achar jogo, registro e relógio). No teste, Bruno Lima está no plano Top.
@@ -1820,6 +1833,7 @@ O Velloo+ é a parte paga do app: os planos Básico, Regular e Top (assinatura m
   - [Tela inteira rolada](13-planos-e-velloo-plus/01-planos-inteira.jpg) — os três cards de plano, "O que vem no Top", textos legais e links.
   - [Plano Regular](13-planos-e-velloo-plus/13-planos-plano-regular.jpg) — "SEU PLANO Regular" com chip "Ativo"; as barras aparecem cheias ou quase: "Highlights hoje 4 de 4" (barra ciano cheia), "Análise de jogo ou aula nesta semana 25 de 60 min" (barra em cerca de 40%), "Revisão do Vrating neste mês 1 de 1" (cheia).
   - [Plano Regular, tela inteira rolada](13-planos-e-velloo-plus/13-planos-plano-regular-inteira.jpg) — o card "Regular" é o destacado (contorno ciano, "Seu plano", ✓) e Básico e Top ficam com círculo vazio. A lista vira "O que vem no Regular": "Tudo do Básico", "Vídeo dos seus melhores momentos", "Nota de 0 a 10 por golpe, comparada com você mesmo", "Dicas de melhoria e posicionamento dentro do jogo", "Modo treino com o esqueleto do movimento", "1 revisão do Vrating por mês".
+  - [Planos ainda fechados](13-planos-e-velloo-plus/01-planos-em-breve.jpg) — "Velloo+ em breve", o exemplo de highlight (rastro da bola e "SMASH 92 km/h") e o botão "Ver como vai funcionar", que abre o guia (12.7). Com os planos abertos há o link "Como funciona o Velloo+" abaixo da lista do que vem no plano.
 - **Observações:** a compra na loja é nativa e não tem imagem; no teste a loja não responde, por isso aparece o aviso "A loja não respondeu neste aparelho" e os preços são os do Velloo. O texto legal fala de Google Play mesmo na moldura de iPhone (dado de teste).
 
 ### 13.2 Aparelhos
