@@ -47,7 +47,7 @@ Este catálogo mostra e descreve todas as telas do app do jogador como estão na
 
 | Área | Telas (entradas) | Imagens de tela e estado | Imagens no total (com as "inteiras") |
 |---|---|---|---|
-| [01 · Entrada e cadastro](#01--entrada-e-cadastro) | 9 | 23 | 24 |
+| [01 · Entrada e cadastro](#01--entrada-e-cadastro) | 9 | 28 | 29 |
 | [02 · Início](#02--início) | 9 | 12 | 14 |
 | [03 · Social e posts](#03--social-e-posts) | 22 | 25 | 28 |
 | [04 · Explorar e achar jogo](#04--explorar-e-achar-jogo) | 10 | 12 | 18 |
@@ -55,13 +55,13 @@ Este catálogo mostra e descreve todas as telas do app do jogador como estão na
 | [06 · Torneios e ligas](#06--torneios-e-ligas) | 15 | 24 | 32 |
 | [07 · Rankings](#07--rankings) | 12 | 22 | 31 |
 | [08 · Registrar jogo](#08--registrar-jogo) | 18 | 19 | 27 |
-| [09 · Perfil e confrontos](#09--perfil-e-confrontos) | 16 | 19 | 34 |
+| [09 · Perfil e confrontos](#09--perfil-e-confrontos) | 16 | 20 | 35 |
 | [10 · Desempenho e relógio](#10--desempenho-e-relógio) | 9 | 9 | 12 |
 | [11 · Conversas e Vel](#11--conversas-e-vel) | 4 | 8 | 8 |
 | [12 · Configurações](#12--configurações) | 6 | 6 | 9 |
 | [13 · Planos e Velloo+](#13--planos-e-velloo) | 14 | 20 | 28 |
 | [14 · Compartilhar e stickers](#14--compartilhar-e-stickers) | 9 | 13 | 13 |
-| **Total** | **167** | | **309** |
+| **Total** | **167** | | **315** |
 
 ---
 
@@ -142,8 +142,13 @@ O que a pessoa vê antes de estar logada: a animação do logo, a abertura com a
 - **Estados capturados:**
   - [vazio](01-entrada-e-cadastro/06-criar-conta.jpg) — tudo em branco, "Continuar" apagado.
   - [preenchido](01-entrada-e-cadastro/06-criar-conta-preenchido.jpg) — rolado para baixo: tag "bruno.lima", chip "Amigo ou parceiro de jogo" selecionado (branco), campo do código, caixinha marcada (quadrado branco com check) e "Continuar" branco aceso.
-  - [passo 2, esportes](01-entrada-e-cadastro/06-criar-conta-passo-2-esportes.jpg) — no topo, barra de progresso em 3 partes (a primeira branca). Título grande "O que você joga?" e, em cinza, "Pode marcar mais de um." Quatro cartões escuros com borda fina em grade 2×2, cada um com ícone de raquete (no Pickleball, a raquetinha de pickleball) e o nome: "Beach tennis", "Padel", "Tênis", "Pickleball". Abaixo, "O primeiro que você marcar é o principal. Dá pra mudar depois." Botão "Continuar" cinza apagado no rodapé até marcar um esporte.
-- **Observações:** ao entrar neste passo, um aviso verde "Conta criada com sucesso!" (com X) aparece no topo por alguns segundos e some sozinho. Os passos seguintes (não capturados) são "Onde você joga?" (escolher a arena, com "Usar minha localização" e "Pular") e "Convide quem joga com você" (link pelo WhatsApp, "Agora não" / "Ir pro Início").
+  - [passo 2, esportes](01-entrada-e-cadastro/06-criar-conta-passo-2-esportes.jpg) — no topo, barra de progresso com uma parte por passo (a primeira branca). Título grande "O que você joga?" e, em cinza, "Pode marcar mais de um." Quatro cartões escuros com borda fina em grade 2×2, cada um com ícone de raquete (no Pickleball, a raquetinha de pickleball) e o nome: "Beach tennis", "Padel", "Tênis", "Pickleball". Abaixo, "O primeiro que você marcar é o principal. Dá pra mudar depois." Botão "Continuar" cinza apagado no rodapé até marcar um esporte.
+  - [passo 3, categoria](01-entrada-e-cadastro/06-criar-conta-passo-3-categoria.jpg) — uma tela por esporte marcado, com o nome do esporte em cima ("PADEL"). Título "Qual é a sua categoria?". No meio, a categoria escolhida em letra enorme ("4ª") e uma frase do que ela quer dizer ("Tem constância e começa a montar o ponto."). Embaixo, uma régua de barras que sobem da esquerda ("Começando") para a direita ("Profissional"); a escolhida fica ciano. Arrasta-se o dedo na régua. "Continuar" e "Ainda não sei".
+  - [passo 4, sexo](01-entrada-e-cadastro/06-criar-conta-passo-4-sexo.jpg) — "Qual é o seu sexo?", dois cartões altos com símbolo: "Feminino" e "Masculino". Tocar já passa para a próxima. "Prefiro não dizer".
+  - [passo 5, mão](01-entrada-e-cadastro/06-criar-conta-passo-5-mao.jpg) — "Com que mão você joga?", dois cartões com o desenho da mão: "Canhota" e "Destra". "Pular".
+  - [passo 6, lado](01-entrada-e-cadastro/06-criar-conta-passo-6-lado.jpg) — "De que lado você joga?", cartões com a quadra vista de cima e a metade acesa: "Revés", "Os dois", "Drive" (no padel). Com outro esporte marcado, aparece o segundo grupo. Quem só joga tênis não vê esta tela. "Pular".
+  - [fim, cartão](01-entrada-e-cadastro/06-criar-conta-passo-9-cartao.jpg) — "Seu perfil está pronto": cartão levemente inclinado com foto ou iniciais, nome, @tag, logo, a categoria de cada esporte, a mão e o lado. Botão "Ir pro Início".
+- **Observações:** a barra do topo tem uma parte por passo (a quantidade muda com os esportes). Todas as perguntas podem ser puladas, menos os esportes. Entre o lado e o cartão há dois passos sem foto aqui: "Onde você joga?" (escolher a arena) e "Convide quem joga com você" (link pelo WhatsApp).
 
 ### 01.6 Termos de uso
 ![Termos de uso](01-entrada-e-cadastro/07-termos-de-uso.jpg)
@@ -1492,6 +1497,7 @@ O perfil do jogador: o seu ("Meu perfil", com o painel de desempenho que junta h
 - **O que aparece:** fundo azul-marinho escuro liso (sem foto). Botão "<" e "Vrating · 1 de 4" no topo. "Configure seu Vrating" grande; "É o seu nível de jogo, um número de 0 a 7. Com ele, o Achar jogo mostra partidas e pessoas do seu nível." Card "Beach tennis" com "Trocar" em ciano. "EM QUE CATEGORIA VOCÊ JOGA TORNEIO?" com lista de rádio: "Não jogo torneio / Duas perguntas rápidas acham o seu nível", "Iniciante" (marcado), "D", "C", "B", "A", "Pro". Botão branco "Continuar".
 - **Toques:** "Trocar" muda o esporte; escolher e "Continuar" vai para o passo 2 de 4.
 - **Estados capturados:** [Passo 1 de 4](09-perfil-e-confrontos/15-configurar-vrating.jpg)
+  - [Vídeo que acerta os decimais](09-perfil-e-confrontos/15-configurar-vrating-video.jpg) — "Mostre o seu jogo": "Categoria D vai de 1,50 a 2,49. Um vídeo seu jogando acerta os decimais." Card com "Pelas suas respostas", o número grande em ciano ("2,13") e uma régua de 1,50 a 2,49 com a bolinha onde ele está. "COMO FILMAR" com três dicas. "Escolher vídeo" e "Agora não". Só aparece quando a IA de vídeo estiver ligada (em 21/12/2026 ainda não está).
 
 ### 09.16 Vrating revelado
 ![Vrating revelado](09-perfil-e-confrontos/16-vrating-revelado.jpg)
