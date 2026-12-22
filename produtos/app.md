@@ -23,9 +23,9 @@ O Velloo é o app do jogador, para iPhone e Android: rede social, jogo, torneio 
 | Desafios, conquistas e XP | XP por jogo, níveis, conquistas, sequência semanal e desafio do mês. | XP na loja; desafio do mês feito, sem build |
 | Vrating | Número de habilidade por esporte, separado do XP. Pode puxar o histórico da federação. Só jogo competitivo mexe nele. | Beta em teste (1.12); Vrating para todos feito em 17/12 |
 | Perfil e confrontos | Perfil com nível, conquistas e jogos. "Todos os confrontos" com o placar contra cada adversário; depois do torneio, o confronto com imagem para o Story e revanche. | Perfil na loja; confrontos feitos em 09 e 15/12 |
-| Conversas e a Vel | Chat ao vivo, grupos e pedido de mensagem. A Vel é a assistente fixa no topo das Conversas. | Chat no Android 1.11; Vel em teste (1.12) |
+| Conversas e a Vel | Chat ao vivo, grupos e pedido de mensagem. A Vel é a assistente fixa no topo das Conversas e no canto das telas em que as pessoas travam: responde sobre os jogos da pessoa, leva à tela certa e pergunta se ajudou. | Chat no Android 1.11; Vel em teste (1.12) |
 | Relógio e pulseiras | Grava o jogo e conta golpes, ralis e Reset. Ver [`relogio.md`](relogio.md). | Parte na loja; resto em teste |
-| Stickers e compartilhar | Stickers sem fundo para Story, WhatsApp ou galeria: jogo, treino, Reset, conquista, classificação. | Na loja; modelo único e salvar na galeria feitos |
+| Stickers e compartilhar | Stickers sem fundo para Story, WhatsApp ou galeria: jogo, treino, Reset, conquista, classificação. Do Fotos, do WhatsApp ou dos arquivos, dá para mandar foto e vídeo ao Velloo pelo Compartilhar. | Na loja; modelo único e salvar na galeria feitos |
 | Planos pagos | Básico R$ 29,90, Regular R$ 49,90, Top R$ 99,90, pela assinatura da Apple ou do Google: highlights em vídeo e análise de aula. | Prontos e escondidos; esperam a IA de vídeo |
 | Idiomas | Português, espanhol, inglês, italiano e francês, pela língua do celular. | Em teste (1.13) |
 | Multiesporte | Quatro esportes, cada um com nível, categoria e ranking próprios. | Na loja |

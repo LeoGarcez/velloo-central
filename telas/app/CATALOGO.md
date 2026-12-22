@@ -33,7 +33,7 @@ Este catálogo mostra e descreve todas as telas do app do jogador como estão na
 | Folhas do sistema: câmera, galeria, escolher vídeo | São nativas do iPhone/Android e não têm imagem. Em "Foto do jogo" (Reação) aparece só a moldura da câmera do app |
 | Pagamento com cartão / Apple Pay (Stripe) e compra do plano na loja | Folhas nativas. No teste, Planos mostra "A loja não respondeu" no lugar dos preços da loja |
 | Login com Apple / Google, conexão Garmin / WHOOP no navegador, permissões (Saúde, localização, notificação), Bluetooth da pulseira | Telas do sistema |
-| Folha de compartilhar do sistema (WhatsApp, Instagram etc.) | Nativa |
+| Folha de compartilhar do sistema (WhatsApp, Instagram etc.) | Nativa. O Velloo também aparece nela: fotos abrem o Postar foto, vídeo abre a Nova análise |
 
 ## Limites desta captura (para não estranhar)
 
@@ -1688,7 +1688,10 @@ As mensagens do app: a lista de conversas (pessoas, arenas e grupos), a conversa
   - **Embaixo:** botão redondo de imagem (mandar print), campo "Escreva pra Vel" e enviar.
 - **Mais acima na conversa (fora da imagem, pelos textos da tela):** boas-vindas de 17/12 ("Oi, Bruno! Sou a Vel, do Velloo. Pra achar jogo com gente do seu nível perto de você, configure o seu Vrating…") com botões "Configurar meu Vrating" e "Achar jogo"; pergunta "Como faço pra registrar um jogo de dupla e marcar meu parceiro?" com a resposta passo a passo e botão "Ver marcações"; o pedido "Reserva a quadra 3 da Arena Pé na Areia amanhã às 19h pra mim?" e o cartão "Reservar quadra" com linhas Arena "Arena Pé na Areia", Quadra "Quadra 3", Quando "seg 21/12 · 19h–20h", Valor "R$ 120,00 (pague na arena)".
 - **Toques:** os atalhos começam cada tipo de conversa (dúvida, sugestão, problema, pedir uma pessoa do time — aí o campo vira "Mensagem para o time"); "Ver reserva" abre a reserva; botões dos cartões confirmam a ação; imagem anexa um print (até 4 MB); dá para gravar áudio.
-- **Estados capturados:** [Vel](11-conversas-e-vel/03-vel.jpg) — fim da conversa com reserva feita e sugestão registrada.
+- **"Ajudou?":** embaixo da última resposta aparece a linha pequena "Ajudou?" com as pílulas "Sim" e "Não". O "Não" faz a Vel pedir o que faltou e oferecer uma pessoa.
+- **Sugestões no "Oi":** no lugar dos quatro atalhos, a conversa pode abrir com até três sugestões da conta ("Ver minha próxima reserva", "Configurar meu Vrating", "Como foi a minha semana?").
+- **A Vel nas outras telas:** o mascote fica no canto direito do topo em Dispositivos, Achar jogo, Vrating (primeiro passo), Inscrição em torneio e Reserva. O toque abre esta conversa com as dúvidas daquela tela.
+- **Estados capturados:** [Vel](11-conversas-e-vel/03-vel.jpg) — fim da conversa com reserva feita e sugestão registrada; [Ajudou?](11-conversas-e-vel/03-vel-ajudou.jpg) — dúvida de relógio respondida, com o botão da tela e a avaliação (captura em tamanho menor).
 
 ### 11.4 Novo grupo
 ![Novo grupo](11-conversas-e-vel/04-novo-grupo.jpg)

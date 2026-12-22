@@ -2,9 +2,9 @@
 
 Atualizado em 21/12/2026.
 
-O quadro tem 327 cards: 5 sendo feitos, 242 esperando teste, 33 testados e 39 no ar. Nas lojas está o App 1.10 (04/11), mais a 1.11 no Android segundo o Leo em 01/12; a 1.13 está pronta no Android e não foi enviada. O detalhe de cada card, com o passo a passo de teste, fica no [Quadro de versões](https://claude.ai/artifact/7YHsjbqNSqSS4qiyfh6Vei).
+O quadro tem 328 cards: 5 sendo feitos, 243 esperando teste, 33 testados e 39 no ar. Nas lojas está o App 1.10 (04/11), mais a 1.11 no Android segundo o Leo em 01/12; a 1.13 está pronta no Android e não foi enviada. O detalhe de cada card, com o passo a passo de teste, fica no [Quadro de versões](https://claude.ai/artifact/7YHsjbqNSqSS4qiyfh6Vei).
 
-Dos que esperam teste, 72 precisam de gente (dinheiro, relógio, telas principais e conta); os outros 170 são rotina ou aparência. Em 21/12 um robô percorreu 54 passos de 21 desses cards nas telas de verdade, num ambiente de teste, e todos passaram; falta a conferência de gente. Dos testados, 18 foram provados pelos testes automáticos, sem ninguém testar na mão. 8 cards foram substituídos por outros mais novos.
+Dos que esperam teste, 72 precisam de gente (dinheiro, relógio, telas principais e conta); os outros 171 são rotina ou aparência. Em 21/12 um robô percorreu 54 passos de 21 desses cards nas telas de verdade, num ambiente de teste, e todos passaram; falta a conferência de gente. Dos testados, 18 foram provados pelos testes automáticos, sem ninguém testar na mão. 8 cards foram substituídos por outros mais novos.
 
 ### Sendo feito
 
@@ -83,4 +83,4 @@ Dos que esperam teste, 72 precisam de gente (dinheiro, relógio, telas principai
 | Painel | 21/12 | no ar (última) | 21/12 | 4 cards nesta subida. Antes: 15/12, 14/12, 11/12, 10/12, 08/12. |
 | Backend | 21/12 | no ar (última) | 21/12 | 2 cards nesta subida. Antes: 17/12, 15/12, 14/12, 11/12, 08/12. |
 
-O servidor e o painel subiram pela última vez em 21/12. Esperam a próxima subida: o conserto da fatura em dobro, a devolução do vídeo que a IA errou, o selo Velloo+ e as perguntas da Vel (servidor), e os da inscrição no balcão e das telas que pareciam vazias, o selo no Social e as respostas no /admin (painel). Cada card diz em qual subida entrou (servidor em 11, 14, 15, 17 e 21/12; painel em 10, 11, 14, 15 e 21/12). O que ainda falta chegar às pessoas depende das versões do App e do Club nas lojas.
+O servidor e o painel subiram pela última vez em 21/12. Esperam a próxima subida: o conserto da fatura em dobro, a devolução do vídeo que a IA errou, o selo Velloo+, as perguntas da Vel e a Vel mais útil (servidor), e os da inscrição no balcão e das telas que pareciam vazias, o selo no Social e as respostas no /admin (painel). Cada card diz em qual subida entrou (servidor em 11, 14, 15, 17 e 21/12; painel em 10, 11, 14, 15 e 21/12). O que ainda falta chegar às pessoas depende das versões do App e do Club nas lojas.
