@@ -2,9 +2,9 @@
 
 Atualizado em 22/12/2026.
 
-O quadro tem 335 cards: 5 sendo feitos, 250 esperando teste, 33 testados e 39 no ar. Nas lojas está o App 1.10 (04/11), mais a 1.11 no Android segundo o Leo em 01/12; a 1.13 está pronta no Android e não foi enviada. O detalhe de cada card, com o passo a passo de teste, fica no [Quadro de versões](https://claude.ai/artifact/7YHsjbqNSqSS4qiyfh6Vei).
+O quadro tem 339 cards: 5 sendo feitos, 254 esperando teste, 33 testados e 39 no ar. Nas lojas está o App 1.10 (04/11), mais a 1.11 no Android segundo o Leo em 01/12; a 1.13 está pronta no Android e não foi enviada. O detalhe de cada card, com o passo a passo de teste, fica no [Quadro de versões](https://claude.ai/artifact/7YHsjbqNSqSS4qiyfh6Vei).
 
-Dos que esperam teste, 77 precisam de gente (dinheiro, relógio, telas principais e conta); os outros 173 são rotina ou aparência. Em 21/12 um robô percorreu 54 passos de 21 desses cards nas telas de verdade, num ambiente de teste, e todos passaram; falta a conferência de gente. Dos testados, 18 foram provados pelos testes automáticos, sem ninguém testar na mão. 8 cards foram substituídos por outros mais novos.
+Dos que esperam teste, 81 precisam de gente (dinheiro, relógio, telas principais e conta); os outros 173 são rotina ou aparência. Em 21/12 um robô percorreu 54 passos de 21 desses cards nas telas de verdade, num ambiente de teste, e todos passaram; falta a conferência de gente. Dos testados, 18 foram provados pelos testes automáticos, sem ninguém testar na mão. 8 cards foram substituídos por outros mais novos.
 
 ### Sendo feito
 
@@ -20,6 +20,10 @@ Dos que esperam teste, 77 precisam de gente (dinheiro, relógio, telas principai
 
 | Atualizado | Card | Projetos | Pedido por |
 | --- | --- | --- | --- |
+| 22/12 | Trocar aparelho abre a lista de marcas | App | Leo |
+| 22/12 | Post aparece na hora em que foi publicado | App, Backend, Club, Painel | Leo |
+| 22/12 | Perfil reconhece o WHOOP e os jogos de outro esporte | App, Backend | Leo |
+| 22/12 | Trazer de volta um treino do WHOOP que foi apagado | App, Backend | Leo |
 | 22/12 | Reserva no cartão: horário não fica preso nem o dinheiro se perde | App, Backend | Leo |
 | 22/12 | Revisão geral do app: conta, notificações, chat e relógio | App | Leo |
 | 22/12 | WHOOP conectado aparece na hora no Registrar | App | Leo |
@@ -86,6 +90,6 @@ Dos que esperam teste, 77 precisam de gente (dinheiro, relógio, telas principai
 | Club | 1.07 | preparando | 05/11 | Chat ao vivo, placar ao vivo e o Vel em todas as telas, que ficaram fora da 1.06. |
 | Club | 1.06 | no ar (última) | 04/11 | Junta tudo o que foi feito de 28/10 a 03/11. |
 | Painel | 21/12 | no ar (última) | 21/12 | 4 cards nesta subida. Antes: 15/12, 14/12, 11/12, 10/12, 08/12. |
-| Backend | 21/12 | no ar (última) | 21/12 | 2 cards nesta subida. Antes: 17/12, 15/12, 14/12, 11/12, 08/12. |
+| Backend | 22/12 | no ar (última) | 22/12 | 9 cards nesta subida. Antes: 21/12, 17/12, 15/12, 14/12, 11/12. |
 
-O servidor e o painel subiram pela última vez em 21/12. Esperam a próxima subida: o conserto da fatura em dobro, a devolução do vídeo que a IA errou, o selo Velloo+, as perguntas da Vel, a Vel mais útil, o vídeo no cadastro do Vrating e o conserto da reserva no cartão (servidor), e os da inscrição no balcão e das telas que pareciam vazias, o selo no Social e as respostas no /admin (painel). Cada card diz em qual subida entrou (servidor em 11, 14, 15, 17 e 21/12; painel em 10, 11, 14, 15 e 21/12). O que ainda falta chegar às pessoas depende das versões do App e do Club nas lojas.
+O servidor subiu pela última vez em 22/12 e o painel em 21/12. Esperam a próxima subida: a hora do post no feed, os esportes jogados no perfil e o treino do WHOOP que volta (servidor), e o que mudou no painel desde 21/12, como a inscrição no balcão e o selo Velloo+. Cada card diz em qual subida entrou. O que ainda falta chegar às pessoas depende das versões do App e do Club nas lojas.
