@@ -1,10 +1,10 @@
 # Quadro: o que está sendo feito e o que falta testar
 
-Atualizado em 22/12/2026.
+Atualizado em 23/12/2026.
 
-O quadro tem 339 cards: 5 sendo feitos, 254 esperando teste, 33 testados e 39 no ar. Nas lojas está o App 1.10 (04/11), mais a 1.11 no Android segundo o Leo em 01/12; a 1.13 está pronta no Android e não foi enviada. O detalhe de cada card, com o passo a passo de teste, fica no [Quadro de versões](https://claude.ai/artifact/7YHsjbqNSqSS4qiyfh6Vei).
+O quadro tem 347 cards: 5 sendo feitos, 262 esperando teste, 33 testados e 39 no ar. Nas lojas está o App 1.10 (04/11), mais a 1.11 no Android segundo o Leo em 01/12; a 1.13 está pronta no Android e não foi enviada. O detalhe de cada card, com o passo a passo de teste, fica no [Quadro de versões](https://claude.ai/artifact/7YHsjbqNSqSS4qiyfh6Vei).
 
-Dos que esperam teste, 81 precisam de gente (dinheiro, relógio, telas principais e conta); os outros 173 são rotina ou aparência. Em 21/12 um robô percorreu 54 passos de 21 desses cards nas telas de verdade, num ambiente de teste, e todos passaram; falta a conferência de gente. Dos testados, 18 foram provados pelos testes automáticos, sem ninguém testar na mão. 8 cards foram substituídos por outros mais novos.
+Dos que esperam teste, 85 precisam de gente (dinheiro, relógio, telas principais e conta); os outros 177 são rotina ou aparência. Em 21/12 um robô percorreu 54 passos de 21 desses cards nas telas de verdade, num ambiente de teste, e todos passaram; falta a conferência de gente. Dos testados, 18 foram provados pelos testes automáticos, sem ninguém testar na mão. 8 cards foram substituídos por outros mais novos.
 
 ### Sendo feito
 
@@ -20,6 +20,10 @@ Dos que esperam teste, 81 precisam de gente (dinheiro, relógio, telas principai
 
 | Atualizado | Card | Projetos | Pedido por |
 | --- | --- | --- | --- |
+| 23/12 | Reserva no cartão abandonada libera o horário | App, Backend | Leo |
+| 23/12 | Revisão: assinatura do Velloo+ e telas de análise | App, Backend | Leo |
+| 23/12 | Revisão: entrar, avisos e conversas | App, Backend | Leo |
+| 23/12 | Revisão: relógio, WHOOP e Garmin | App, Backend | Leo |
 | 22/12 | Trocar aparelho abre a lista de marcas | App | Leo |
 | 22/12 | Post aparece na hora em que foi publicado | App, Backend, Club, Painel | Leo |
 | 22/12 | Perfil reconhece o WHOOP e os jogos de outro esporte | App, Backend | Leo |
@@ -92,4 +96,4 @@ Dos que esperam teste, 81 precisam de gente (dinheiro, relógio, telas principai
 | Painel | 21/12 | no ar (última) | 21/12 | 4 cards nesta subida. Antes: 15/12, 14/12, 11/12, 10/12, 08/12. |
 | Backend | 22/12 | no ar (última) | 22/12 | 9 cards nesta subida. Antes: 21/12, 17/12, 15/12, 14/12, 11/12. |
 
-O servidor subiu pela última vez em 22/12 e o painel em 21/12. Esperam a próxima subida: a hora do post no feed, os esportes jogados no perfil e o treino do WHOOP que volta (servidor), e o que mudou no painel desde 21/12, como a inscrição no balcão e o selo Velloo+. Cada card diz em qual subida entrou. O que ainda falta chegar às pessoas depende das versões do App e do Club nas lojas.
+O servidor subiu pela última vez em 22/12 e o painel em 21/12. Esperam a próxima subida: a revisão geral de 23/12 (App, servidor, Club e painel), a hora do post no feed, os esportes jogados no perfil e o treino do WHOOP que volta (servidor), e o que mudou no painel desde 21/12, como a inscrição no balcão e o selo Velloo+. Cada card diz em qual subida entrou. O que ainda falta chegar às pessoas depende das versões do App e do Club nas lojas.
